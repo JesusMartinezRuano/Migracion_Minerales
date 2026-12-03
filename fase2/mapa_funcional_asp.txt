@@ -1,0 +1,461 @@
+===== FUNCIONES DSED =====
+./sic/ListaEjemFotosFilAjax.asp:44:oDSED.Conexion = Application("Conexion")		
+./sic/ListaEjemFotosFilAjax.asp:45:If oDSED.GetMetaInformacion(IdUsuario,webElementos) Then
+./sic/ListaEjemFotosFilAjax.asp:54:	    sXMLEle=oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,,sOrden,True,False,Curso,False,"",,,,,,True)
+./sic/ListaEjemFotosFilAjax.asp:71:	                sXMLEle=oDSED.EjemplarXML (IdEle,IdEje,CLng(IdUsuario),sPath,,,,True)
+./sic/ListaEjemFotosFilAjax.asp:78:        sXMLEle= oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,IdElemParticular,sOrden,True,True,Curso,True,"",,,,,,True)	
+./sic/clave.asp:6:oDSED.Conexion = Application("Conexion")
+./sic/clave.asp:7:if oDSED.Validar(false) then	
+./sic/panel.asp:83:    oDSED.Conexion = Application("Conexion")		
+./sic/panel.asp:84:    if oDSED.GetMetaInformacion(IdUsuario,Elementos) then	
+./sic/panel.asp:87:	    sXML= sXML & "<Elemento>" & oDSED.EjemplarXML (Elementos,Ejemplares,IdUsuario,sPath,Curso,,,True)   & "</Elemento>"
+./sic/panel.asp:100:	oDsed.Conexion = Application("Conexion")
+./sic/panel.asp:101:	If oDsed.GetMetaInformacion (IdUsuario,Elementos) Then
+./sic/panel.asp:104:        sXML = sXML & oDsed.ListaEjemplarXML (IdUsuario,Etiquetas,Numero,1,0, Elementos ,Orden ,True,False,Curso,True,,,,,false)
+./sic/panel.asp:131:	oDsed.Conexion = Application("Conexion")
+./sic/panel.asp:132:	If oDsed.GetMetaInformacion (IdUsuario,Elementos) Then
+./sic/panel.asp:134:	    sXML= oDsed.ListaEjemplarXML (IdUsuario,Etiquetas,12,1,MaxPagina, Elementos ,"A1" ,True,False,Curso,True,,,,,false)
+./sic/includes/admin.asp:8:                oDSED.Conexion=Application("Conexion")
+./sic/includes/admin.asp:9:                oDSED.GetMetaInformacion IdUsuario,WebElementos,CStr(Curso)                
+./sic/includes/admin.asp:10:                For i=1 to oDSED.Elementos.count                
+./sic/includes/admin.asp:11:	            If  Clng(oDSED.Elementos(i).IdUsuario)<>1 And (Clng(oDSED.Elementos(i).IdUsuario)=CLng(IdUsuario) Or Sgn(oDSED.Elementos(i).NewEjemplar)<>0) Then%>
+./sic/includes/admin.asp:12:		        <a href="javascript:Nuevo(<%=oDSED.Elementos(i).IdElemento%>);"><%=oDSED.Elementos(i).Nombre%></a>
+./sic/includes/admin.asp:26:	oDsed.Conexion = Application("Conexion")
+./sic/includes/admin.asp:27:	If oDsed.GetMetaInformacion (IdUsuario,Elementos) Then
+./sic/includes/admin.asp:30:        sXML = sXML & oDsed.ListaEjemplarXML (IdUsuario,Etiquetas,Numero,1,0, Elementos ,Orden ,True,False,Curso,false,"0",,,,false)
+./sic/includes/admin.asp:47:	oDSED.Conexion=Application("Conexion")
+./sic/includes/admin.asp:48:	PlaRama = oDSED.ElementoActivo (IdUsuario,"PlaRama") 
+./sic/includes/admin.asp:49:	PlaArbol = oDSED.ElementoActivo (IdUsuario,"PlaArbol") 
+./sic/includes/admin.asp:50:	oDSED.GetMetaInformacion IdUsuario,PlaArbol & "," & PlaRama
+./sic/includes/admin.asp:51:	sXML=oDSED.EjemplarXML(PlaArbol,Arbol,IdUsuario,"",Curso,True,False,False)
+./sic/includes/admin.asp:52:	oDSED.Elementos("k" & PlaRama).Atributos.AtributoPorNombre("IdArbol").CondicionTipo="="
+./sic/includes/admin.asp:53:	oDSED.Elementos("k" & PlaRama).Atributos.AtributoPorNombre("IdArbol").CondicionValor=Arbol 	
+./sic/includes/admin.asp:55:    sXML=sXML & oDSED.ListaEjemplarXML (IdUsuario,"",0,0,0,PlaRama,"A6",True,False,Curso,True,"",False,False,True)	
+./sic/includes/admin.asp:116:    oDSED.Conexion=Application("Conexion")
+./sic/includes/admin.asp:117:    oDSED.GetMetaInformacion IdUsuario,WebElementos,CStr(Curso)
+./sic/includes/admin.asp:119:    For i=1 to oDSED.Elementos.count                
+./sic/includes/admin.asp:120:        If CLng(IdElemento)=CLng(oDSED.Elementos(i).IdElemento) And Clng(oDSED.Elementos(i).IdUsuario)<>1 And (Clng(oDSED.Elementos(i).IdUsuario)=CLng(IdUsuario) Or Sgn(oDSED.Elementos(i).NewEjemplar)<>0) Then
+./sic/includes/menu.asp:7:	oDSED.Conexion=Application("Conexion")
+./sic/includes/menu.asp:8:	PlaRama = oDSED.ElementoActivo (IdUsuario,"PlaRama") 
+./sic/includes/menu.asp:9:	PlaArbol = oDSED.ElementoActivo (IdUsuario,"PlaArbol") 
+./sic/includes/menu.asp:10:	oDSED.GetMetaInformacion IdUsuario,PlaArbol & "," & PlaRama
+./sic/includes/menu.asp:11:	sXML=oDSED.EjemplarXML(PlaArbol,Arbol,IdUsuario,"",Curso,True,False,False)
+./sic/includes/menu.asp:12:	oDSED.Elementos("k" & PlaRama).Atributos.AtributoPorNombre("IdArbol").CondicionTipo="="
+./sic/includes/menu.asp:13:	oDSED.Elementos("k" & PlaRama).Atributos.AtributoPorNombre("IdArbol").CondicionValor=Arbol 	
+./sic/includes/menu.asp:15:    sXML=sXML & oDSED.ListaEjemplarXML (IdUsuario,"",0,0,0,PlaRama,"A6",True,False,Curso,True,"",False,False,True)	
+./sic/includes/isMandarAviso.asp:137:			oDSED.conexion=Application("Conexion")
+./sic/includes/isMandarAviso.asp:138:			oDSED.GetMetaInformacion IdUsuario
+./sic/includes/isMandarAviso.asp:152:			IdElemento=oDSED.Elementos.ElementoPorNombre("isAvisosSystem").IdElemento
+./sic/includes/isMandarAviso.asp:161:			IdEjemplar=oDSED.GuardarRegistro(IdElemento,sCampos,sValores)
+./sic/includes/isMandarAviso.asp:165:			'			i=oDSED.Elementos.ElementoPorNombre("isAvisosSystem").Atributos.AtributoPorNombre("Fichero").IndiceColeccion
+./sic/includes/isMandarAviso.asp:166:			'			oDSED.GuardarArchivo IdElemento,i,idEjemplar,oUpLoad.Ficheros(1),"N",scadena(0),Application("DirRepositorio"),False,0,1,IdUsuario
+./sic/includes/isMandarAviso.asp:171:					'i=oDSED.Elementos.ElementoPorNombre("isAvisosSystem").Atributos.AtributoPorNombre("Fichero").IndiceColeccion
+./sic/includes/isMandarAviso.asp:172:					'oDSED.GuardarArchivo IdElemento,i,idEjemplar,MyFile,"N",Cadena,Application("DirRepositorio"),False,0,1,IdUsuario
+./sic/includes/isMandarAviso.asp:177:					oDSED.CambiarPrivilegios IdElemento,IdEjemplar,1,"",sGrupSel
+./sic/includes/isMandarAviso.asp:180:			oDSED.CambiarPrivilegios IdElemento,IdEjemplar,1,"",IdGrupo
+./sic/includes/isMandarAviso.asp:187:			oDSED.AvisosEntrada IdEjemplar,sParaId
+./sic/includes/isMandarAviso.asp:201:			oDSED.BorrarAsociacion IdElemento,IdEjemplar
+./sic/includes/isMandarAviso.asp:211:								oDSED.CrearAsociacion IdElemento,IdEjemplar,IdElemAso,IdEjemAso
+./sic/includes/isMandarAviso.asp:253:		VarAso=oDSED.EjemplaresCorto(IdUsuario, "",0,0,lMaxNumPag,k,"AN")
+./sic/includes/isMandarAviso.asp:292:					sXMLEje=oDSED.EjemplarXML (IdEle,IdEje,CLng(Session("UserId")),sPath,,,,True)
+./sic/includes/isMandarAviso.asp:329:			IdElemento=oDSED.Elementos.ElementoPorNombre("isAvisosSystem").IdElemento
+./sic/includes/isMandarAviso.asp:338:			IdEjemplar=oDSED.GuardarRegistro(IdElemento,sCampos,sValores)
+./sic/includes/isMandarAviso.asp:341:					oDSED.CambiarPrivilegios IdElemento,IdEjemplar,1,"",sGrupSel
+./sic/includes/isMandarAviso.asp:344:			oDSED.CambiarPrivilegios IdElemento,IdEjemplar,1,"",IdGrupo
+./sic/includes/isMandarAviso.asp:352:			oDSED.AvisosEntrada IdEjemplar,sParaId
+./sic/includes/isMandarAviso.asp:354:			oDSED.BorrarAsociacion IdElemento,IdEjemplar
+./sic/includes/isMandarAviso.asp:355:			oDSED.CrearAsociacion IdElemento,IdEjemplar,IdElemAso,IdEjemAso
+./sic/includes/isDocNuevoEditar.asp:72:		if (obj.length>0)
+./sic/includes/isDocNuevoEditar.asp:74:			for (var i=0;i<obj.length;i++)
+./sic/includes/isDocNuevoEditar.asp:83:			if (obj.name.charAt(1)=="O" && Trim(obj.value)=='')
+./sic/includes/isDocNuevoEditar.asp:91:			if (obj.length>0)
+./sic/includes/isDocNuevoEditar.asp:93:				for (var i=0;i<obj.length;i++)
+./sic/includes/isDocNuevoEditar.asp:102:				if (obj.name!=null && obj.name.charAt(1)=="O" && obj.options.length==0)
+./sic/includes/isDocNuevoEditar.asp:113:		if (obj.length>0)
+./sic/includes/isDocNuevoEditar.asp:115:			for (var i=0;i<obj.length;i++)
+./sic/includes/isDocNuevoEditar.asp:124:			if (obj.name.charAt(1)=="O" && Trim(obj.value)=='')
+./sic/includes/isDocNuevoEditar.asp:132:			if (obj.length>0)
+./sic/includes/isDocNuevoEditar.asp:134:				for (var i=0;i<obj.length;i++)
+./sic/includes/isDocNuevoEditar.asp:143:				if (obj.name!=null && obj.name.charAt(1)=="O" && obj.options.length==0)
+./sic/includes/isDocNuevoEditar.asp:152:			if (obj.length>0)
+./sic/includes/isDocNuevoEditar.asp:154:				for (var i=0;i<obj.length;i++)
+./sic/includes/isDocNuevoEditar.asp:163:				if (obj.name.charAt(1)=="O" && Trim(obj.value)=='')
+./sic/buscarAccion.asp:20:oDsed.Conexion = Application("Conexion")
+./sic/buscarAccion.asp:64:	oDSED.Conexion = Application("Conexion")
+./sic/buscarAccion.asp:72:	If oDSED.GetMetaInformacion(IdUsuario,IdElemSel,Curso, True) Then
+./sic/buscarAccion.asp:96:			For i=1 To oDsed.Elementos.count
+./sic/buscarAccion.asp:97:				For j=1 To oDsed.Elementos(i).Atributos.count						
+./sic/buscarAccion.asp:98:				    Tipo = oDsed.Elementos(i).Atributos(j).TipoDato
+./sic/buscarAccion.asp:101:					    If Tipo=1 Or Tipo=2 And oDsed.Elementos(i).Atributos(j).EsMultiple=False Then
+./sic/buscarAccion.asp:104:				    'ElseIf CStr(oDsed.Elementos(i).Atributos(j).idAtributo)=CStr(sTCampo) Then
+./sic/buscarAccion.asp:108:						oDsed.Elementos(i).Atributos(j).CondicionTipo =" LIKE "
+./sic/buscarAccion.asp:114:									sLike = sLike & sSQLTextCond & oDsed.Elementos(i).Atributos(j).NombreCampo & " LIKE '%" & sPalabras(k) & "%' "
+./sic/buscarAccion.asp:118:						oDsed.Elementos(i).Atributos(j).CondicionValor=sLike						
+./sic/buscarAccion.asp:119:						oDsed.Elementos(i).Atributos(j).CondicionOperador = " OR "	
+./sic/buscarAccion.asp:143:	    sXML=sXML & oDsed.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lMaxNumPag, IdElemSel ,Orden ,False,False,Curso,False,"",,,,cbool(bNoLeidos),,True)    
+./sic/ListaPasaFotosFil.asp:40:oDSED.Conexion = Application("Conexion")		
+./sic/ListaPasaFotosFil.asp:41:If oDSED.GetMetaInformacion(IdUsuario,webElementos) Then
+./sic/ListaPasaFotosFil.asp:44:	    sXML=oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,,sOrden,True,False,Curso,False,"",,,,,,True)		    
+./sic/ListaPasaFotosFil.asp:46:        sXMLs=oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,IdElemParticular,sOrden,True,True,Curso,True,"",,,,,,True)	
+./sic/Foro/GuardaMensaje.asp:51:	oDsed.Conexion=Application("Conexion")
+./sic/Foro/GuardaMensaje.asp:52:	oDsed.GetMetaInformacion Session("UserId"),o.Campos("Elemento").Valor
+./sic/Foro/GuardaMensaje.asp:54:	i = oDsed.GuardarRegistro(o.Campos("Elemento").Valor,"Titulo,Mensaje","'" & sTitulo & "','" & sMensaje & "'",o.Campos("IdMensajeForo").Valor)
+./sic/Foro/GuardaMensaje.asp:85:		oDsed.GuardarArchivo o.Campos("Elemento").Valor,clng(oDsed.Elementos(1).Atributos.AtributoPorNombre("Archivo").IndiceColeccion),o.Campos("IdMensajeForo").Valor,o.Ficheros("Archivo"),"S",s,Application("DirRepositorio"),false,0,1,o.Campos("IdUsuario").Valor
+./sic/Foro/MensajeForo.asp:58:oMeta.Conexion = Application("Conexion")
+./sic/Foro/MensajeForo.asp:59:oMeta.GetMetaInformacion IdUsuario, oMeta.ElementoActivo(IdUsuario,"MensajeForo")
+./sic/Foro/MensajeForo.asp:62:oMeta.RegistrarVisita Application("MensajeForo"),o("id"),IdUsuario
+./sic/Foro/MensajeForo.asp:76:'sXML="<Opciones><IdMensajeForo>" & o("id") & "</IdMensajeForo><IdUsuario>" & Session("UserId") & "</IdUsuario><Expandido>" & exp &  "</Expandido><Edit>" & edit & "</Edit><Orden dir='" & o("dir") & "'>" & o("orden") & "</Orden><Buscar>" & b & "</Buscar><Elemento>" & oMeta.ElementoActivo(Session("Userid"),"MensajeForo") & "</Elemento>" & sAdmin & "</Opciones>"
+./sic/Foro/MensajeForo.asp:77:'sXML="<Opciones><IdMensajeForo>" & o("id") & "</IdMensajeForo><IdUsuario>" & Session("UserId") & "</IdUsuario><Expandido>" & exp &  "</Expandido><Edit>" & edit & "</Edit><Orden dir='" & o("dir") & "'>" & o("orden") & "</Orden><Buscar>" & b & "</Buscar><Elemento>" & oMeta.ElementoActivo(Session("Userid"),"MensajeForo") & "</Elemento><Reglas>" & oMeta.ListaReglaAvisoXML(Session("UserId"), oMeta.ElementoActivo(Session("Userid"),"PlaRama"),Session("Curso")) & "</Reglas>" & sAdmin & "</Opciones>"
+./sic/Foro/MensajeForo.asp:79:sXML="<Opciones><IdMensajeForo>" & o("id") & "</IdMensajeForo><IdUsuario>" & IdUsuario & "</IdUsuario><Expandido>" & exp &  "</Expandido><Edit>" & edit & "</Edit><Orden dir='" & o("dir") & "'>" & o("orden") & "</Orden><Buscar>" & b & "</Buscar><Elemento>" & oMeta.ElementoActivo(IdUsuario,"MensajeForo") & "</Elemento><ReglasMensajeForo>" & oMeta.ListaReglaAvisoXML(IdUsuario, oMeta.ElementoActivo(IdUsuario,"PlaRama"),Session("Curso")) & "</ReglasMensajeForo><IdRama>" & o("idRama") & "</IdRama>" & sAdmin & "</Opciones>"
+./sic/Foro/MensajeForo.asp:80:sXMLRama=oMeta.ForoXML (IdUsuario,o("F"),Application("XMLSQLPath"),Session("Curso") ,,sXML)
+./sic/Foro/MensajeForo.asp:83:		sXML="<Opciones><IdMensajeForo>" & o("id") & "</IdMensajeForo><IdUsuario>" & IdUsuario & "</IdUsuario><Expandido>" & exp &  "</Expandido><Edit>" & edit & "</Edit><Orden dir='" & o("dir") & "'>" & o("orden") & "</Orden><Buscar>" & b & "</Buscar><Elemento>" & oMeta.ElementoActivo(IdUsuario,"MensajeForo") & "</Elemento><ReglasMensajeForo>" & oMeta.ListaReglaAvisoXML(IdUsuario, oMeta.ElementoActivo(IdUsuario,"PlaRama"),iCurso) & "</ReglasMensajeForo><IdRama>" & o("idRama") & "</IdRama>" & sAdmin & "</Opciones>"
+./sic/Foro/MensajeForo.asp:84:		sXMLRama=oMeta.ForoXML (IdUsuario,o("F"),Application("XMLSQLPath"),iCurso ,,sXML)
+./sic/Foro/MensajeForo.asp:86:		sXML="<Opciones><IdMensajeForo>" & o("id") & "</IdMensajeForo><IdUsuario>" & IdUsuario & "</IdUsuario><Expandido>" & exp &  "</Expandido><Edit>" & edit & "</Edit><Orden dir='" & o("dir") & "'>" & o("orden") & "</Orden><Buscar>" & b & "</Buscar><Elemento>" & oMeta.ElementoActivo(IdUsuario,"MensajeForo") & "</Elemento>" & sAdmin & "</Opciones>"
+./sic/Foro/MensajeForo.asp:87:		sXMLRama=oMeta.ForoXML (IdUsuario,o("F"),Application("XMLSQLPath"), ,,sXML)
+./sic/Foro/BorrarMensaje.asp:33:oDsed.Conexion = Application("Conexion")
+./sic/Foro/BorrarMensaje.asp:34:oDsed.BorraMensajeForo Session("UserId"),o.Campos("F").Valor,o.Campos("IdMensajeForo").Valor,Application("DirRepositorio")
+./sic/Foro/CreaMensaje.asp:37:IdNodo= oDsed.ElementoActivo(Session("UserId"),"PlaRama")
+./sic/Foro/CreaMensaje.asp:38:oDsed.GetMetaInformacion 1,IdNodo
+./sic/Foro/CreaMensaje.asp:41:IdAtributo1=oDsed.Elementos("k" & IdNodo).Atributos.AtributoPorNombre("IdPadre").IdAtributo
+./sic/Foro/CreaMensaje.asp:43:	'oDsed.NuevaReglaAviso clng(Session("UserId")),clng(Session("Curso")),1,"Respuesta Mensaje Foro",1,0,1,,clng(IdNodo),clng(IdAtributo1),,,cstr(NuevaRama)
+./sic/Foro/CreaMensaje.asp:46:		oDsed.NuevaReglaAviso clng(Session("UserId")),clng(Session("Curso")),1,"Respuesta Mensaje Foro",1,0,o.Campos("Medio").Valor,,clng(IdNodo),clng(IdAtributo1),,,cstr(NuevaRama)' se cambia el medio a lo que elija el usuario para que envie correo externo tb si lo desea JPGS 28/04/2005
+./sic/Foro/CreaMensaje.asp:48:		oDsed.NuevaReglaAviso clng(Session("UserId")),clng(Session("FPCurso")),1,"Respuesta Mensaje Foro",1,0,o.Campos("Medio").Valor,,clng(IdNodo),clng(IdAtributo1),,,cstr(NuevaRama)' se cambia el medio a lo que elija el usuario para que envie correo externo tb si lo desea JPGS 28/04/2005
+./sic/Foro/CreaMensaje.asp:57:	oDsed.Elementos("k" & IdNodo).Atributos.Clave.CondicionTipo=" = "
+./sic/Foro/CreaMensaje.asp:58:	oDsed.Elementos("k" & IdNodo).Atributos.Clave.CondicionValor=  o.Campos("IdPadre").Valor
+./sic/Foro/CreaMensaje.asp:60:	v=oDsed.Ejemplares(Session("UserId"),"",0,0,0,IdNodo,"",true,,,,,,true)
+./sic/Foro/CreaMensaje.asp:62:	oDsed.Elementos("k" & IdNodo).Atributos.Clave.CondicionTipo=""
+./sic/Foro/CreaMensaje.asp:63:	oDsed.Elementos("k" & IdNodo).Atributos.Clave.CondicionValor=""	
+./sic/Foro/CreaMensaje.asp:64:	oDsed.Elementos("k" & IdNodo).Atributos.AtributoPorNombre("IdElemento").CondicionTipo=" = "
+./sic/Foro/CreaMensaje.asp:65:	oDsed.Elementos("k" & IdNodo).Atributos.AtributoPorNombre("IdElemento").CondicionValor=  o.Campos("Elemento").Valor	
+./sic/Foro/CreaMensaje.asp:66:	oDsed.Elementos("k" & IdNodo).Atributos.AtributoPorNombre("IdEjemplar").CondicionTipo=" = "
+./sic/Foro/CreaMensaje.asp:67:	oDsed.Elementos("k" & IdNodo).Atributos.AtributoPorNombre("IdEjemplar").CondicionValor = clng(v(7,0))
+./sic/Foro/CreaMensaje.asp:68:	oDsed.Elementos("k" & IdNodo).Atributos.AtributoPorNombre("IdArbol").CondicionTipo=" <> "
+./sic/Foro/CreaMensaje.asp:69:	oDsed.Elementos("k" & IdNodo).Atributos.AtributoPorNombre("IdArbol").CondicionValor= idArbol
+./sic/Foro/CreaMensaje.asp:70:	v=oDsed.Ejemplares(Session("UserId"),"",0,0,0,IdNodo,"",true,,,,,,true)
+./sic/Foro/CreaMensaje.asp:105:	oDsed.CambiarPrivilegios oDsed.ElementoActivo(Session("UserId"),"MensajeForo"),id,1,-1,Session("Curso")
+./sic/Foro/CreaMensaje.asp:107:	oDsed.CambiarPrivilegios oDsed.ElementoActivo(Session("UserId"),"MensajeForo"),id,1,-1,Session("FPCurso")
+./sic/Foro/CreaForo.asp:40:			oMeta.Conexion = Application("Conexion")
+./sic/Foro/CreaForo.asp:41:			oMeta.GetMetaInformacion Session("UserId"),cStr(o.Campos("Elemento").Valor)
+./sic/Foro/CreaForo.asp:42:			set oMetaAtr=oMeta.Elementos("k" & o.Campos("Elemento").Valor).Atributos
+./sic/Foro/CreaForo.asp:62:			id=oMeta.GuardarRegistro (o.Campos("Elemento").Valor,sAtributos,sValores,IdEjemplar)
+./sic/Foro/CreaForo.asp:67:						oMeta.GuardarAtributoMultiple o.Campos("Elemento").Valor,0,id,Request.Form.Item(i),Request.Form.Key(i)
+./sic/Foro/CreaForo.asp:79:						if oMeta.GuardarArchivo(o.Campos("Elemento").Valor,j,id,o.Ficheros(i),"N",sCadena,Application("DirRepositorio"),false,0,0,Session("UserId")) then
+./sic/panelvisor.asp:145:    oDSED.Conexion = Application("Conexion")		
+./sic/panelvisor.asp:146:    if oDSED.GetMetaInformacion(IdUsuario,Elementos) then	
+./sic/panelvisor.asp:149:	    sXML= sXML & "<Elemento>" & oDSED.EjemplarXML (Elementos,Ejemplares,IdUsuario,sPath,Curso,,,True)   & "</Elemento>"
+./sic/panelvisor.asp:162:	oDsed.Conexion = Application("Conexion")
+./sic/panelvisor.asp:163:	If oDsed.GetMetaInformacion (IdUsuario,Elementos) Then
+./sic/panelvisor.asp:166:        sXML = sXML & oDsed.ListaEjemplarXML (IdUsuario,Etiquetas,Numero,1,0, Elementos ,Orden ,True,False,Curso,True,,,,,false)
+./sic/panelvisor.asp:191:	oDsed.Conexion = Application("Conexion")
+./sic/panelvisor.asp:192:	If oDsed.GetMetaInformacion (IdUsuario,Elementos) Then
+./sic/panelvisor.asp:194:	    sXML= oDsed.ListaEjemplarXML (IdUsuario,Etiquetas,12,1,MaxPagina, Elementos ,"A1" ,True,False,Curso,True,,,,,false)
+./sic/admin.asp:11:oDSED.Conexion = Application("Conexion")
+./sic/admin.asp:13:if oDSED.Validar(false) then
+./sic/admin.asp:19:	oDSED.Permisos CLng(IdUsuario),"1,3,4,5",Curso
+./sic/admin.asp:21:    If iNivel=4 Or sgn(oDSED.Arbol.Alta)>0 Or sgn(oDSED.Arbol.Modificacion)>0 Or sgn(oDSED.Arbol.baja)>0 or sgn(oDSED.Ejemplar.Alta)>0 Or (sgn(oDSED.Ejemplar.Modificacion)>0 and sgn(oDSED.Elemento.Modificacion)>0) Or sgn(oDSED.Ejemplar.baja)>0 then
+./sic/admin.asp:26:    'if oDSED.EsAdministrador(Session("UserId")) then
+./sic/ParticularVer.asp:131:oDSED.Conexion = Application("Conexion")		
+./sic/ParticularVer.asp:141:if oDSED.GetMetaInformacion(IdUsuario,sIdElems) Then
+./sic/ParticularVer.asp:145:	sXMLEle=oDSED.EjemplarXML (IdElemento,IdEjemplar,CLng(IdUsuario),sPath,Curso,,,True)	
+./sic/ParticularVer.asp:148:		'sXSLT="c" & oDSED.Elementos("k" & IdElemento).NombreTabla & ".xslt"
+./sic/ParticularVer.asp:149:		select case oDsed.Elementos("k" & IdElemento).NombreTabla
+./sic/ParticularVer.asp:158:				idRegtarea= oDSED.ElementoActivo(IdUsuario,"RegTareas")
+./sic/ParticularVer.asp:162:				sXMLTar=sXMLTar & oDSED.ListaEjemplarXML(IdUsuario,"",0,0,lMaxNumPag,CStr(idRegtarea),"DD",True,false,Curso,false,"0","0")
+./sic/ParticularVer.asp:190:		''if oDsed.Elementos("k" & IdElemento).NombreTabla = "MensajeForo" then
+./sic/ParticularVer.asp:192:		''elseif oDsed.Elementos("k" & IdElemento).NombreTabla = "Actividad" then
+./sic/VerUsuarios.asp:131:oDSED.Conexion = Application("Conexion")		
+./sic/VerUsuarios.asp:141:if oDSED.GetMetaInformacion(IdUsuario,sIdElems) Then
+./sic/VerUsuarios.asp:145:	sXMLEle=oDSED.EjemplarXML (IdElemento,IdEjemplar,CLng(IdUsuario),sPath,Curso,,,True)	
+./sic/VerUsuarios.asp:148:		'sXSLT="c" & oDSED.Elementos("k" & IdElemento).NombreTabla & ".xslt"
+./sic/VerUsuarios.asp:149:		select case oDsed.Elementos("k" & IdElemento).NombreTabla
+./sic/VerUsuarios.asp:158:				idRegtarea= oDSED.ElementoActivo(IdUsuario,"RegTareas")
+./sic/VerUsuarios.asp:162:				sXMLTar=sXMLTar & oDSED.ListaEjemplarXML(IdUsuario,"",0,0,lMaxNumPag,CStr(idRegtarea),"DD",True,false,Curso,false,"0","0")
+./sic/VerUsuarios.asp:190:		''if oDsed.Elementos("k" & IdElemento).NombreTabla = "MensajeForo" then
+./sic/VerUsuarios.asp:192:		''elseif oDsed.Elementos("k" & IdElemento).NombreTabla = "Actividad" then
+./sic/PasaFotos.asp:24:oDsed.Conexion = Application("Conexion")
+./sic/PasaFotos.asp:25:If oDsed.GetMetaInformacion (IdUsuario,sElementos) Then
+./sic/PasaFotos.asp:28:    sXML = sXML & oDsed.ListaEjemplarXML (IdUsuario,FEtiquetas,12,FPagina,0, sElementos ,Orden ,True,False,Curso,True,,,,,false)
+./sic/PasaFotos.asp:65:                sXMLEle= sXMLEle + oDSED.EjemplarXML (IdEle,IdEje,CLng(IdUsuario),sPath,,,,True)
+./sic/buscarCuerpo.asp:23:        oDSED.Conexion=Application("Conexion")
+./sic/buscarCuerpo.asp:27:        if oDSED.GetMetaInformacion(IdUsuario,eleBus) Then%>
+./sic/buscarCuerpo.asp:30:            <%For i=1 to oDSED.Elementos.count%>
+./sic/buscarCuerpo.asp:31:            <div class="ItemBusqueda" id="EleBusqueda<%=i%>"><a href="javascript:buscarTexto(<%=i%>,<%=oDSED.Elementos(i).IdElemento%>);"><%=oDSED.Elementos(i).Nombre%></a></div>
+./sic/buscarCuerpo.asp:35:            <input type="hidden" id="Max" name="Max" value="<%=oDSED.Elementos.Count%>" />
+./sic/buscarCuerpo.asp:36:            <%For i=0 to oDSED.Elementos.count%>
+./sic/buscarCuerpo.asp:39:                <tr><td>Introduzca las palabras clave:</td><td><input type="text" id="txtBuscar<%=i%>" name="txtBuscar" value="<%=txtBus%>" /></td><td><input type="button" id="btnBuscar" name="btnBuscar" value="Buscar" onclick="javascript:buscarTexto(<%=i%>,<%If i=0 Then%>0<%Else response.write oDSED.Elementos(i).IdElemento End If%>);"/></td></tr>
+./sic/buscarCuerpo.asp:46:                    <div class="TituloBusqueda">Resultado de la b&uacute;squeda de <%If i=0 Then%>Todos<%Else response.Write oDSED.Elementos(i).Nombre End If%></div>
+./sic/VerEjemplar.asp:205:oDSED.Conexion = Application("Conexion")		
+./sic/VerEjemplar.asp:215:if oDSED.GetMetaInformacion(IdUsuario,sIdElems) then
+./sic/VerEjemplar.asp:219:	sXMLEle=oDSED.EjemplarXML (IdElemento,IdEjemplar,CLng(IdUsuario),sPath,Curso,,,True)
+./sic/VerEjemplar.asp:223:		'sXSLT="c" & oDSED.Elementos("k" & IdElemento).NombreTabla & ".xslt"
+./sic/VerEjemplar.asp:224:		select case oDsed.Elementos("k" & IdElemento).NombreTabla
+./sic/VerEjemplar.asp:233:				idRegtarea= oDSED.ElementoActivo(IdUsuario,"RegTareas")
+./sic/VerEjemplar.asp:237:				sXMLTar=sXMLTar & oDSED.ListaEjemplarXML(IdUsuario,"",0,0,lMaxNumPag,CStr(idRegtarea),"DD",True,false,Curso,false,"0","0")		
+./sic/VerEjemplar.asp:251:		''if oDsed.Elementos("k" & IdElemento).NombreTabla = "MensajeForo" then
+./sic/VerEjemplar.asp:253:		''elseif oDsed.Elementos("k" & IdElemento).NombreTabla = "Actividad" then
+./sic/logear.asp:5:	oDSED.Conexion = Application("Conexion")
+./sic/logear.asp:10:    If oDSED.Validar(false) then
+./sic/nimad/Inicio.asp:6:oDSED.Conexion = Application("Conexion")
+./sic/nimad/Inicio.asp:8:if oDSED.Validar(false) then
+./sic/nimad/Inicio.asp:9:    if oDSED.EsAdministrador(Session("UserId")) then
+./sic/ListaEjemFil.asp:45:oDSED.Conexion = Application("Conexion")		
+./sic/ListaEjemFil.asp:47:If oDSED.GetMetaInformacion(IdUsuario,webElementos) Then
+./sic/ListaEjemFil.asp:56:	    sXMLEle=oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,,sOrden,True,False,Curso,False,"",,,,,,True)	
+./sic/ListaEjemFil.asp:68:		            sXMLEle=oDSED.EjemplarXML (IdEle,IdEje,CLng(IdUsuario),sPath,,,,True)
+./sic/ListaEjemFil.asp:75:        sXMLs=sXMLs & oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,IdElemParticular,sOrden,True,True,Curso,True,"",,,,,,True)	
+./sic/scrollTitulares.asp:22:oDsed.Conexion = Application("Conexion")
+./sic/scrollTitulares.asp:23:If oDsed.GetMetaInformacion (IdUsuario,sElementos) Then
+./sic/scrollTitulares.asp:26:    sXML = sXML & oDsed.ListaEjemplarXML (IdUsuario,FEtiquetas,10,1,0, sElementos ,Orden ,True,False,Curso,True,,,,,false)
+./sic/ListaEjemFotosFil.asp:74:oDSED.Conexion = Application("Conexion")		
+./sic/ListaEjemFotosFil.asp:75:If oDSED.GetMetaInformacion(IdUsuario,webElementos) Then
+./sic/ListaEjemFotosFil.asp:87:	    sXMLEle=oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,,sOrden,True,False,Curso,False,"",,,,,,True)
+./sic/ListaEjemFotosFil.asp:104:		                sXMLEle=oDSED.EjemplarXML (IdEle,IdEje,CLng(IdUsuario),sPath,,,,True)
+./sic/ListaEjemFotosFil.asp:112:        sXMLEle= oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,IdElemParticular,sOrden,True,True,Curso,True,"",,,,,,True)	
+
+===== SQL EMBEBIDO =====
+./sic/recordar2.asp:16:		oCmd.CommandText = "Select * from SegUsuarios Where NombreEntrada=? and Correo=?"
+./sic/panel.asp:60:        Select Case Tipo
+./sic/includes/isAvisos.asp:6:	Select Case sTipo
+./sic/includes/isAvisos.asp:77:			Select Case sTipo
+./sic/includes/IsDocGuardar.asp:22:	Select Case iDato
+./sic/includes/IsDocGuardar.asp:213:			Select Case oElem.Elementos(sllave).Atributos(i).TipoDato
+./sic/includes/IsDocGuardar.asp:435:			Select Case sTipo
+./sic/includes/isMandarAviso.asp:39:			'select  case UsuCorreo(1)
+./sic/includes/isMandarAviso.asp:52:			'end select 
+./sic/includes/isDocNuevoEditar.asp:626:					<%Select case iTipoDato					    
+./sic/includes/isDocNuevoEditar.asp:631:									<tr><td rowspan='3'><select class='Lista' size='<%If bHayEjemplar then%>7<%else%>5<%end if%>' id='L<%=sTipo & sId%>' name='L<%=sTipo & sId%>' <%=sBloqueo%>>
+./sic/includes/isDocNuevoEditar.asp:748:										<select class="lista" multiple size='4' id='K<%=sTipo & sId%>' name='K<%=sTipo & sId%>' <%=sBloqueo%>>
+./sic/includes/isDocNuevoEditar.asp:770:										<select class="lista" multiple size='4' id='K<%=sTipo & sId%>O' name='K<%=sTipo & sId%>O' <%=sBloqueo%>>
+./sic/includes/isDocNuevoEditar.asp:793:											<select class="lista" id='K<%=sTipo & sId%>' name='K<%=sTipo & sId%>' <%=sBloqueo%>>
+./sic/includes/isDocNuevoEditar.asp:828:								<select class="lista" multiple size='4' id='K<%=sTipo & sId%>' name='K<%=sTipo & sId%>' <%=sBloqueo%>>
+./sic/includes/isDocNuevoEditar.asp:845:								<select class="lista" multiple size='4' id='K<%=sTipo & sId%>O' name='K<%=sTipo & sId%>O' <%=sBloqueo%>>
+./sic/includes/isDocNuevoEditar.asp:867:								<select class="lista" id='K<%=sTipo & sId%>' name='K<%=sTipo & sId%>' <%=sBloqueo%>>
+./sic/includes/isDocNuevoEditar.asp:903:									<tr><td rowspan='3'><select class='Lista' size='5' id='L<%=sTipo & sId%>' name='L<%=sTipo & sId%>' <%=sBloqueo%>>
+./sic/includes/isDocNuevoEditar.asp:928:											<%Select Case iTipoDato
+./sic/includes/isDocNuevoEditar.asp:967:									<%Select Case iTipoDato
+./sic/includes/isDocNuevoEditar.asp:1034:	Select Case iDato
+./sic/includes/isDocNuevoEditar.asp:1141:		// This is where you insert your custom filebrowser logic
+./sic/includes/isDocNuevoEditar.asp:1164:		// Insert new URL, this would normaly be done in a popup	
+./sic/buscarAccion.asp:27:		select case(n(0))
+./sic/panelvisor.asp:124:        Select Case Tipo
+./sic/ParticularVer.asp:149:		select case oDsed.Elementos("k" & IdElemento).NombreTabla
+./sic/VerUsuarios.asp:149:		select case oDsed.Elementos("k" & IdElemento).NombreTabla
+./sic/VerEjemplar.asp:224:		select case oDsed.Elementos("k" & IdElemento).NombreTabla
+
+===== XML / TRANSFORMACIONES =====
+./sic/recordar2.asp:163:        <%Dim oNodGeneral, oNodDir, lXSLT
+./sic/recordar2.asp:169:            lXSLT="/plantillas/" & DirPlantilla & "/xslt/logos.xslt"         
+./sic/recordar2.asp:170:            XMLParser oXML.xml,lXSLT
+./sic/ListaEjemFotosFilAjax.asp:18:Dim sXSLT,sXML
+./sic/ListaEjemFotosFilAjax.asp:64:	         xmlConf.loadXML(sXML)
+./sic/ListaEjemFotosFilAjax.asp:94:        sXSLT= "/xslt/" + Trim(oXML.selectSingleNode("web/zonas/listados/lista").text)
+./sic/ListaEjemFotosFilAjax.asp:96:        sXSLT="/xslt/ListaEjemFil.xslt"
+./sic/ListaEjemFotosFilAjax.asp:98:    XMLParser sXMLs,sXSLT
+./sic/clave.asp:141:        <%Dim oNodGeneral, oNodDir, lXSLT
+./sic/clave.asp:147:            lXSLT="/plantillas/" & DirPlantilla & "/xslt/logos.xslt"         
+./sic/clave.asp:148:            XMLParser oXML.xml,lXSLT
+./sic/panel.asp:26:    Dim sXSLT, oPaneles, oDatos
+./sic/panel.asp:92:        XMLParser sXML, "/xslt/" & Plantilla
+./sic/panel.asp:111:        XMLParser sXML, "/xslt/" & Plantilla
+./sic/panel.asp:125:    XMLParser sXML, "/xslt/" & Plantilla
+./sic/panel.asp:144:        XMLParser sXML, "/xslt/PasaFotos.xslt"
+./sic/panel.asp:161:    XMLParser sXML, "/xslt/ScrollTitulares.xslt"
+./sic/includes/Arbol.asp:22:	    dim sXSLT 
+./sic/includes/Arbol.asp:25:	    sXSLT="/xslt/Arbol.xslt"
+./sic/includes/Arbol.asp:26:	    'sXSLT="/xslt/ArbolScormL.xslt"
+./sic/includes/Arbol.asp:28:	    sXSLT="/xslt/ArbolRecursos.xslt"
+./sic/includes/Arbol.asp:60:		    XMLParser sXML,sXSLT
+./sic/includes/Copia de Arbol.asp:70:					dim sXSLT 
+./sic/includes/Copia de Arbol.asp:72:					sXSLT="/xslt/Arbol.xslt"
+./sic/includes/Copia de Arbol.asp:73:					'sXSLT="/xslt/ArbolScormL.xslt"
+./sic/includes/Copia de Arbol.asp:75:					sXSLT="/xslt/ArbolRecursos.xslt"
+./sic/includes/Copia de Arbol.asp:109:						XMLParser sXML,sXSLT
+./sic/includes/isDocFiltros.asp:11:	Dim sXML, sXSLT
+./sic/includes/admin.asp:34:        XMLParser sXML, "/sicsis/xslt/" & Plantilla
+./sic/includes/admin.asp:42:Dim oDSED, sXSLT, sXML
+./sic/includes/admin.asp:44:    sXSLT="/sicsis/xslt/menu.xslt"
+./sic/includes/admin.asp:58:	XMLParser sXML,sXSLT	
+./sic/includes/admin.asp:59:	'Response.Write "<textArea cols=80 rows=80>" & XMLParserStr(sXML,sXSLT) & "</textArea>" 
+./sic/includes/admin.asp:67:    Dim oEtiquetas,Etiquetas, i, sXML,sXSLT
+./sic/includes/admin.asp:68:    sXSLT="/sicsis/xslt/EtiSecciones.xslt"
+./sic/includes/admin.asp:92:        XMLParser sXML,sXSLT	
+./sic/includes/admin.asp:97:Sub ObtenerPaneles (ficheroXml,ficheroXslt)
+./sic/includes/admin.asp:103:        XMLParserFichero ficheroXml, "/sicsis/xslt/" & ficheroXslt
+./sic/includes/arbolFiltros.asp:88:sXSLT="/xslt/FiltrosAgrupados.xslt"
+./sic/includes/arbolFiltros.asp:90:sXSLT="/xslt/FiltrosAgrupadosRecursos.xslt"
+./sic/includes/arbolFiltros.asp:93:XMLParser sXML,sXSLT
+./sic/includes/menu.asp:2:    Dim oDSED, sXSLT, sXML
+./sic/includes/menu.asp:4:    sXSLT="/plantillas/" & DireccionPlantilla & "/xslt/menu.xslt"
+./sic/includes/menu.asp:18:	XMLParser sXML,sXSLT	
+./sic/includes/menu.asp:19:	'Response.Write "<textArea cols=80 rows=80>" & XMLParserStr(sXML,sXSLT) & "</textArea>" 
+./sic/includes/isMandarAviso.asp:248:		dim VarAso,s,Ejemplares,sXSLT,sTextoMod
+./sic/includes/isMandarAviso.asp:293:					sXMLEje = "<Elemento><Opciones><Usuario>" & Session("Usuario") & "</Usuario><Grupo>" & IdGrupo & "</Grupo><Plantilla>contenido.xslt</Plantilla></Opciones>" & sXMLEje & "</Elemento>"
+./sic/includes/isMandarAviso.asp:295:					xmlConf.loadXML sXMLEje
+./sic/includes/isMandarAviso.asp:299:					sXSLT="/xslt/PlantillasPorGrupoSTR.xslt"
+./sic/includes/isMandarAviso.asp:301:					text=XMLParserStr(sXMLEje,sXSLT)
+./sic/includes/isXMLParser.asp:2:Dim oParserXML, oParserXSL
+./sic/includes/isXMLParser.asp:6:	Set oParserXSL=Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/includes/isXMLParser.asp:9:Function XMLParser(sXML,sFicXSL)	
+./sic/includes/isXMLParser.asp:10:	If oParserXML Is Nothing Or oParserXSL Is Nothing Then
+./sic/includes/isXMLParser.asp:15:	oParserXML.loadXML(sXML)		
+./sic/includes/isXMLParser.asp:16:	oParserXSL.load(Application("IISPath") & sFicXSL)
+./sic/includes/isXMLParser.asp:17:	Response.write oParserXML.transformNode(oParserXSL)	
+./sic/includes/isXMLParser.asp:20:Function XMLParserStr(sXML,sFicXSL)	
+./sic/includes/isXMLParser.asp:21:	If oParserXML Is Nothing Or oParserXSL Is Nothing Then
+./sic/includes/isXMLParser.asp:24:	oParserXML.loadXML(sXML)		
+./sic/includes/isXMLParser.asp:25:	oParserXSL.load(Application("IISPath") & sFicXSL)
+./sic/includes/isXMLParser.asp:26:	XMLParserStr=oParserXML.transformNode(oParserXSL)
+./sic/includes/isXMLParser.asp:29:Function XMLAddParameter(sXML,XSLT,NombreParametro,ValorParametro)
+./sic/includes/isXMLParser.asp:30:	If oParserXML Is Nothing Or oParserXSL Is Nothing Then
+./sic/includes/isXMLParser.asp:34:	oParserXML.loadXML(sXML)
+./sic/includes/isXMLParser.asp:36:	oP.load(Application("IISPath") & sXSLT)
+./sic/includes/isXMLParser.asp:37:	set o=server.CreateObject("Msxml2.XSLTemplate.4.0")
+./sic/includes/isXMLParser.asp:42:	k.transform
+./sic/includes/isXMLParser.asp:46:Function XMLParserFichero(sFicXML,sFicXSL)
+./sic/includes/isXMLParser.asp:49:    'response.write sFicXSL
+./sic/includes/isXMLParser.asp:50:    If oParserXML Is Nothing Or oParserXSL Is Nothing Then
+./sic/includes/isXMLParser.asp:53:	oParserXML.load(Application("IISPath") & sFicXML)		
+./sic/includes/isXMLParser.asp:54:	oParserXSL.load(Application("IISPath") & sFicXSL)
+./sic/includes/isXMLParser.asp:55:	Response.write oParserXML.transformNode(oParserXSL)	
+./sic/includes/isXMLParser.asp:59:	Set oParserXSL=Nothing
+./sic/includes/isXMLParser.asp:63:Function XMLParserObjeto(oXML,sFicXSL)
+./sic/includes/isXMLParser.asp:64:    Set oParserXSL=Server.CreateObject("Msxml2.DOMDocument.4.0")		
+./sic/includes/isXMLParser.asp:65:	oParserXSL.load(Application("IISPath") & sFicXSL)
+./sic/includes/isXMLParser.asp:66:	Response.write oXML.transformNode(oParserXSL)	
+./sic/includes/isXMLParser.asp:67:	Set oParserXSL=Nothing
+./sic/buscarAccion.asp:54:Dim lMaxNumPag, sXSLT
+./sic/buscarAccion.asp:147:		sXSLT="/xslt/ListaEjemBus.xslt"
+./sic/buscarAccion.asp:150:		XMLParser sXML,sXSLT	
+./sic/paneles.asp:9:Dim sXSLT, oPaneles    
+./sic/paneles.asp:16:sXSLT="/xslt/paneles.xslt"
+./sic/paneles.asp:21:XMLParserObjeto oPaneles,sXSLT
+./sic/paneles.asp:23:'XMLParserObjeto oPaneles,sXSLT
+./sic/ListaPasaFotosFil.asp:13:Dim sXSLT,sXML
+./sic/ListaPasaFotosFil.asp:59:        response.Write XMLParserStr(sXML, "/xslt/PasaFotos.xslt")        
+./sic/Foro/MensajeForo.asp:94:sXMLRama = XMLParserStr (sXMLRama,"/xslt/TransformXML.xslt")
+./sic/Foro/MensajeForo.asp:108:	XMLParser sXMLRama,"/xslt/MensajeForo.xslt"
+./sic/sicsis/ListaEjemplaresPanel.asp:35:ListaEjemplares IdUsuario,Curso,26,Etiquetas,"Listado.xslt",50,"A1"
+./sic/sicsis/inicio.asp:104:$('#zdcontenido').load('ListaEtiquetasPanel.asp',{id:i});
+./sic/sicsis/inicio.asp:105:$('#zonacentral').load('ListaEjemplaresPanel.asp',{id:i});
+./sic/sicsis/inicio.asp:116:$('#zonacentral').load('ListaEjemplaresPanel.asp',valores);
+./sic/sicsis/inicio.asp:128:        $('#zonacentral').load('ListaEjemplaresPanel.asp',{id:iPanel});
+./sic/sicsis/inicio.asp:147:        <% ObtenerPaneles "../config/web.xml", "SelectorPaneles.xslt" %>
+./sic/CargarCuerpo.asp:26:    Dim sXSLT, oPaneles, oPanel, sDirPaneles, lXSLT 
+./sic/CargarCuerpo.asp:82:    sXSLT="/plantillas/" & DirPlantilla & "/xslt/paneles.xslt"           
+./sic/CargarCuerpo.asp:83:    XMLParserObjeto oPaneles,sXSLT
+./sic/CargarCuerpo.asp:85:    'XMLParserObjeto oPaneles,sXSLT
+./sic/panelvisor.asp:90:    Dim sXSLT, oPaneles, oDatos
+./sic/panelvisor.asp:154:        XMLParser sXML, "/xslt/" & Plantilla
+./sic/panelvisor.asp:172:        XMLParser sXML, "/xslt/" & Plantilla
+./sic/panelvisor.asp:185:    XMLParser sXML, "/xslt/" & Plantilla
+./sic/panelvisor.asp:204:        XMLParser sXML, "/xslt/PasaFotos.xslt"
+./sic/ParticularVer.asp:13:Dim sXSLT,sXML
+./sic/ParticularVer.asp:148:		'sXSLT="c" & oDSED.Elementos("k" & IdElemento).NombreTabla & ".xslt"
+./sic/ParticularVer.asp:151:				sXSLT = "/xslt/ccontenidoMensajeForo.xslt"
+./sic/ParticularVer.asp:153:				sXMLEle = "<Elemento><Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Plantilla>contenido.xslt</Plantilla><Nivel>0</Nivel><Editar>0</Editar></Opciones>" & sXMLEle & "</Elemento>"
+./sic/ParticularVer.asp:154:				sXSLT = "/xslt/contenidoActividad.xslt"
+./sic/ParticularVer.asp:167:				sXSLT="/xslt/contenidoTareas.xslt"
+./sic/ParticularVer.asp:168:				'sXSLT="/xslt/ccontenidoGenerico.xslt"	
+./sic/ParticularVer.asp:172:				'sXMLEle = "<Elemento><Opciones><Usuario>" & Session("Usuario") & "</Usuario><Grupo>" & Session("Curso") & "</Grupo><Plantilla>contenido.xslt</Plantilla></Opciones>" & sXMLEle & "</Elemento>"
+./sic/ParticularVer.asp:173:				sXMLEle = "<Elemento><Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Plantilla>contenido.xslt</Plantilla><Nivel>0</Nivel><Editar>0</Editar></Opciones>" & sXMLEle & "</Elemento>"
+./sic/ParticularVer.asp:176:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=0]/prevision").text
+./sic/ParticularVer.asp:178:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=" & IdElemento & "]/prevision").text
+./sic/ParticularVer.asp:182:				        'sXSLT="/xslt/PlantillasFormacion.xslt"					    
+./sic/ParticularVer.asp:183:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=0]/vision").text				    
+./sic/ParticularVer.asp:185:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=" & IdElemento & "]/vision").text
+./sic/ParticularVer.asp:191:		''	sXSLT = "/xslt/ccontenidoMensajeForo.xslt"
+./sic/ParticularVer.asp:193:		''	sXSLT = "/xslt/contenidoActividad.xslt"
+./sic/ParticularVer.asp:195:		'	sXSLT="/xslt/ccontenidoGenerico.xslt"
+./sic/ParticularVer.asp:196:		''	sXMLEle = "<Elemento><Opciones><Usuario>" & Session("Usuario") & "</Usuario><Grupo>" & Session("Curso") & "</Grupo><Plantilla>contenido.xslt</Plantilla></Opciones>" & sXMLEle & "</Elemento>"
+./sic/ParticularVer.asp:197:		''	sXSLT="/xslt/PlantillasFormacion.xslt"
+./sic/ParticularVer.asp:214:		XMLParser sXML,sXSLT
+./sic/VerUsuarios.asp:13:Dim sXSLT,sXML
+./sic/VerUsuarios.asp:148:		'sXSLT="c" & oDSED.Elementos("k" & IdElemento).NombreTabla & ".xslt"
+./sic/VerUsuarios.asp:151:				sXSLT = "/xslt/ccontenidoMensajeForo.xslt"
+./sic/VerUsuarios.asp:153:				sXMLEle = "<Elemento><Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Plantilla>contenido.xslt</Plantilla><Nivel>0</Nivel><Editar>0</Editar></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerUsuarios.asp:154:				sXSLT = "/xslt/contenidoActividad.xslt"
+./sic/VerUsuarios.asp:167:				sXSLT="/xslt/contenidoTareas.xslt"
+./sic/VerUsuarios.asp:168:				'sXSLT="/xslt/ccontenidoGenerico.xslt"	
+./sic/VerUsuarios.asp:172:				'sXMLEle = "<Elemento><Opciones><Usuario>" & Session("Usuario") & "</Usuario><Grupo>" & Session("Curso") & "</Grupo><Plantilla>contenido.xslt</Plantilla></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerUsuarios.asp:173:				sXMLEle = "<Elemento><Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Plantilla>contenido.xslt</Plantilla><Nivel>0</Nivel><Editar>0</Editar></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerUsuarios.asp:176:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=0]/prevision").text
+./sic/VerUsuarios.asp:178:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=" & IdElemento & "]/prevision").text
+./sic/VerUsuarios.asp:182:				        'sXSLT="/xslt/PlantillasFormacion.xslt"					    
+./sic/VerUsuarios.asp:183:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=0]/vision").text				    
+./sic/VerUsuarios.asp:185:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=" & IdElemento & "]/vision").text
+./sic/VerUsuarios.asp:191:		''	sXSLT = "/xslt/ccontenidoMensajeForo.xslt"
+./sic/VerUsuarios.asp:193:		''	sXSLT = "/xslt/contenidoActividad.xslt"
+./sic/VerUsuarios.asp:195:		'	sXSLT="/xslt/ccontenidoGenerico.xslt"
+./sic/VerUsuarios.asp:196:		''	sXMLEle = "<Elemento><Opciones><Usuario>" & Session("Usuario") & "</Usuario><Grupo>" & Session("Curso") & "</Grupo><Plantilla>contenido.xslt</Plantilla></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerUsuarios.asp:197:		''	sXSLT="/xslt/PlantillasFormacion.xslt"
+./sic/VerUsuarios.asp:214:		XMLParser sXML,sXSLT
+./sic/PasaFotos.asp:36:            XMLParser sXML, "/xslt/Fotos.xslt"
+./sic/PasaFotos.asp:50:        sXMLEje=sXMLEje + XMLParserStr(sXML, "/xslt/Fotos.xslt")
+./sic/PasaFotos.asp:51:		xmlConf.loadXML(sXMLEje)
+./sic/PasaFotos.asp:68:                xmlEje.loadXML(sXMLEle)
+./sic/inicioEnero2008.asp:78:        XMLParser oXML.xml,"/xslt/enlace.xslt"%>
+./sic/ListaEjemInd.asp:49:	dim sXSLT 
+./sic/ListaEjemInd.asp:50:	sXSLT="/xslt/Arbol.xslt"
+./sic/ListaEjemInd.asp:81:		'XMLParser sXML,sXSLT
+./sic/ListaEjemInd.asp:87:             xmlConf.loadXML(sXML)
+./sic/ListaEjemInd.asp:111:            XMLParser sXML,sXSLT
+./sic/inicio.asp:101:                XMLParser oXML.xml,"/plantillas/" & DirPlantilla & "/xslt/enlace.xslt"
+./sic/inicio.asp:119:        <%Dim oNodGeneral, oNodDir, lXSLT
+./sic/inicio.asp:125:            lXSLT="/plantillas/" & DirPlantilla & "/xslt/logos.xslt"         
+./sic/inicio.asp:126:            XMLParser oXML.xml,lXSLT
+./sic/recordar.asp:138:        <%Dim oNodGeneral, oNodDir, lXSLT
+./sic/recordar.asp:144:            lXSLT="/plantillas/" & DirPlantilla & "/xslt/logos.xslt"         
+./sic/recordar.asp:145:            XMLParser oXML.xml,lXSLT
+./sic/VerEjemplar.asp:13:Dim sXSLT,sXML
+./sic/VerEjemplar.asp:223:		'sXSLT="c" & oDSED.Elementos("k" & IdElemento).NombreTabla & ".xslt"
+./sic/VerEjemplar.asp:226:				sXSLT = "/xslt/ccontenidoMensajeForo.xslt"
+./sic/VerEjemplar.asp:228:				sXMLEle = "<Elemento><Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Plantilla>contenido.xslt</Plantilla><Nivel>0</Nivel><Editar>0</Editar></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerEjemplar.asp:229:				sXSLT = "/xslt/contenidoActividad.xslt"
+./sic/VerEjemplar.asp:242:				sXSLT="/xslt/contenidoTareas.xslt"
+./sic/VerEjemplar.asp:243:				'sXSLT="/xslt/ccontenidoGenerico.xslt"	
+./sic/VerEjemplar.asp:247:				'sXMLEle = "<Elemento><Opciones><Usuario>" & Session("Usuario") & "</Usuario><Grupo>" & Session("Curso") & "</Grupo><Plantilla>contenido.xslt</Plantilla></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerEjemplar.asp:248:				sXMLEle = "<Elemento><Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Plantilla>contenido.xslt</Plantilla><Nivel>0</Nivel><Editar>0</Editar></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerEjemplar.asp:249:				sXSLT="/xslt/PlantillasFormacion.xslt"	
+./sic/VerEjemplar.asp:252:		''	sXSLT = "/xslt/ccontenidoMensajeForo.xslt"
+./sic/VerEjemplar.asp:254:		''	sXSLT = "/xslt/contenidoActividad.xslt"
+./sic/VerEjemplar.asp:256:		'	sXSLT="/xslt/ccontenidoGenerico.xslt"
+./sic/VerEjemplar.asp:257:		''	sXMLEle = "<Elemento><Opciones><Usuario>" & Session("Usuario") & "</Usuario><Grupo>" & Session("Curso") & "</Grupo><Plantilla>contenido.xslt</Plantilla></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerEjemplar.asp:258:		''	sXSLT="/xslt/PlantillasFormacion.xslt"
+./sic/VerEjemplar.asp:263:		XMLParser sXML,sXSLT
+./sic/ListaEjemFil.asp:18:Dim sXSLT,sXML
+./sic/ListaEjemFil.asp:46:sXSLT="/xslt/ListaEjemFil.xslt"
+./sic/ListaEjemFil.asp:61:		     xmlConf.loadXML(sXML)
+./sic/ListaEjemFil.asp:82:    XMLParser sXMLs,sXSLT
+./sic/scrollTitulares.asp:33:    XMLParser sXML, "/xslt/Noticias.xslt"
+./sic/ListaEjemFotosFil.asp:18:Dim sXSLT,sXML
+./sic/ListaEjemFotosFil.asp:97:		         xmlConf.loadXML(sXML)
+./sic/ListaEjemFotosFil.asp:134:        sXSLT= "/xslt/" + Trim(oXML.selectSingleNode("web/zonas/listados/lista").text)
+./sic/ListaEjemFotosFil.asp:136:        sXSLT="/xslt/ListaEjemFil.xslt"
+./sic/ListaEjemFotosFil.asp:138:    XMLParser sXMLs,sXSLT
+./sic/ListaEjemFotosFil.asp:151:            sXSLT= "/xslt/" + Trim(oXML.selectSingleNode("web/zonas/listados/pasafotos").text)
+./sic/ListaEjemFotosFil.asp:153:            sXSLT="/xslt/PasaFotos.xslt"
+./sic/ListaEjemFotosFil.asp:155:        response.Write XMLParserStr(sXML,sXSLT)%>
+
+===== RESPONSE.REDIRECT =====
+./sic/logearfuera.asp:6:    Response.Redirect "inicio.asp"
+./sic/clave.asp:8:	Response.Redirect "inicio.asp"
+./sic/includes/Copia de Arbol.asp:11:	Response.Redirect "../Avisos/Aviso2.htm"
+./sic/includes/Copia de Arbol.asp:28:		Response.Redirect "curso.asp"
+./sic/includes/config.asp:60:        response.Redirect "inicio.asp"
+./sic/includes/config.asp:62:        response.Redirect "clave.asp"
+./sic/Foro/GuardaMensaje.asp:160:	Response.Redirect "MensajeForo.asp?F=" & o.Campos("F").Valor & "&id=" & id
+./sic/Foro/BorrarMensaje.asp:36:Response.Redirect "MensajeForo.asp?F=" & o.Campos("F").Valor & "&id=" & id
+./sic/Foro/BorrarMensaje.asp:53:	Response.Redirect "MensajeForo.asp?F=" & o.Campos("F").Valor & "&id=" & id
+./sic/Foro/CreaMensaje.asp:111:Response.Redirect "MensajeForo.asp?F=" & o.Campos("F").Valor & "&id=" & id
+./sic/Foro/CreaForo.asp:88:		Response.Redirect "../avisos/Aviso2.htm"
+./sic/sicsis/DocGuardar.asp:4:if Session("UserId") & "" = "" then Response.Redirect("index.htm")%>
+./sic/sicsis/nuevo.asp:8:		Response.Redirect "admin.asp"
+./sic/sicsis/ListaEjemplaresPanel.asp:8:'    response.Redirect "../admin.asp"
+./sic/sicsis/inicio.asp:5:    response.Redirect "../admin.asp"
+./sic/sicsis/ListaEtiquetasPanel.asp:8:'    response.Redirect "../admin.asp"
+./sic/admin.asp:23:	    Response.Redirect "sicsis/inicio.asp"
+./sic/admin.asp:28:	'    Response.Redirect "../inicio.asp"
+./sic/ParticularVer.asp:170:				Response.Redirect "../test/EditarNuevo.asp?tipotest="& IdEjemplar
+./sic/VerUsuarios.asp:170:				Response.Redirect "../test/EditarNuevo.asp?tipotest="& IdEjemplar
+./sic/VerEjemplar.asp:245:				Response.Redirect "../test/EditarNuevo.asp?tipotest="& IdEjemplar
+./sic/nimad/Inicio.asp:11:	    Response.Redirect "../inicio.asp"

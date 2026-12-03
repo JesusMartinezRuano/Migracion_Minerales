@@ -1,0 +1,1579 @@
+===== ARCHIVOS ASP =====
+./sic/admin.asp
+./sic/buscarAccion.asp
+./sic/buscarCuerpo.asp
+./sic/CargarCuerpo.asp
+./sic/clave.asp
+./sic/EnlaceExterno.asp
+./sic/Foro/BorrarMensaje.asp
+./sic/Foro/CreaForo.asp
+./sic/Foro/CreaMensaje.asp
+./sic/Foro/GuardaMensaje.asp
+./sic/Foro/MensajeForo.asp
+./sic/includes/admin.asp
+./sic/includes/Arbol.asp
+./sic/includes/arbolFiltros.asp
+./sic/includes/config.asp
+./sic/includes/Copia de Arbol.asp
+./sic/includes/isAvisos.asp
+./sic/includes/isDocFiltros.asp
+./sic/includes/IsDocGuardar.asp
+./sic/includes/isDocNuevoEditar.asp
+./sic/includes/isMandarAviso.asp
+./sic/includes/isNivelPub.asp
+./sic/includes/isXMLParser.asp
+./sic/includes/menu.asp
+./sic/inicio.asp
+./sic/inicioEnero2008.asp
+./sic/ListaEjemFil.asp
+./sic/ListaEjemFotosFilAjax.asp
+./sic/ListaEjemFotosFil.asp
+./sic/ListaEjemInd.asp
+./sic/ListaPasaFotosFil.asp
+./sic/logear.asp
+./sic/logearfuera.asp
+./sic/nimad/Inicio.asp
+./sic/panel.asp
+./sic/paneles.asp
+./sic/panelvisor.asp
+./sic/ParticularVer.asp
+./sic/PasaFotos.asp
+./sic/recordar2.asp
+./sic/recordar.asp
+./sic/scrollTitulares.asp
+./sic/sicsis/DocGuardar.asp
+./sic/sicsis/inicio.asp
+./sic/sicsis/ListaEjemplaresPanel.asp
+./sic/sicsis/ListaEtiquetasPanel.asp
+./sic/sicsis/nuevo.asp
+./sic/VerEjemplar.asp
+./sic/VerUsuarios.asp
+
+===== INCLUDES ASP =====
+./sic/recordar2.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/recordar2.asp:6:<!--#INCLUDE file="includes/config.asp"-->
+./sic/ListaEjemFotosFilAjax.asp:4:<!--#INCLUDE file="includes/config.asp"-->
+./sic/ListaEjemFotosFilAjax.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/clave.asp:12:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/clave.asp:13:<!--#INCLUDE file="includes/config.asp"-->
+./sic/panel.asp:4:<!--#INCLUDE file="includes/config.asp"-->
+./sic/panel.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/includes/Copia de Arbol.asp:1:<!--#INCLUDE file="isXMLParser.asp"-->
+./sic/includes/isDocFiltros.asp:31:	<!--#INCLUDE file="arbolFiltros.asp"-->	
+./sic/includes/IsDocGuardar.asp:1:<!--#INCLUDE file="../includes/isAvisos.asp"-->
+./sic/includes/IsDocGuardar.asp:2:<!--#INCLUDE file="../includes/isMandarAviso.asp"-->
+./sic/includes/IsDocGuardar.asp:3:<!--#INCLUDE file="../includes/isXMLParser.asp"-->
+./sic/buscarAccion.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/buscarAccion.asp:6:<!--#INCLUDE file="includes/config.asp"-->
+./sic/buscarAccion.asp:7:<!--#INCLUDE file="includes/menu.asp"-->
+./sic/paneles.asp:4:<!--#INCLUDE file="includes/config.asp"-->
+./sic/paneles.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/ListaPasaFotosFil.asp:4:<!--#INCLUDE file="includes/config.asp"-->
+./sic/ListaPasaFotosFil.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/Foro/GuardaMensaje.asp:2:<!--#INCLUDE file="../includes/isMandarAviso.asp"-->
+./sic/Foro/GuardaMensaje.asp:3:<!--#INCLUDE file="../includes/isXMLParser.asp"-->
+./sic/Foro/CreaMensaje.asp:4:<!--#INCLUDE file="../includes/isMandarAviso.asp"-->
+./sic/Foro/CreaMensaje.asp:5:<!--#INCLUDE file="../includes/isXMLParser.asp"-->
+./sic/sicsis/DocGuardar.asp:21:<!--#INCLUDE file="../includes/isDocGuardar.asp"-->
+./sic/sicsis/nuevo.asp:11:<!--#INCLUDE file="../includes/isDocNuevoEditar.asp"-->
+./sic/sicsis/nuevo.asp:12:<!--#INCLUDE file="../includes/isXMLParser.asp"-->
+./sic/sicsis/nuevo.asp:13:<!--#INCLUDE file="../includes/config.asp"-->
+./sic/sicsis/nuevo.asp:14:<!--#INCLUDE file="../includes/admin.asp"-->
+./sic/sicsis/ListaEjemplaresPanel.asp:4:<!--#INCLUDE file="../includes/isXMLParser.asp"-->
+./sic/sicsis/ListaEjemplaresPanel.asp:5:<!--#INCLUDE file="../includes/config.asp"-->
+./sic/sicsis/ListaEjemplaresPanel.asp:6:<!--#INCLUDE file="../includes/admin.asp"-->
+./sic/sicsis/inicio.asp:10:<!--#INCLUDE file="../includes/isXMLParser.asp"-->
+./sic/sicsis/inicio.asp:11:<!--#INCLUDE file="../includes/config.asp"-->
+./sic/sicsis/inicio.asp:12:<!--#INCLUDE file="../includes/admin.asp"-->
+./sic/sicsis/ListaEtiquetasPanel.asp:4:<!--#INCLUDE file="../includes/isXMLParser.asp"-->
+./sic/sicsis/ListaEtiquetasPanel.asp:5:<!--#INCLUDE file="../includes/config.asp"-->
+./sic/sicsis/ListaEtiquetasPanel.asp:6:<!--#INCLUDE file="../includes/admin.asp"-->
+./sic/CargarCuerpo.asp:10:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/CargarCuerpo.asp:11:<!--#INCLUDE file="includes/config.asp"-->
+./sic/CargarCuerpo.asp:12:<!--#INCLUDE file="includes/menu.asp"-->
+./sic/panelvisor.asp:4:<!--#INCLUDE file="includes/config.asp"-->
+./sic/panelvisor.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/admin.asp:3:<!--#INCLUDE file="includes/isNivelPub.asp"-->
+./sic/admin.asp:4:<!--#INCLUDE file="includes/config.asp"-->
+./sic/ParticularVer.asp:4:<!--#INCLUDE file="includes/config.asp"-->
+./sic/ParticularVer.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/VerUsuarios.asp:4:<!--#INCLUDE file="includes/config.asp"-->
+./sic/VerUsuarios.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/PasaFotos.asp:4:<!--#INCLUDE file="includes/config.asp"-->
+./sic/PasaFotos.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/buscarCuerpo.asp:11:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/buscarCuerpo.asp:12:<!--#INCLUDE file="includes/config.asp"-->
+./sic/buscarCuerpo.asp:13:<!--#INCLUDE file="includes/menu.asp"-->
+./sic/inicioEnero2008.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/inicioEnero2008.asp:6:<!--#INCLUDE file="includes/config.asp"-->
+./sic/inicioEnero2008.asp:7:<!--#INCLUDE file="includes/menu.asp"-->
+./sic/ListaEjemInd.asp:2:<!--#INCLUDE file="includes/config.asp"-->
+./sic/ListaEjemInd.asp:3:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/inicio.asp:6:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/inicio.asp:7:<!--#INCLUDE file="includes/config.asp"-->
+./sic/recordar.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/recordar.asp:6:<!--#INCLUDE file="includes/config.asp"-->
+./sic/VerEjemplar.asp:4:<!--#INCLUDE file="includes/config.asp"-->
+./sic/VerEjemplar.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/ListaEjemFil.asp:4:<!--#INCLUDE file="includes/config.asp"-->
+./sic/ListaEjemFil.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/scrollTitulares.asp:4:<!--#INCLUDE file="includes/config.asp"-->
+./sic/scrollTitulares.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/ListaEjemFotosFil.asp:4:<!--#INCLUDE file="includes/config.asp"-->
+./sic/ListaEjemFotosFil.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+
+===== CONEXIONES / OBJETOS DSED =====
+./sic/recordar2.asp:4:Dim oXML, IdUsuario, Curso, Filtros, WebElementos,DirPlantilla,PanelInicial%>
+./sic/recordar2.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/recordar2.asp:7:<%Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,PanelInicial,"")
+./sic/recordar2.asp:12:		set oConn = Server.CreateObject("ADODB.Connection")
+./sic/recordar2.asp:13:		set oCmd = Server.CreateObject("ADODB.Command")	
+./sic/recordar2.asp:15:		oCmd.ActiveConnection = oConn
+./sic/recordar2.asp:16:		oCmd.CommandText = "Select * from SegUsuarios Where NombreEntrada=? and Correo=?"
+./sic/recordar2.asp:19:		set oRd = oCmd.Execute
+./sic/recordar2.asp:33:<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es-es" lang="es-es">
+./sic/recordar2.asp:39:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguaje").text) >0 Then %>
+./sic/recordar2.asp:40:        <meta name="languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguaje").text %>" />
+./sic/recordar2.asp:42:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text) >0 Then %>
+./sic/recordar2.asp:43:        <meta name="DC.Languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text %>" />
+./sic/recordar2.asp:45:    <% if Len(oXML.selectSingleNode("web/zonas/metas/fecha").text) >0 Then %>
+./sic/recordar2.asp:46:        <meta name="date" content="<%= oXML.selectSingleNode("web/zonas/metas/fecha").text %>" />
+./sic/recordar2.asp:48:    <% if Len(oXML.selectSingleNode("web/zonas/metas/autor").text) >0 Then %>
+./sic/recordar2.asp:49:        <meta name="author" content="<%= oXML.selectSingleNode("web/zonas/metas/autor").text %>" />
+./sic/recordar2.asp:51:    <% if Len(oXML.selectSingleNode("web/zonas/metas/descripcion").text) >0 Then %>
+./sic/recordar2.asp:52:        <meta name="description" content="<%= oXML.selectSingleNode("web/zonas/metas/descripcion").text %>" />
+./sic/recordar2.asp:54:    <% if Len(oXML.selectSingleNode("web/zonas/metas/claves").text) >0 Then %>
+./sic/recordar2.asp:55:        <meta name="keywords" content="<%= oXML.selectSingleNode("web/zonas/metas/claves").text %>" />
+./sic/recordar2.asp:57:    <% if Len(oXML.selectSingleNode("web/zonas/metas/url").text) >0 Then %>
+./sic/recordar2.asp:58:        <meta name="DC.Identifier" content="<%= oXML.selectSingleNode("web/zonas/metas/url").text %>" />
+./sic/recordar2.asp:60:    <% if Len(oXML.selectSingleNode("web/zonas/metas/responsable").text) >0 Then %>
+./sic/recordar2.asp:61:        <meta name="DC.Publisher" content="<%= oXML.selectSingleNode("web/zonas/metas/responsable").text %>" />
+./sic/recordar2.asp:63:    <% if Len(oXML.selectSingleNode("web/zonas/metas/indexacion").text) >0 Then %>
+./sic/recordar2.asp:64:        <meta name="robots" content="<%= oXML.selectSingleNode("web/zonas/metas/indexacion").text %>" />
+./sic/recordar2.asp:66:    <% if Len(oXML.selectSingleNode("web/zonas/metas/indexacion").text) >0 Then %>
+./sic/recordar2.asp:67:        <meta name="robots" content="<%= oXML.selectSingleNode("web/zonas/metas/indexacion").text %>" />
+./sic/recordar2.asp:69:    <% if Len(oXML.selectSingleNode("web/zonas/metas/copyright").text) >0 Then %>
+./sic/recordar2.asp:70:        <meta name="copyright" content="<%= oXML.selectSingleNode("web/zonas/metas/copyright").text %>" />
+./sic/recordar2.asp:73:    <%If Len(oXML.selectSingleNode("web/zonas/plantilla").text)>0 Then
+./sic/recordar2.asp:74:        DirPlantilla = oXML.selectSingleNode("web/zonas/plantilla").text%>
+./sic/recordar2.asp:75:    <link href="plantillas/<%=oXML.selectSingleNode("web/zonas/plantilla").text%>/style/estilo.css" rel="stylesheet" type="text/css" />
+./sic/recordar2.asp:79:    <title><% response.write oXML.selectSingleNode("web/zonas/titulo").text %></title>   
+./sic/recordar2.asp:80:    <%If Len(oXML.selectSingleNode("web/zonas/icono").text)>0 Then%>
+./sic/recordar2.asp:81:        <link rel="shortcut icon" href="imagenes/<% response.write oXML.selectSingleNode("web/zonas/icono").text %>" />
+./sic/recordar2.asp:88:        If Not oXML.selectSingleNode("web/zonas/cabecera/codigo") Is Nothing Then
+./sic/recordar2.asp:89:            sCodigo=Trim(oXML.selectSingleNode("web/zonas/cabecera/codigo").xml)   '¿Para que se hace esto?   trim() Elimina los espacios iniciales y finales de una cadena  
+./sic/recordar2.asp:102:                <%inicioXMLParser()%>
+./sic/recordar2.asp:153:    <%If Not oXML.selectSingleNode("web/zonas/pie") Is Nothing Then
+./sic/recordar2.asp:154:        sCodigo=oXML.selectSingleNode("web/zonas/pie").text
+./sic/recordar2.asp:163:        <%Dim oNodGeneral, oNodDir, lXSLT
+./sic/recordar2.asp:164:        If Not oXML.selectSingleNode("web/zonas/logos/logo") Is Nothing Then
+./sic/recordar2.asp:165:            Set oNodGeneral=oXML.selectSingleNode("web/general")
+./sic/recordar2.asp:166:            Set oNodDir=oXML.createElement("directorio")
+./sic/recordar2.asp:168:            oXML.selectSingleNode("web").insertBefore oNodDir, oNodGeneral
+./sic/recordar2.asp:169:            lXSLT="/plantillas/" & DirPlantilla & "/xslt/logos.xslt"         
+./sic/recordar2.asp:170:            XMLParser oXML.xml,lXSLT
+./sic/recordar2.asp:176:<%FinXMLParser
+./sic/recordar2.asp:177:Set oXML=Nothing%>
+./sic/ListaEjemFotosFilAjax.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/ListaEjemFotosFilAjax.asp:6:<%Dim oXML, Curso, Filtros, WebElementos, Arbol
+./sic/ListaEjemFotosFilAjax.asp:7:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,Arbol,"")
+./sic/ListaEjemFotosFilAjax.asp:11:If Len(oXML.selectSingleNode("web/prevision").text)>0 Then
+./sic/ListaEjemFotosFilAjax.asp:12:    Prevision=Trim(oXML.selectSingleNode("web/prevision").text)
+./sic/ListaEjemFotosFilAjax.asp:14:Dim oDSED
+./sic/ListaEjemFotosFilAjax.asp:18:Dim sXSLT,sXML
+./sic/ListaEjemFotosFilAjax.asp:19:Dim Registros,lmaxnumpag,Pagina,xmlConf,oCampos,oCampo,sXMLs,IdEle,IdEje
+./sic/ListaEjemFotosFilAjax.asp:33:If Len(oXML.selectSingleNode("web/zonas/listados/orden").text)>0 Then
+./sic/ListaEjemFotosFilAjax.asp:34:    sOrden=Trim(oXML.selectSingleNode("web/zonas/listados/orden").text)
+./sic/ListaEjemFotosFilAjax.asp:38:If Len(oXML.selectSingleNode("web/zonas/listados/registros").text)>0 Then
+./sic/ListaEjemFotosFilAjax.asp:39:    Registros=Trim(oXML.selectSingleNode("web/zonas/listados/registros").text)
+./sic/ListaEjemFotosFilAjax.asp:43:Set oDSED=Server.CreateObject(Application("DLL") & ".Principal")
+./sic/ListaEjemFotosFilAjax.asp:44:oDSED.Conexion = Application("Conexion")		
+./sic/ListaEjemFotosFilAjax.asp:45:If oDSED.GetMetaInformacion(IdUsuario,webElementos) Then
+./sic/ListaEjemFotosFilAjax.asp:46:	Dim sPath, sXMLEle	
+./sic/ListaEjemFotosFilAjax.asp:48:	InicioXMLParser
+./sic/ListaEjemFotosFilAjax.asp:49:	sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "ISO-8859-1" & chr(34) & "?>"
+./sic/ListaEjemFotosFilAjax.asp:50:	sXMLs="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "ISO-8859-1" & chr(34) & "?><Raiz>"
+./sic/ListaEjemFotosFilAjax.asp:51:    sXMLs=sXMLs & "<PexWebSisPrevision01>" & Prevision & "</PexWebSisPrevision01>"
+./sic/ListaEjemFotosFilAjax.asp:54:	    sXMLEle=oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,,sOrden,True,False,Curso,False,"",,,,,,True)
+./sic/ListaEjemFotosFilAjax.asp:55:        sXMLs=sXMLs & "<PagActual>" & Pagina & "</PagActual>"
+./sic/ListaEjemFotosFilAjax.asp:56:        sXMLs=sXMLs & "<Paginas>" & lmaxnumpag & "</Paginas>"
+./sic/ListaEjemFotosFilAjax.asp:57:        sXMLs=sXMLs & "<Filtros>" & sFiltros & "</Filtros>"
+./sic/ListaEjemFotosFilAjax.asp:58:        sXMLs=sXMLs & "<Orden>" & sOrden & "</Orden>"
+./sic/ListaEjemFotosFilAjax.asp:59:        sXMLs=sXMLs & "<Elementos></Elementos>"
+./sic/ListaEjemFotosFilAjax.asp:60:        If Len(sXMLEle)>0 Then	        
+./sic/ListaEjemFotosFilAjax.asp:61:	        sXML=sXML & sXMLEle
+./sic/ListaEjemFotosFilAjax.asp:63:	         Set xmlConf = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/ListaEjemFotosFilAjax.asp:64:	         xmlConf.loadXML(sXML)
+./sic/ListaEjemFotosFilAjax.asp:65:	         Set oCampos= xmlConf.SelectNodes("ListaEjemplar/Ejemplar")		     
+./sic/ListaEjemFotosFilAjax.asp:67:	            sXMLs = sXMLs & "<ListaEjemplar>"
+./sic/ListaEjemFotosFilAjax.asp:71:	                sXMLEle=oDSED.EjemplarXML (IdEle,IdEje,CLng(IdUsuario),sPath,,,,True)
+./sic/ListaEjemFotosFilAjax.asp:72:	                sXMLs=sXMLs & "<Ejemplar><Datos>" & sXMLEle & "</Datos></Ejemplar>"
+./sic/ListaEjemFotosFilAjax.asp:74:	            sXMLs = sXMLs & "</ListaEjemplar>"
+./sic/ListaEjemFotosFilAjax.asp:78:        sXMLEle= oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,IdElemParticular,sOrden,True,True,Curso,True,"",,,,,,True)	
+./sic/ListaEjemFotosFilAjax.asp:79:        sXMLs=sXMLs & "<PagActual>" & Pagina & "</PagActual>"
+./sic/ListaEjemFotosFilAjax.asp:80:	    sXMLs=sXMLs & "<Paginas>" & lmaxnumpag & "</Paginas>"
+./sic/ListaEjemFotosFilAjax.asp:81:	    sXMLs=sXMLs & "<Filtros>" & sFiltros & "</Filtros>"
+./sic/ListaEjemFotosFilAjax.asp:82:	    sXMLs=sXMLs & "<Orden>" & sOrden & "</Orden>"
+./sic/ListaEjemFotosFilAjax.asp:83:	    sXMLs=sXMLs & "<Elementos>" & IdElemParticular & "</Elementos>"
+./sic/ListaEjemFotosFilAjax.asp:84:        sXMLs=sXMLs &sXMLEle
+./sic/ListaEjemFotosFilAjax.asp:86:    sXMLs=sXMLs & "</Raiz>"
+./sic/ListaEjemFotosFilAjax.asp:87:    Response.ContentType = "text/xml"
+./sic/ListaEjemFotosFilAjax.asp:89:    Response.Write "<?xml version='1.0' encoding='utf-8'?>"%>
+./sic/ListaEjemFotosFilAjax.asp:93:    If Len(oXML.selectSingleNode("web/zonas/listados/registros").text)>0 Then
+./sic/ListaEjemFotosFilAjax.asp:94:        sXSLT= "/xslt/" + Trim(oXML.selectSingleNode("web/zonas/listados/lista").text)
+./sic/ListaEjemFotosFilAjax.asp:96:        sXSLT="/xslt/ListaEjemFil.xslt"
+./sic/ListaEjemFotosFilAjax.asp:98:    XMLParser sXMLs,sXSLT
+./sic/ListaEjemFotosFilAjax.asp:99:    'response.Write "<textarea cols=80 rows=40>" & sxmls &"</textarea>"
+./sic/ListaEjemFotosFilAjax.asp:103:    <%FinXMLParser
+./sic/ListaEjemFotosFilAjax.asp:105:Set oDSED=Nothing%>
+./sic/clave.asp:4:Dim oDSED
+./sic/clave.asp:5:set oDSED=Server.CreateObject(Application("DLL") & ".Acceso")
+./sic/clave.asp:6:oDSED.Conexion = Application("Conexion")
+./sic/clave.asp:7:if oDSED.Validar(false) then	
+./sic/clave.asp:11:Dim oXML, IdUsuario, Curso, Filtros, WebElementos,DirPlantilla,PanelInicial%>
+./sic/clave.asp:12:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/clave.asp:14:<%Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,PanelInicial,"")%>
+./sic/clave.asp:16:<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es-es" lang="es-es">
+./sic/clave.asp:22:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguaje").text) >0 Then %>
+./sic/clave.asp:23:        <meta name="languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguaje").text %>" />
+./sic/clave.asp:25:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text) >0 Then %>
+./sic/clave.asp:26:        <meta name="DC.Languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text %>" />
+./sic/clave.asp:28:    <% if Len(oXML.selectSingleNode("web/zonas/metas/fecha").text) >0 Then %>
+./sic/clave.asp:29:        <meta name="date" content="<%= oXML.selectSingleNode("web/zonas/metas/fecha").text %>" />
+./sic/clave.asp:31:    <% if Len(oXML.selectSingleNode("web/zonas/metas/autor").text) >0 Then %>
+./sic/clave.asp:32:        <meta name="author" content="<%= oXML.selectSingleNode("web/zonas/metas/autor").text %>" />
+./sic/clave.asp:34:    <% if Len(oXML.selectSingleNode("web/zonas/metas/descripcion").text) >0 Then %>
+./sic/clave.asp:35:        <meta name="description" content="<%= oXML.selectSingleNode("web/zonas/metas/descripcion").text %>" />
+./sic/clave.asp:37:    <% if Len(oXML.selectSingleNode("web/zonas/metas/claves").text) >0 Then %>
+./sic/clave.asp:38:        <meta name="keywords" content="<%= oXML.selectSingleNode("web/zonas/metas/claves").text %>" />
+./sic/clave.asp:40:    <% if Len(oXML.selectSingleNode("web/zonas/metas/url").text) >0 Then %>
+./sic/clave.asp:41:        <meta name="DC.Identifier" content="<%= oXML.selectSingleNode("web/zonas/metas/url").text %>" />
+./sic/clave.asp:43:    <% if Len(oXML.selectSingleNode("web/zonas/metas/responsable").text) >0 Then %>
+./sic/clave.asp:44:        <meta name="DC.Publisher" content="<%= oXML.selectSingleNode("web/zonas/metas/responsable").text %>" />
+./sic/clave.asp:46:    <% if Len(oXML.selectSingleNode("web/zonas/metas/indexacion").text) >0 Then %>
+./sic/clave.asp:47:        <meta name="robots" content="<%= oXML.selectSingleNode("web/zonas/metas/indexacion").text %>" />
+./sic/clave.asp:49:    <% if Len(oXML.selectSingleNode("web/zonas/metas/indexacion").text) >0 Then %>
+./sic/clave.asp:50:        <meta name="robots" content="<%= oXML.selectSingleNode("web/zonas/metas/indexacion").text %>" />
+./sic/clave.asp:52:    <% if Len(oXML.selectSingleNode("web/zonas/metas/copyright").text) >0 Then %>
+./sic/clave.asp:53:        <meta name="copyright" content="<%= oXML.selectSingleNode("web/zonas/metas/copyright").text %>" />
+./sic/clave.asp:56:    <%If Len(oXML.selectSingleNode("web/zonas/plantilla").text)>0 Then
+./sic/clave.asp:57:        DirPlantilla = oXML.selectSingleNode("web/zonas/plantilla").text%>
+./sic/clave.asp:58:    <link href="plantillas/<%=oXML.selectSingleNode("web/zonas/plantilla").text%>/style/estilo.css" rel="stylesheet" type="text/css" />
+./sic/clave.asp:62:    <title><% response.write oXML.selectSingleNode("web/zonas/titulo").text %></title>   
+./sic/clave.asp:63:    <%If Len(oXML.selectSingleNode("web/zonas/icono").text)>0 Then%>
+./sic/clave.asp:64:        <link rel="shortcut icon" href="imagenes/<% response.write oXML.selectSingleNode("web/zonas/icono").text %>" />
+./sic/clave.asp:71:        If Not oXML.selectSingleNode("web/zonas/cabecera/codigo") Is Nothing Then
+./sic/clave.asp:72:            sCodigo=Trim(oXML.selectSingleNode("web/zonas/cabecera/codigo").xml)   '¿Para que se hace esto?   trim() Elimina los espacios iniciales y finales de una cadena  
+./sic/clave.asp:85:                <%inicioXMLParser()%>
+./sic/clave.asp:92:       <%If Not oXML.selectSingleNode("web/general/clave/texto") is nothing Then
+./sic/clave.asp:93:            If oXML.selectSingleNode("web/general/clave/texto").text<>""  Then
+./sic/clave.asp:94:                Response.Write "<p class=""ClaTexto"">" & oXML.selectSingleNode("web/general/clave/texto").text & "</p>"
+./sic/clave.asp:117:     <%If Not oXML.selectSingleNode("web/general/clave/recordar") is nothing Then
+./sic/clave.asp:118:            If oXML.selectSingleNode("web/general/clave/recordar").text=1  Then %>    
+./sic/clave.asp:122:       If Not oXML.selectSingleNode("web/general/clave/registro") is nothing Then
+./sic/clave.asp:123:            If oXML.selectSingleNode("web/general/clave/registro").text=1  Then %>
+./sic/clave.asp:131:    <%If Not oXML.selectSingleNode("web/zonas/pie") Is Nothing Then
+./sic/clave.asp:132:        sCodigo=oXML.selectSingleNode("web/zonas/pie").text
+./sic/clave.asp:141:        <%Dim oNodGeneral, oNodDir, lXSLT
+./sic/clave.asp:142:        If Not oXML.selectSingleNode("web/zonas/logos/logo") Is Nothing Then
+./sic/clave.asp:143:            Set oNodGeneral=oXML.selectSingleNode("web/general")
+./sic/clave.asp:144:            Set oNodDir=oXML.createElement("directorio")
+./sic/clave.asp:146:            oXML.selectSingleNode("web").insertBefore oNodDir, oNodGeneral
+./sic/clave.asp:147:            lXSLT="/plantillas/" & DirPlantilla & "/xslt/logos.xslt"         
+./sic/clave.asp:148:            XMLParser oXML.xml,lXSLT
+./sic/clave.asp:154:<%FinXMLParser
+./sic/clave.asp:155:Set oXML=Nothing%>
+./sic/panel.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/panel.asp:6:<%Dim oXML, Curso, Filtros, WebElementos, PanelInicial, IdUsuario
+./sic/panel.asp:7:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,PanelInicial,"")
+./sic/panel.asp:26:    Dim sXSLT, oPaneles, oDatos
+./sic/panel.asp:27:    Set oPaneles = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/panel.asp:28:    'oPaneles.load Server.MapPath("config/paneles.xml")
+./sic/panel.asp:81:    Dim oDsed,sPath,sXML
+./sic/panel.asp:82:    Set oDSED=Server.CreateObject(Application("DLL") & ".Principal")
+./sic/panel.asp:83:    oDSED.Conexion = Application("Conexion")		
+./sic/panel.asp:84:    if oDSED.GetMetaInformacion(IdUsuario,Elementos) then	
+./sic/panel.asp:86:	    sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panel.asp:87:	    sXML= sXML & "<Elemento>" & oDSED.EjemplarXML (Elementos,Ejemplares,IdUsuario,sPath,Curso,,,True)   & "</Elemento>"
+./sic/panel.asp:88:		InicioXMLParser
+./sic/panel.asp:89:		Response.ContentType = "text/xml"
+./sic/panel.asp:91:        Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panel.asp:92:        XMLParser sXML, "/xslt/" & Plantilla
+./sic/panel.asp:93:        FinXMLParser
+./sic/panel.asp:95:    set oDSED= Nothing    	    
+./sic/panel.asp:98:    Dim oDsed,sXML
+./sic/panel.asp:99:    Set oDsed = Server.CreateObject(Application("DLL") & ".Principal")
+./sic/panel.asp:100:	oDsed.Conexion = Application("Conexion")
+./sic/panel.asp:101:	If oDsed.GetMetaInformacion (IdUsuario,Elementos) Then
+./sic/panel.asp:102:		sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panel.asp:103:		sXML = sXML & "<isDatos>" 
+./sic/panel.asp:104:        sXML = sXML & oDsed.ListaEjemplarXML (IdUsuario,Etiquetas,Numero,1,0, Elementos ,Orden ,True,False,Curso,True,,,,,false)
+./sic/panel.asp:105:        sXML = sXML & "</isDatos>" 
+./sic/panel.asp:106:        InicioXMLParser
+./sic/panel.asp:107:        Response.ContentType = "text/xml"
+./sic/panel.asp:109:        Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panel.asp:110:        'response.Write "<div><textarea>"& sxml &"</textarea>"
+./sic/panel.asp:111:        XMLParser sXML, "/xslt/" & Plantilla
+./sic/panel.asp:113:        FinXMLParser
+./sic/panel.asp:115:    set oDSED=Nothing
+./sic/panel.asp:118:    Dim sXML
+./sic/panel.asp:119:    sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panel.asp:120:    sXML = sXML & oEnlaces.xml
+./sic/panel.asp:121:    InicioXMLParser
+./sic/panel.asp:122:    Response.ContentType = "text/xml"
+./sic/panel.asp:124:    Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panel.asp:125:    XMLParser sXML, "/xslt/" & Plantilla
+./sic/panel.asp:126:    FinXMLParser
+./sic/panel.asp:129:  Dim oDsed,sXML, MaxPagina
+./sic/panel.asp:130:    Set oDsed = Server.CreateObject(Application("DLL") & ".Principal")
+./sic/panel.asp:131:	oDsed.Conexion = Application("Conexion")
+./sic/panel.asp:132:	If oDsed.GetMetaInformacion (IdUsuario,Elementos) Then
+./sic/panel.asp:134:	    sXML= oDsed.ListaEjemplarXML (IdUsuario,Etiquetas,12,1,MaxPagina, Elementos ,"A1" ,True,False,Curso,True,,,,,false)
+./sic/panel.asp:135:	    sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panel.asp:136:		sXML = sXML & "<isDatos>" 
+./sic/panel.asp:137:        sXML = sXML & "<Elementos>" & Elementos & "</Elementos><Etiquetas>" & Etiquetas & "</Etiquetas><Paginas>" & MaxPagina & "</Paginas><informacion>false</informacion>"
+./sic/panel.asp:138:        sXML = sXML & "</isDatos>" 
+./sic/panel.asp:139:        InicioXMLParser
+./sic/panel.asp:140:        Response.ContentType = "text/xml"
+./sic/panel.asp:142:        Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panel.asp:143:        'response.Write sXML
+./sic/panel.asp:144:        XMLParser sXML, "/xslt/PasaFotos.xslt"
+./sic/panel.asp:146:        FinXMLParser
+./sic/panel.asp:148:    set oDSED=Nothing
+./sic/panel.asp:151:    Dim sXML    
+./sic/panel.asp:153:    sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panel.asp:154:	sXML = sXML & "<isDatos>" 
+./sic/panel.asp:155:    sXML = sXML & "<Elementos>" & Elementos & "</Elementos><Etiquetas>" & Etiquetas & "</Etiquetas>"
+./sic/panel.asp:156:    sXML = sXML & "</isDatos>" 
+./sic/panel.asp:157:    InicioXMLParser
+./sic/panel.asp:158:    Response.ContentType = "text/xml"
+./sic/panel.asp:160:    Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panel.asp:161:    XMLParser sXML, "/xslt/ScrollTitulares.xslt"
+./sic/panel.asp:163:    FinXMLParser
+./sic/includes/Arbol.asp:4:Dim oDSED
+./sic/includes/Arbol.asp:22:	    dim sXSLT 
+./sic/includes/Arbol.asp:25:	    sXSLT="/xslt/Arbol.xslt"
+./sic/includes/Arbol.asp:26:	    'sXSLT="/xslt/ArbolScormL.xslt"
+./sic/includes/Arbol.asp:28:	    sXSLT="/xslt/ArbolRecursos.xslt"
+./sic/includes/Arbol.asp:32:		    dim sXML
+./sic/includes/Arbol.asp:41:			    sXML=oD.EjemplarXML(PlaArbol,iArbol,Session("UserId"),"",Session("Curso"),true,false,false)
+./sic/includes/Arbol.asp:43:			    sXML=oD.EjemplarXML(PlaArbol,iArbol,Session("UserId"),"",0,true,false,false)
+./sic/includes/Arbol.asp:49:		    sXML=sXML & oD.ListaEjemplarXML (Session("UserId"),"",0,0,0,PlaRama,"A6",true,false,Session("Curso"),true,"",false,false,true)
+./sic/includes/Arbol.asp:51:		    sXML=sXML & oD.ListaEjemplarXML (Session("UserId"),"",0,0,0,PlaRama,"A6",true,false,,false,"0",false,false,true)
+./sic/includes/Arbol.asp:53:		    'sXML=sXML & OpcionesXML()
+./sic/includes/Arbol.asp:54:		    sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>" & "<root>" & sXML & "</root>"
+./sic/includes/Arbol.asp:56:		    'response.Write "<textarea>" & sXML & "</textarea>"
+./sic/includes/Arbol.asp:58:		    InicioXMLParser
+./sic/includes/Arbol.asp:60:		    XMLParser sXML,sXSLT
+./sic/includes/Arbol.asp:62:		    FinXMLParser
+./sic/includes/Copia de Arbol.asp:1:<!--#INCLUDE file="isXMLParser.asp"-->
+./sic/includes/Copia de Arbol.asp:5:Dim oDSED
+./sic/includes/Copia de Arbol.asp:70:					dim sXSLT 
+./sic/includes/Copia de Arbol.asp:72:					sXSLT="/xslt/Arbol.xslt"
+./sic/includes/Copia de Arbol.asp:73:					'sXSLT="/xslt/ArbolScormL.xslt"
+./sic/includes/Copia de Arbol.asp:75:					sXSLT="/xslt/ArbolRecursos.xslt"
+./sic/includes/Copia de Arbol.asp:79:						dim sXML
+./sic/includes/Copia de Arbol.asp:88:							sXML=oD.EjemplarXML(PlaArbol,iArbol,Session("UserId"),"",Session("Curso"),true,false,false)
+./sic/includes/Copia de Arbol.asp:90:							sXML=oD.EjemplarXML(PlaArbol,iArbol,Session("UserId"),"",0,true,false,false)
+./sic/includes/Copia de Arbol.asp:96:						sXML=sXML & oD.ListaEjemplarXML (Session("UserId"),"",0,0,0,PlaRama,"A6",true,false,Session("Curso"),true,"",false,false,true)
+./sic/includes/Copia de Arbol.asp:98:						sXML=sXML & oD.ListaEjemplarXML (Session("UserId"),"",0,0,0,PlaRama,"A6",true,false,,false,"0",false,false,true)
+./sic/includes/Copia de Arbol.asp:100:						'sXML=sXML & oD.ListaEjemplarXML (Session("UserId"),"",50,0,0,PlaRama,"A6",true,false,Session("Curso"),True,"",false,false,true)
+./sic/includes/Copia de Arbol.asp:101:						'sXML = getElementos & sXML
+./sic/includes/Copia de Arbol.asp:102:						sXML=sXML & OpcionesXML()
+./sic/includes/Copia de Arbol.asp:103:						sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>" & "<root>" & sXML & "</root>"
+./sic/includes/Copia de Arbol.asp:105:						InicioXMLParser
+./sic/includes/Copia de Arbol.asp:106:					'Response.Write "<textarea style='width:100%; height:100%'>" & sXML & "</textarea>"
+./sic/includes/Copia de Arbol.asp:109:						XMLParser sXML,sXSLT
+./sic/includes/Copia de Arbol.asp:111:						FinXMLParser
+./sic/includes/isDocFiltros.asp:11:	Dim sXML, sXSLT
+./sic/includes/isDocFiltros.asp:30:	InicioXMLParser%>		
+./sic/includes/isDocFiltros.asp:39:<%FinXMLParser
+./sic/includes/config.asp:2:    Dim xmlConf
+./sic/includes/config.asp:3:    Set xmlConf = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/includes/config.asp:5:        xmlConf.load Server.MapPath(dirPadre & "config\" & Session("SubDirectorio") & "\web.xml")
+./sic/includes/config.asp:9:        xmlConf.load Server.MapPath(dirPadre & "config/web.xml")
+./sic/includes/config.asp:10:        IdUsuario=xmlConf.selectSingleNode("web/general/usuario").text
+./sic/includes/config.asp:11:        Curso=xmlConf.selectSingleNode("web/general/grupo").text     
+./sic/includes/config.asp:13:    Filtros=xmlConf.selectSingleNode("web/general/etiquetas").text
+./sic/includes/config.asp:14:    WebElementos=xmlConf.selectSingleNode("web/general/elementos").text
+./sic/includes/config.asp:15:    PanelInicial=xmlConf.selectSingleNode("web/zonas/cabecera/enlaces/enlace[@inicial=1]/panel").text
+./sic/includes/config.asp:16:    Set ConfiguracionWeb=xmlConf
+./sic/includes/config.asp:21:    Set oPaneles = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/includes/config.asp:23:        oPaneles.load Server.MapPath("../config/" & Session("SubDirectorio") & "/paneles.xml")
+./sic/includes/config.asp:24:        sDirPaneles="../config/" & Session("SubDirectorio") & "/paneles.xml"            
+./sic/includes/config.asp:26:        oPaneles.load Server.MapPath("../config/paneles.xml")
+./sic/includes/config.asp:27:        sDirPaneles="../config/paneles.xml"
+./sic/includes/config.asp:48:dim EsPrivado, xmlConf
+./sic/includes/config.asp:51:    Set xmlConf = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/includes/config.asp:52:    xmlConf.load Server.MapPath("config\paneles.xml")
+./sic/includes/config.asp:58:    Set xmlConf = Nothing 
+./sic/includes/admin.asp:6:                <%Dim oDSED,i
+./sic/includes/admin.asp:7:                Set oDSED=Server.CreateObject(Application("DLL") & ".Principal")
+./sic/includes/admin.asp:8:                oDSED.Conexion=Application("Conexion")
+./sic/includes/admin.asp:9:                oDSED.GetMetaInformacion IdUsuario,WebElementos,CStr(Curso)                
+./sic/includes/admin.asp:10:                For i=1 to oDSED.Elementos.count                
+./sic/includes/admin.asp:11:	            If  Clng(oDSED.Elementos(i).IdUsuario)<>1 And (Clng(oDSED.Elementos(i).IdUsuario)=CLng(IdUsuario) Or Sgn(oDSED.Elementos(i).NewEjemplar)<>0) Then%>
+./sic/includes/admin.asp:12:		        <a href="javascript:Nuevo(<%=oDSED.Elementos(i).IdElemento%>);"><%=oDSED.Elementos(i).Nombre%></a>
+./sic/includes/admin.asp:15:                Set oDSED=Nothing%>
+./sic/includes/admin.asp:24:    Dim oDsed,sXML
+./sic/includes/admin.asp:25:    Set oDsed = Server.CreateObject(Application("DLL") & ".Principal")
+./sic/includes/admin.asp:26:	oDsed.Conexion = Application("Conexion")
+./sic/includes/admin.asp:27:	If oDsed.GetMetaInformacion (IdUsuario,Elementos) Then
+./sic/includes/admin.asp:28:		sXML="<?xml version=""1.0"" encoding=""utf-8""?>"
+./sic/includes/admin.asp:29:		sXML = sXML & "<isDatos>" 
+./sic/includes/admin.asp:30:        sXML = sXML & oDsed.ListaEjemplarXML (IdUsuario,Etiquetas,Numero,1,0, Elementos ,Orden ,True,False,Curso,false,"0",,,,false)
+./sic/includes/admin.asp:31:        sXML = sXML & "</isDatos>" 
+./sic/includes/admin.asp:32:        InicioXMLParser        
+./sic/includes/admin.asp:33:        'response.Write "<div><textarea>"& sxml &"</textarea>"
+./sic/includes/admin.asp:34:        XMLParser sXML, "/sicsis/xslt/" & Plantilla
+./sic/includes/admin.asp:36:        FinXMLParser
+./sic/includes/admin.asp:38:    set oDSED=Nothing
+./sic/includes/admin.asp:42:Dim oDSED, sXSLT, sXML
+./sic/includes/admin.asp:44:    sXSLT="/sicsis/xslt/menu.xslt"
+./sic/includes/admin.asp:46:	Set oDSED = Server.CreateObject(Application("DLL") & ".Principal")
+./sic/includes/admin.asp:47:	oDSED.Conexion=Application("Conexion")
+./sic/includes/admin.asp:48:	PlaRama = oDSED.ElementoActivo (IdUsuario,"PlaRama") 
+./sic/includes/admin.asp:49:	PlaArbol = oDSED.ElementoActivo (IdUsuario,"PlaArbol") 
+./sic/includes/admin.asp:50:	oDSED.GetMetaInformacion IdUsuario,PlaArbol & "," & PlaRama
+./sic/includes/admin.asp:51:	sXML=oDSED.EjemplarXML(PlaArbol,Arbol,IdUsuario,"",Curso,True,False,False)
+./sic/includes/admin.asp:52:	oDSED.Elementos("k" & PlaRama).Atributos.AtributoPorNombre("IdArbol").CondicionTipo="="
+./sic/includes/admin.asp:53:	oDSED.Elementos("k" & PlaRama).Atributos.AtributoPorNombre("IdArbol").CondicionValor=Arbol 	
+./sic/includes/admin.asp:55:    sXML=sXML & oDSED.ListaEjemplarXML (IdUsuario,"",0,0,0,PlaRama,"A6",True,False,Curso,True,"",False,False,True)	
+./sic/includes/admin.asp:56:	sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>" & "<root>" & sXML & "</root>"
+./sic/includes/admin.asp:57:	InicioXMLParser
+./sic/includes/admin.asp:58:	XMLParser sXML,sXSLT	
+./sic/includes/admin.asp:59:	'Response.Write "<textArea cols=80 rows=80>" & XMLParserStr(sXML,sXSLT) & "</textArea>" 
+./sic/includes/admin.asp:60:	FinXMLParser
+./sic/includes/admin.asp:61:	Set oDSED=NoThing
+./sic/includes/admin.asp:67:    Dim oEtiquetas,Etiquetas, i, sXML,sXSLT
+./sic/includes/admin.asp:68:    sXSLT="/sicsis/xslt/EtiSecciones.xslt"
+./sic/includes/admin.asp:87:        sXML="<?xml version=""1.0"" encoding=""utf-8""?>"    
+./sic/includes/admin.asp:88:        sXML= sXML & oEtiquetas.FiltroPorIdXML(CLng(IdUsuario),Cstr(Etiquetas),CStr(Curso))
+./sic/includes/admin.asp:90:        'response.Write "<textarea cols=49 rows=10>" & sxml & "</textarea>"	            
+./sic/includes/admin.asp:91:        InicioXMLParser
+./sic/includes/admin.asp:92:        XMLParser sXML,sXSLT	
+./sic/includes/admin.asp:93:        FinXMLParser
+./sic/includes/admin.asp:97:Sub ObtenerPaneles (ficheroXml,ficheroXslt)
+./sic/includes/admin.asp:98:        InicioXMLParser
+./sic/includes/admin.asp:99:        'Response.ContentType = "text/xml"
+./sic/includes/admin.asp:101:        'Response.Write "<?xml version=""1.0"" encoding=""utf-8""?>"
+./sic/includes/admin.asp:102:        'response.Write "<div><textarea>"& sxml &"</textarea>"
+./sic/includes/admin.asp:103:        XMLParserFichero ficheroXml, "/sicsis/xslt/" & ficheroXslt
+./sic/includes/admin.asp:105:        FinXMLParser
+./sic/includes/admin.asp:114:    Dim oDSED,i
+./sic/includes/admin.asp:115:    Set oDSED=Server.CreateObject(Application("DLL") & ".Principal")
+./sic/includes/admin.asp:116:    oDSED.Conexion=Application("Conexion")
+./sic/includes/admin.asp:117:    oDSED.GetMetaInformacion IdUsuario,WebElementos,CStr(Curso)
+./sic/includes/admin.asp:119:    For i=1 to oDSED.Elementos.count                
+./sic/includes/admin.asp:120:        If CLng(IdElemento)=CLng(oDSED.Elementos(i).IdElemento) And Clng(oDSED.Elementos(i).IdUsuario)<>1 And (Clng(oDSED.Elementos(i).IdUsuario)=CLng(IdUsuario) Or Sgn(oDSED.Elementos(i).NewEjemplar)<>0) Then
+./sic/includes/admin.asp:125:    Set oDSED=Nothing                
+./sic/includes/arbolFiltros.asp:43:Dim sXMLPermiso
+./sic/includes/arbolFiltros.asp:55:	sXMLPermiso= "<Modificar>"
+./sic/includes/arbolFiltros.asp:57:		 sXMLPermiso= sXMLPermiso & "Si"
+./sic/includes/arbolFiltros.asp:59:		 sXMLPermiso= sXMLPermiso & "No"
+./sic/includes/arbolFiltros.asp:61:	sXMLPermiso= sXMLPermiso & "</Modificar>"
+./sic/includes/arbolFiltros.asp:62:	sXMLPermiso= sXMLPermiso & "<Eliminar>"
+./sic/includes/arbolFiltros.asp:64:		 sXMLPermiso= sXMLPermiso & "Si"
+./sic/includes/arbolFiltros.asp:66:		 sXMLPermiso= sXMLPermiso & "No"
+./sic/includes/arbolFiltros.asp:68:	sXMLPermiso= sXMLPermiso & "</Eliminar>"	
+./sic/includes/arbolFiltros.asp:74:sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "UTF-8" & chr(34) & "?>"
+./sic/includes/arbolFiltros.asp:75:sXML=sXML & "<raiz>"
+./sic/includes/arbolFiltros.asp:76:sXML=sXML & "<Opciones><Usuario>"& IdUsuario & "</Usuario></Opciones>"
+./sic/includes/arbolFiltros.asp:77:sXML=sXML & "<EtiActual>, "& sFiltros & ",</EtiActual>"
+./sic/includes/arbolFiltros.asp:78:sXML=sXML & "<EsEditar>" & ConEditar & "</EsEditar>"
+./sic/includes/arbolFiltros.asp:79:sXML=sXML & sXMLPermiso
+./sic/includes/arbolFiltros.asp:82:sXML=sXML & oAFiltros.FiltrosAgrupadosXML(IdUsuario,true,CStr(session("Curso")),True)
+./sic/includes/arbolFiltros.asp:84:sXML=sXML & oAFiltros.FiltrosAgrupadosXML(IdUsuario,true)
+./sic/includes/arbolFiltros.asp:86:sXML=sXML & "</raiz>"
+./sic/includes/arbolFiltros.asp:88:sXSLT="/xslt/FiltrosAgrupados.xslt"
+./sic/includes/arbolFiltros.asp:90:sXSLT="/xslt/FiltrosAgrupadosRecursos.xslt"
+./sic/includes/arbolFiltros.asp:92:'Response.Write  "<textarea>" & sXML & "</textarea>"
+./sic/includes/arbolFiltros.asp:93:XMLParser sXML,sXSLT
+./sic/includes/IsDocGuardar.asp:3:<!--#INCLUDE file="../includes/isXMLParser.asp"-->
+./sic/includes/IsDocGuardar.asp:400:Response.Write "case '2':document.location.href='../Curso/IndicesXML.asp?Eti=1&F=" & IdElemento & "~~" & IdEjemplar & "';break;"
+./sic/includes/menu.asp:2:    Dim oDSED, sXSLT, sXML
+./sic/includes/menu.asp:4:    sXSLT="/plantillas/" & DireccionPlantilla & "/xslt/menu.xslt"
+./sic/includes/menu.asp:6:	Set oDSED = Server.CreateObject(Application("DLL") & ".Principal")
+./sic/includes/menu.asp:7:	oDSED.Conexion=Application("Conexion")
+./sic/includes/menu.asp:8:	PlaRama = oDSED.ElementoActivo (IdUsuario,"PlaRama") 
+./sic/includes/menu.asp:9:	PlaArbol = oDSED.ElementoActivo (IdUsuario,"PlaArbol") 
+./sic/includes/menu.asp:10:	oDSED.GetMetaInformacion IdUsuario,PlaArbol & "," & PlaRama
+./sic/includes/menu.asp:11:	sXML=oDSED.EjemplarXML(PlaArbol,Arbol,IdUsuario,"",Curso,True,False,False)
+./sic/includes/menu.asp:12:	oDSED.Elementos("k" & PlaRama).Atributos.AtributoPorNombre("IdArbol").CondicionTipo="="
+./sic/includes/menu.asp:13:	oDSED.Elementos("k" & PlaRama).Atributos.AtributoPorNombre("IdArbol").CondicionValor=Arbol 	
+./sic/includes/menu.asp:15:    sXML=sXML & oDSED.ListaEjemplarXML (IdUsuario,"",0,0,0,PlaRama,"A6",True,False,Curso,True,"",False,False,True)	
+./sic/includes/menu.asp:16:	sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>" & "<root>" & sXML & "</root>"
+./sic/includes/menu.asp:17:	InicioXMLParser
+./sic/includes/menu.asp:18:	XMLParser sXML,sXSLT	
+./sic/includes/menu.asp:19:	'Response.Write "<textArea cols=80 rows=80>" & XMLParserStr(sXML,sXSLT) & "</textArea>" 
+./sic/includes/menu.asp:20:	FinXMLParser
+./sic/includes/menu.asp:21:	Set oDSED=NoThing
+./sic/includes/isMandarAviso.asp:133:		dim oDSED,IdElemento,IdEjemplar,sCampos,sValores
+./sic/includes/isMandarAviso.asp:136:		Set oDSED=Server.CreateObject(Application("DLL") & ".Principal")
+./sic/includes/isMandarAviso.asp:137:			oDSED.conexion=Application("Conexion")
+./sic/includes/isMandarAviso.asp:138:			oDSED.GetMetaInformacion IdUsuario
+./sic/includes/isMandarAviso.asp:152:			IdElemento=oDSED.Elementos.ElementoPorNombre("isAvisosSystem").IdElemento
+./sic/includes/isMandarAviso.asp:161:			IdEjemplar=oDSED.GuardarRegistro(IdElemento,sCampos,sValores)
+./sic/includes/isMandarAviso.asp:165:			'			i=oDSED.Elementos.ElementoPorNombre("isAvisosSystem").Atributos.AtributoPorNombre("Fichero").IndiceColeccion
+./sic/includes/isMandarAviso.asp:166:			'			oDSED.GuardarArchivo IdElemento,i,idEjemplar,oUpLoad.Ficheros(1),"N",scadena(0),Application("DirRepositorio"),False,0,1,IdUsuario
+./sic/includes/isMandarAviso.asp:171:					'i=oDSED.Elementos.ElementoPorNombre("isAvisosSystem").Atributos.AtributoPorNombre("Fichero").IndiceColeccion
+./sic/includes/isMandarAviso.asp:172:					'oDSED.GuardarArchivo IdElemento,i,idEjemplar,MyFile,"N",Cadena,Application("DirRepositorio"),False,0,1,IdUsuario
+./sic/includes/isMandarAviso.asp:177:					oDSED.CambiarPrivilegios IdElemento,IdEjemplar,1,"",sGrupSel
+./sic/includes/isMandarAviso.asp:180:			oDSED.CambiarPrivilegios IdElemento,IdEjemplar,1,"",IdGrupo
+./sic/includes/isMandarAviso.asp:187:			oDSED.AvisosEntrada IdEjemplar,sParaId
+./sic/includes/isMandarAviso.asp:201:			oDSED.BorrarAsociacion IdElemento,IdEjemplar
+./sic/includes/isMandarAviso.asp:211:								oDSED.CrearAsociacion IdElemento,IdEjemplar,IdElemAso,IdEjemAso
+./sic/includes/isMandarAviso.asp:248:		dim VarAso,s,Ejemplares,sXSLT,sTextoMod
+./sic/includes/isMandarAviso.asp:253:		VarAso=oDSED.EjemplaresCorto(IdUsuario, "",0,0,lMaxNumPag,k,"AN")
+./sic/includes/isMandarAviso.asp:268:			dim sXMLEje,sPath
+./sic/includes/isMandarAviso.asp:273:			dim xmlConf
+./sic/includes/isMandarAviso.asp:274:			Set xmlConf = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/includes/isMandarAviso.asp:275:			xmlConf.load Server.MapPath("config/configuracion.xml")
+./sic/includes/isMandarAviso.asp:292:					sXMLEje=oDSED.EjemplarXML (IdEle,IdEje,CLng(Session("UserId")),sPath,,,,True)
+./sic/includes/isMandarAviso.asp:293:					sXMLEje = "<Elemento><Opciones><Usuario>" & Session("Usuario") & "</Usuario><Grupo>" & IdGrupo & "</Grupo><Plantilla>contenido.xslt</Plantilla></Opciones>" & sXMLEje & "</Elemento>"
+./sic/includes/isMandarAviso.asp:294:					sXMLEje="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "UTF-8" & chr(34) & "?>" & sXMLEje
+./sic/includes/isMandarAviso.asp:295:					xmlConf.loadXML sXMLEje
+./sic/includes/isMandarAviso.asp:296:					if xmlConf.selectNodes("//UrlSinDir").length>0 then
+./sic/includes/isMandarAviso.asp:297:					Fichero=xmlConf.selectSingleNode("//UrlSinDir").text
+./sic/includes/isMandarAviso.asp:299:					sXSLT="/xslt/PlantillasPorGrupoSTR.xslt"
+./sic/includes/isMandarAviso.asp:300:					InicioXMLParser
+./sic/includes/isMandarAviso.asp:301:					text=XMLParserStr(sXMLEje,sXSLT)
+./sic/includes/isMandarAviso.asp:302:					FinXMLParser
+./sic/includes/isMandarAviso.asp:316:		set xmlConf=nothing
+./sic/includes/isMandarAviso.asp:329:			IdElemento=oDSED.Elementos.ElementoPorNombre("isAvisosSystem").IdElemento
+./sic/includes/isMandarAviso.asp:338:			IdEjemplar=oDSED.GuardarRegistro(IdElemento,sCampos,sValores)
+./sic/includes/isMandarAviso.asp:341:					oDSED.CambiarPrivilegios IdElemento,IdEjemplar,1,"",sGrupSel
+./sic/includes/isMandarAviso.asp:344:			oDSED.CambiarPrivilegios IdElemento,IdEjemplar,1,"",IdGrupo
+./sic/includes/isMandarAviso.asp:352:			oDSED.AvisosEntrada IdEjemplar,sParaId
+./sic/includes/isMandarAviso.asp:354:			oDSED.BorrarAsociacion IdElemento,IdEjemplar
+./sic/includes/isMandarAviso.asp:355:			oDSED.CrearAsociacion IdElemento,IdEjemplar,IdElemAso,IdEjemAso
+./sic/includes/isMandarAviso.asp:359:	Set oDSED=Nothing
+./sic/includes/isXMLParser.asp:2:Dim oParserXML, oParserXSL
+./sic/includes/isXMLParser.asp:4:Sub InicioXMLParser()
+./sic/includes/isXMLParser.asp:5:	Set oParserXML=Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/includes/isXMLParser.asp:6:	Set oParserXSL=Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/includes/isXMLParser.asp:9:Function XMLParser(sXML,sFicXSL)	
+./sic/includes/isXMLParser.asp:10:	If oParserXML Is Nothing Or oParserXSL Is Nothing Then
+./sic/includes/isXMLParser.asp:11:		InicioXMLParser
+./sic/includes/isXMLParser.asp:15:	oParserXML.loadXML(sXML)		
+./sic/includes/isXMLParser.asp:16:	oParserXSL.load(Application("IISPath") & sFicXSL)
+./sic/includes/isXMLParser.asp:17:	Response.write oParserXML.transformNode(oParserXSL)	
+./sic/includes/isXMLParser.asp:20:Function XMLParserStr(sXML,sFicXSL)	
+./sic/includes/isXMLParser.asp:21:	If oParserXML Is Nothing Or oParserXSL Is Nothing Then
+./sic/includes/isXMLParser.asp:22:		InicioXMLParser
+./sic/includes/isXMLParser.asp:24:	oParserXML.loadXML(sXML)		
+./sic/includes/isXMLParser.asp:25:	oParserXSL.load(Application("IISPath") & sFicXSL)
+./sic/includes/isXMLParser.asp:26:	XMLParserStr=oParserXML.transformNode(oParserXSL)
+./sic/includes/isXMLParser.asp:29:Function XMLAddParameter(sXML,XSLT,NombreParametro,ValorParametro)
+./sic/includes/isXMLParser.asp:30:	If oParserXML Is Nothing Or oParserXSL Is Nothing Then
+./sic/includes/isXMLParser.asp:31:		InicioXMLParser
+./sic/includes/isXMLParser.asp:34:	oParserXML.loadXML(sXML)
+./sic/includes/isXMLParser.asp:35:	set oP=Server.CreateObject("Msxml2.FreeThreadedDOMDocument.4.0")
+./sic/includes/isXMLParser.asp:36:	oP.load(Application("IISPath") & sXSLT)
+./sic/includes/isXMLParser.asp:37:	set o=server.CreateObject("Msxml2.XSLTemplate.4.0")
+./sic/includes/isXMLParser.asp:41:	k.input=oParserXML
+./sic/includes/isXMLParser.asp:42:	k.transform
+./sic/includes/isXMLParser.asp:46:Function XMLParserFichero(sFicXML,sFicXSL)
+./sic/includes/isXMLParser.asp:48:    'response.write sFicXML
+./sic/includes/isXMLParser.asp:49:    'response.write sFicXSL
+./sic/includes/isXMLParser.asp:50:    If oParserXML Is Nothing Or oParserXSL Is Nothing Then
+./sic/includes/isXMLParser.asp:51:		InicioXMLParser
+./sic/includes/isXMLParser.asp:53:	oParserXML.load(Application("IISPath") & sFicXML)		
+./sic/includes/isXMLParser.asp:54:	oParserXSL.load(Application("IISPath") & sFicXSL)
+./sic/includes/isXMLParser.asp:55:	Response.write oParserXML.transformNode(oParserXSL)	
+./sic/includes/isXMLParser.asp:58:Sub FinXMLParser()
+./sic/includes/isXMLParser.asp:59:	Set oParserXSL=Nothing
+./sic/includes/isXMLParser.asp:60:	Set oParserXML=Nothing
+./sic/includes/isXMLParser.asp:63:Function XMLParserObjeto(oXML,sFicXSL)
+./sic/includes/isXMLParser.asp:64:    Set oParserXSL=Server.CreateObject("Msxml2.DOMDocument.4.0")		
+./sic/includes/isXMLParser.asp:65:	oParserXSL.load(Application("IISPath") & sFicXSL)
+./sic/includes/isXMLParser.asp:66:	Response.write oXML.transformNode(oParserXSL)	
+./sic/includes/isXMLParser.asp:67:	Set oParserXSL=Nothing
+./sic/includes/isDocNuevoEditar.asp:1:<%Function NormaXML(sStr) 
+./sic/includes/isDocNuevoEditar.asp:11:    NormaXML = s
+./sic/includes/isDocNuevoEditar.asp:908:														<option value='<%=NormaXML(aDatos(0,j))%>'><%=NormaXML(aDatos(0,j))%></option>
+./sic/includes/isDocNuevoEditar.asp:963:									Response.Write NormaXML(oRs(oElemOtros.Elementos(sllave).Atributos(i).NombreCampo))
+./sic/includes/isDocNuevoEditar.asp:984:											Response.write NormaXML(oRs(oElemOtros.Elementos(sllave).Atributos(i).NombreCampo)) 
+./sic/includes/isDocNuevoEditar.asp:990:										    Response.write NormaXML(oRs(oElemOtros.Elementos(sllave).Atributos(i).NombreCampo))
+./sic/buscarAccion.asp:4:Dim oXML, IdUsuario, Curso, Filtros, WebElementos, Arbol%>
+./sic/buscarAccion.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/buscarAccion.asp:9:<%Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,Arbol,"") 'viene de config.asp
+./sic/buscarAccion.asp:11:Dim oDsed
+./sic/buscarAccion.asp:12:Dim sXML, indice
+./sic/buscarAccion.asp:19:set oDsed = Server.CreateObject(Application("DLL") & ".Principal")
+./sic/buscarAccion.asp:20:oDsed.Conexion = Application("Conexion")
+./sic/buscarAccion.asp:21:sXML = Request.Form
+./sic/buscarAccion.asp:22:s = Split(sXML,"&")
+./sic/buscarAccion.asp:54:Dim lMaxNumPag, sXSLT
+./sic/buscarAccion.asp:59:    Response.ContentType = "text/xml"
+./sic/buscarAccion.asp:61:    Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/buscarAccion.asp:63:	Set oDSED=Server.CreateObject(Application("DLL") & ".Principal")
+./sic/buscarAccion.asp:64:	oDSED.Conexion = Application("Conexion")
+./sic/buscarAccion.asp:67:	    If Not oXML.selectSingleNode("web/zonas/cabecera/enlaces/buscar/elementos") Is Nothing Then
+./sic/buscarAccion.asp:68:	        IdElemSel=oXML.selectSingleNode("web/zonas/cabecera/enlaces/buscar/elementos").text
+./sic/buscarAccion.asp:72:	If oDSED.GetMetaInformacion(IdUsuario,IdElemSel,Curso, True) Then
+./sic/buscarAccion.asp:78:		sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "ISO-8859-1" & chr(34) & "?>"			
+./sic/buscarAccion.asp:96:			For i=1 To oDsed.Elementos.count
+./sic/buscarAccion.asp:97:				For j=1 To oDsed.Elementos(i).Atributos.count						
+./sic/buscarAccion.asp:98:				    Tipo = oDsed.Elementos(i).Atributos(j).TipoDato
+./sic/buscarAccion.asp:101:					    If Tipo=1 Or Tipo=2 And oDsed.Elementos(i).Atributos(j).EsMultiple=False Then
+./sic/buscarAccion.asp:104:				    'ElseIf CStr(oDsed.Elementos(i).Atributos(j).idAtributo)=CStr(sTCampo) Then
+./sic/buscarAccion.asp:108:						oDsed.Elementos(i).Atributos(j).CondicionTipo =" LIKE "
+./sic/buscarAccion.asp:114:									sLike = sLike & sSQLTextCond & oDsed.Elementos(i).Atributos(j).NombreCampo & " LIKE '%" & sPalabras(k) & "%' "
+./sic/buscarAccion.asp:118:						oDsed.Elementos(i).Atributos(j).CondicionValor=sLike						
+./sic/buscarAccion.asp:119:						oDsed.Elementos(i).Atributos(j).CondicionOperador = " OR "	
+./sic/buscarAccion.asp:126:		sXML=sXML & "<Raiz>"
+./sic/buscarAccion.asp:128:		sXML=sXML & "<Opciones><Usuario>"& IdUsuario & "</Usuario><NumEjem>" & Registros & "</NumEjem>"				
+./sic/buscarAccion.asp:130:		'sxml=sxml &"<EsPrevisor>" & ObtenerActivacionVisor(xmlGeneral, IdElemSub) & "</EsPrevisor>"
+./sic/buscarAccion.asp:131:		sXML= sXML & "<Indice>"& indice & "</Indice><Orden>" & Orden & "</Orden><Elem>" & idElem & "</Elem>"
+./sic/buscarAccion.asp:133:		sXML=sXML & "<FecActual>" & year(now)
+./sic/buscarAccion.asp:135:			sXML=sXML & "0"
+./sic/buscarAccion.asp:137:		sXML=sXML & month(now) 
+./sic/buscarAccion.asp:139:			sXML=sXML & "0"
+./sic/buscarAccion.asp:141:		sXML=sXML & day(now) & "</FecActual></Opciones>"
+./sic/buscarAccion.asp:143:	    sXML=sXML & oDsed.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lMaxNumPag, IdElemSel ,Orden ,False,False,Curso,False,"",,,,cbool(bNoLeidos),,True)    
+./sic/buscarAccion.asp:145:        sXML=sXML & "</Raiz>"
+./sic/buscarAccion.asp:147:		sXSLT="/xslt/ListaEjemBus.xslt"
+./sic/buscarAccion.asp:148:		InicioXMLParser()
+./sic/buscarAccion.asp:150:		XMLParser sXML,sXSLT	
+./sic/buscarAccion.asp:152:		'response.Write "<textarea cols=100 rows=40>" & sXML & "</textarea>"
+./sic/buscarAccion.asp:155:		FinXMLParser
+./sic/buscarAccion.asp:157:	Set oDsed = nothing
+./sic/paneles.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/paneles.asp:6:<%Dim oXML, Curso, Filtros, WebElementos, Arbol, IdUsuario
+./sic/paneles.asp:7:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,Arbol,"")
+./sic/paneles.asp:9:Dim sXSLT, oPaneles    
+./sic/paneles.asp:10:Set oPaneles = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/paneles.asp:12:    oPaneles.load Server.MapPath("config\" & Session("SubDirectorio") & "\web.xml")
+./sic/paneles.asp:14:    oPaneles.load Server.MapPath("config/paneles.xml")
+./sic/paneles.asp:16:sXSLT="/xslt/paneles.xslt"
+./sic/paneles.asp:17:Response.ContentType = "text/xml"
+./sic/paneles.asp:19:Response.Write "<?xml version='1.0' encoding='utf-8'?>" 
+./sic/paneles.asp:21:XMLParserObjeto oPaneles,sXSLT
+./sic/paneles.asp:23:'XMLParserObjeto oPaneles,sXSLT
+./sic/paneles.asp:26:FinXMLParser
+./sic/ListaPasaFotosFil.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/ListaPasaFotosFil.asp:6:<%Dim oXML, Curso, Filtros, WebElementos, Arbol
+./sic/ListaPasaFotosFil.asp:7:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,Arbol,"")
+./sic/ListaPasaFotosFil.asp:9:Dim oDSED, sIdElems
+./sic/ListaPasaFotosFil.asp:13:Dim sXSLT,sXML
+./sic/ListaPasaFotosFil.asp:36:Dim Registros,lmaxnumpag,Pagina,xmlConf,oCampos,oCampo,sXMLs,IdEle,IdEje
+./sic/ListaPasaFotosFil.asp:39:Set oDSED=Server.CreateObject(Application("DLL") & ".Principal")
+./sic/ListaPasaFotosFil.asp:40:oDSED.Conexion = Application("Conexion")		
+./sic/ListaPasaFotosFil.asp:41:If oDSED.GetMetaInformacion(IdUsuario,webElementos) Then
+./sic/ListaPasaFotosFil.asp:42:	InicioXMLParser	
+./sic/ListaPasaFotosFil.asp:44:	    sXML=oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,,sOrden,True,False,Curso,False,"",,,,,,True)		    
+./sic/ListaPasaFotosFil.asp:46:        sXMLs=oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,IdElemParticular,sOrden,True,True,Curso,True,"",,,,,,True)	
+./sic/ListaPasaFotosFil.asp:48:    	sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/ListaPasaFotosFil.asp:49:		sXML = sXML & "<isDatos>" 
+./sic/ListaPasaFotosFil.asp:50:        sXML = sXML & "<Elementos>" & IdElemParticular & "</Elementos><Etiquetas>" & sFiltros & "</Etiquetas><Paginas>" & lmaxnumpag & "</Paginas><informacion>true</informacion>"
+./sic/ListaPasaFotosFil.asp:51:        sXML = sXML & "</isDatos>" 
+./sic/ListaPasaFotosFil.asp:52:        InicioXMLParser
+./sic/ListaPasaFotosFil.asp:53:        Response.ContentType = "text/xml"
+./sic/ListaPasaFotosFil.asp:55:        Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/ListaPasaFotosFil.asp:56:        'response.Write sXML
+./sic/ListaPasaFotosFil.asp:59:        response.Write XMLParserStr(sXML, "/xslt/PasaFotos.xslt")        
+./sic/ListaPasaFotosFil.asp:61:    FinXMLParser
+./sic/ListaPasaFotosFil.asp:63:Set oDSED=Nothing%>
+./sic/Foro/GuardaMensaje.asp:3:<!--#INCLUDE file="../includes/isXMLParser.asp"-->
+./sic/Foro/GuardaMensaje.asp:31:	dim oDsed
+./sic/Foro/GuardaMensaje.asp:37:	Set oDsed = Server.CreateObject (Application("DLL") & ".Principal")
+./sic/Foro/GuardaMensaje.asp:51:	oDsed.Conexion=Application("Conexion")
+./sic/Foro/GuardaMensaje.asp:52:	oDsed.GetMetaInformacion Session("UserId"),o.Campos("Elemento").Valor
+./sic/Foro/GuardaMensaje.asp:54:	i = oDsed.GuardarRegistro(o.Campos("Elemento").Valor,"Titulo,Mensaje","'" & sTitulo & "','" & sMensaje & "'",o.Campos("IdMensajeForo").Valor)
+./sic/Foro/GuardaMensaje.asp:85:		oDsed.GuardarArchivo o.Campos("Elemento").Valor,clng(oDsed.Elementos(1).Atributos.AtributoPorNombre("Archivo").IndiceColeccion),o.Campos("IdMensajeForo").Valor,o.Ficheros("Archivo"),"S",s,Application("DirRepositorio"),false,0,1,o.Campos("IdUsuario").Valor
+./sic/Foro/MensajeForo.asp:2:<!-- #include file="../includes/isXMLParser.asp" -->
+./sic/Foro/MensajeForo.asp:4:dim sXMLRama
+./sic/Foro/MensajeForo.asp:76:'sXML="<Opciones><IdMensajeForo>" & o("id") & "</IdMensajeForo><IdUsuario>" & Session("UserId") & "</IdUsuario><Expandido>" & exp &  "</Expandido><Edit>" & edit & "</Edit><Orden dir='" & o("dir") & "'>" & o("orden") & "</Orden><Buscar>" & b & "</Buscar><Elemento>" & oMeta.ElementoActivo(Session("Userid"),"MensajeForo") & "</Elemento>" & sAdmin & "</Opciones>"
+./sic/Foro/MensajeForo.asp:77:'sXML="<Opciones><IdMensajeForo>" & o("id") & "</IdMensajeForo><IdUsuario>" & Session("UserId") & "</IdUsuario><Expandido>" & exp &  "</Expandido><Edit>" & edit & "</Edit><Orden dir='" & o("dir") & "'>" & o("orden") & "</Orden><Buscar>" & b & "</Buscar><Elemento>" & oMeta.ElementoActivo(Session("Userid"),"MensajeForo") & "</Elemento><Reglas>" & oMeta.ListaReglaAvisoXML(Session("UserId"), oMeta.ElementoActivo(Session("Userid"),"PlaRama"),Session("Curso")) & "</Reglas>" & sAdmin & "</Opciones>"
+./sic/Foro/MensajeForo.asp:79:sXML="<Opciones><IdMensajeForo>" & o("id") & "</IdMensajeForo><IdUsuario>" & IdUsuario & "</IdUsuario><Expandido>" & exp &  "</Expandido><Edit>" & edit & "</Edit><Orden dir='" & o("dir") & "'>" & o("orden") & "</Orden><Buscar>" & b & "</Buscar><Elemento>" & oMeta.ElementoActivo(IdUsuario,"MensajeForo") & "</Elemento><ReglasMensajeForo>" & oMeta.ListaReglaAvisoXML(IdUsuario, oMeta.ElementoActivo(IdUsuario,"PlaRama"),Session("Curso")) & "</ReglasMensajeForo><IdRama>" & o("idRama") & "</IdRama>" & sAdmin & "</Opciones>"
+./sic/Foro/MensajeForo.asp:80:sXMLRama=oMeta.ForoXML (IdUsuario,o("F"),Application("XMLSQLPath"),Session("Curso") ,,sXML)
+./sic/Foro/MensajeForo.asp:83:		sXML="<Opciones><IdMensajeForo>" & o("id") & "</IdMensajeForo><IdUsuario>" & IdUsuario & "</IdUsuario><Expandido>" & exp &  "</Expandido><Edit>" & edit & "</Edit><Orden dir='" & o("dir") & "'>" & o("orden") & "</Orden><Buscar>" & b & "</Buscar><Elemento>" & oMeta.ElementoActivo(IdUsuario,"MensajeForo") & "</Elemento><ReglasMensajeForo>" & oMeta.ListaReglaAvisoXML(IdUsuario, oMeta.ElementoActivo(IdUsuario,"PlaRama"),iCurso) & "</ReglasMensajeForo><IdRama>" & o("idRama") & "</IdRama>" & sAdmin & "</Opciones>"
+./sic/Foro/MensajeForo.asp:84:		sXMLRama=oMeta.ForoXML (IdUsuario,o("F"),Application("XMLSQLPath"),iCurso ,,sXML)
+./sic/Foro/MensajeForo.asp:86:		sXML="<Opciones><IdMensajeForo>" & o("id") & "</IdMensajeForo><IdUsuario>" & IdUsuario & "</IdUsuario><Expandido>" & exp &  "</Expandido><Edit>" & edit & "</Edit><Orden dir='" & o("dir") & "'>" & o("orden") & "</Orden><Buscar>" & b & "</Buscar><Elemento>" & oMeta.ElementoActivo(IdUsuario,"MensajeForo") & "</Elemento>" & sAdmin & "</Opciones>"
+./sic/Foro/MensajeForo.asp:87:		sXMLRama=oMeta.ForoXML (IdUsuario,o("F"),Application("XMLSQLPath"), ,,sXML)
+./sic/Foro/MensajeForo.asp:90:sXMLRama= Replace(sXMLRama,"?>"," encoding='ISO-8859-1'?>")
+./sic/Foro/MensajeForo.asp:92:InicioXMLParser
+./sic/Foro/MensajeForo.asp:94:sXMLRama = XMLParserStr (sXMLRama,"/xslt/TransformXML.xslt")
+./sic/Foro/MensajeForo.asp:95:sXMLRama= Replace(sXMLRama,"?>"," encoding='ISO-8859-1'?>")
+./sic/Foro/MensajeForo.asp:107:	'Response.Write "<textarea>" & sXMLRama &  "</textarea>"
+./sic/Foro/MensajeForo.asp:108:	XMLParser sXMLRama,"/xslt/MensajeForo.xslt"
+./sic/Foro/MensajeForo.asp:109:	FinXMLParser 
+./sic/Foro/BorrarMensaje.asp:13:	dim oDsed
+./sic/Foro/BorrarMensaje.asp:32:Set oDsed = Server.CreateObject(Application("DLL") & ".Principal")
+./sic/Foro/BorrarMensaje.asp:33:oDsed.Conexion = Application("Conexion")
+./sic/Foro/BorrarMensaje.asp:34:oDsed.BorraMensajeForo Session("UserId"),o.Campos("F").Valor,o.Campos("IdMensajeForo").Valor,Application("DirRepositorio")
+./sic/Foro/BorrarMensaje.asp:35:set oDsed= nothing
+./sic/Foro/CreaMensaje.asp:5:<!--#INCLUDE file="../includes/isXMLParser.asp"-->
+./sic/Foro/CreaMensaje.asp:23:dim oDsed
+./sic/Foro/CreaMensaje.asp:30:set oDsed = Server.CreateObject (Application("DLL") & ".Principal")
+./sic/Foro/CreaMensaje.asp:37:IdNodo= oDsed.ElementoActivo(Session("UserId"),"PlaRama")
+./sic/Foro/CreaMensaje.asp:38:oDsed.GetMetaInformacion 1,IdNodo
+./sic/Foro/CreaMensaje.asp:41:IdAtributo1=oDsed.Elementos("k" & IdNodo).Atributos.AtributoPorNombre("IdPadre").IdAtributo
+./sic/Foro/CreaMensaje.asp:43:	'oDsed.NuevaReglaAviso clng(Session("UserId")),clng(Session("Curso")),1,"Respuesta Mensaje Foro",1,0,1,,clng(IdNodo),clng(IdAtributo1),,,cstr(NuevaRama)
+./sic/Foro/CreaMensaje.asp:46:		oDsed.NuevaReglaAviso clng(Session("UserId")),clng(Session("Curso")),1,"Respuesta Mensaje Foro",1,0,o.Campos("Medio").Valor,,clng(IdNodo),clng(IdAtributo1),,,cstr(NuevaRama)' se cambia el medio a lo que elija el usuario para que envie correo externo tb si lo desea JPGS 28/04/2005
+./sic/Foro/CreaMensaje.asp:48:		oDsed.NuevaReglaAviso clng(Session("UserId")),clng(Session("FPCurso")),1,"Respuesta Mensaje Foro",1,0,o.Campos("Medio").Valor,,clng(IdNodo),clng(IdAtributo1),,,cstr(NuevaRama)' se cambia el medio a lo que elija el usuario para que envie correo externo tb si lo desea JPGS 28/04/2005
+./sic/Foro/CreaMensaje.asp:57:	oDsed.Elementos("k" & IdNodo).Atributos.Clave.CondicionTipo=" = "
+./sic/Foro/CreaMensaje.asp:58:	oDsed.Elementos("k" & IdNodo).Atributos.Clave.CondicionValor=  o.Campos("IdPadre").Valor
+./sic/Foro/CreaMensaje.asp:60:	v=oDsed.Ejemplares(Session("UserId"),"",0,0,0,IdNodo,"",true,,,,,,true)
+./sic/Foro/CreaMensaje.asp:62:	oDsed.Elementos("k" & IdNodo).Atributos.Clave.CondicionTipo=""
+./sic/Foro/CreaMensaje.asp:63:	oDsed.Elementos("k" & IdNodo).Atributos.Clave.CondicionValor=""	
+./sic/Foro/CreaMensaje.asp:64:	oDsed.Elementos("k" & IdNodo).Atributos.AtributoPorNombre("IdElemento").CondicionTipo=" = "
+./sic/Foro/CreaMensaje.asp:65:	oDsed.Elementos("k" & IdNodo).Atributos.AtributoPorNombre("IdElemento").CondicionValor=  o.Campos("Elemento").Valor	
+./sic/Foro/CreaMensaje.asp:66:	oDsed.Elementos("k" & IdNodo).Atributos.AtributoPorNombre("IdEjemplar").CondicionTipo=" = "
+./sic/Foro/CreaMensaje.asp:67:	oDsed.Elementos("k" & IdNodo).Atributos.AtributoPorNombre("IdEjemplar").CondicionValor = clng(v(7,0))
+./sic/Foro/CreaMensaje.asp:68:	oDsed.Elementos("k" & IdNodo).Atributos.AtributoPorNombre("IdArbol").CondicionTipo=" <> "
+./sic/Foro/CreaMensaje.asp:69:	oDsed.Elementos("k" & IdNodo).Atributos.AtributoPorNombre("IdArbol").CondicionValor= idArbol
+./sic/Foro/CreaMensaje.asp:70:	v=oDsed.Ejemplares(Session("UserId"),"",0,0,0,IdNodo,"",true,,,,,,true)
+./sic/Foro/CreaMensaje.asp:105:	oDsed.CambiarPrivilegios oDsed.ElementoActivo(Session("UserId"),"MensajeForo"),id,1,-1,Session("Curso")
+./sic/Foro/CreaMensaje.asp:107:	oDsed.CambiarPrivilegios oDsed.ElementoActivo(Session("UserId"),"MensajeForo"),id,1,-1,Session("FPCurso")
+./sic/Foro/CreaMensaje.asp:109:set oDsed = nothing
+./sic/sicsis/DocGuardar.asp:23:<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es"><head>
+./sic/sicsis/nuevo.asp:4:<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es" >
+./sic/sicsis/nuevo.asp:12:<!--#INCLUDE file="../includes/isXMLParser.asp"-->
+./sic/sicsis/nuevo.asp:16:Dim Curso, Filtros, WebElementos, PanelInicial, oXML
+./sic/sicsis/nuevo.asp:27:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,PanelInicial,"../")
+./sic/sicsis/nuevo.asp:34:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguaje").text) >0 Then %>
+./sic/sicsis/nuevo.asp:35:        <meta name="languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguaje").text %>" />
+./sic/sicsis/nuevo.asp:37:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text) >0 Then %>
+./sic/sicsis/nuevo.asp:38:        <meta name="DC.Languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text %>" />
+./sic/sicsis/nuevo.asp:40:    <% if Len(oXML.selectSingleNode("web/zonas/metas/fecha").text) >0 Then %>
+./sic/sicsis/nuevo.asp:41:        <meta name="date" content="<%= oXML.selectSingleNode("web/zonas/metas/fecha").text %>" />
+./sic/sicsis/nuevo.asp:43:    <% if Len(oXML.selectSingleNode("web/zonas/metas/autor").text) >0 Then %>
+./sic/sicsis/nuevo.asp:44:        <meta name="author" content="<%= oXML.selectSingleNode("web/zonas/metas/autor").text %>" />
+./sic/sicsis/nuevo.asp:46:    <% if Len(oXML.selectSingleNode("web/zonas/metas/copyright").text) >0 Then %>
+./sic/sicsis/nuevo.asp:47:        <meta name="copyright" content="<%= oXML.selectSingleNode("web/zonas/metas/copyright").text %>" />
+./sic/sicsis/nuevo.asp:51:    <title><% response.write oXML.selectSingleNode("web/zonas/titulo").text %></title>   
+./sic/sicsis/nuevo.asp:52:    <%If Len(oXML.selectSingleNode("web/zonas/icono").text)>0 Then%>
+./sic/sicsis/nuevo.asp:53:        <link rel="shortcut icon" href="imagenes/<% response.write oXML.selectSingleNode("web/zonas/icono").text %>" />
+./sic/sicsis/nuevo.asp:141:<%FinXMLParser
+./sic/sicsis/nuevo.asp:142:Set oXML=Nothing
+./sic/sicsis/ListaEjemplaresPanel.asp:4:<!--#INCLUDE file="../includes/isXMLParser.asp"-->
+./sic/sicsis/ListaEjemplaresPanel.asp:10:Dim oXML, IdUsuario, Curso, Filtros, WebElementos,DirPlantilla,PanelInicial, Etiquetas
+./sic/sicsis/ListaEjemplaresPanel.asp:12:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,PanelInicial,"../")
+./sic/sicsis/ListaEjemplaresPanel.asp:32:Response.ContentType = "text/xml"
+./sic/sicsis/ListaEjemplaresPanel.asp:34:Response.Write "<?xml version=""1.0"" encoding=""utf-8""?>"
+./sic/sicsis/ListaEjemplaresPanel.asp:35:ListaEjemplares IdUsuario,Curso,26,Etiquetas,"Listado.xslt",50,"A1"
+./sic/sicsis/inicio.asp:8:Dim oXML, IdUsuario, Curso, Filtros, WebElementos,DirPlantilla,PanelInicial, Etiquetas
+./sic/sicsis/inicio.asp:10:<!--#INCLUDE file="../includes/isXMLParser.asp"-->
+./sic/sicsis/inicio.asp:13:<%Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,PanelInicial,"../")
+./sic/sicsis/inicio.asp:17:<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es" >
+./sic/sicsis/inicio.asp:23:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguaje").text) >0 Then %>
+./sic/sicsis/inicio.asp:24:        <meta name="languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguaje").text %>" />
+./sic/sicsis/inicio.asp:26:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text) >0 Then %>
+./sic/sicsis/inicio.asp:27:        <meta name="DC.Languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text %>" />
+./sic/sicsis/inicio.asp:29:    <% if Len(oXML.selectSingleNode("web/zonas/metas/fecha").text) >0 Then %>
+./sic/sicsis/inicio.asp:30:        <meta name="date" content="<%= oXML.selectSingleNode("web/zonas/metas/fecha").text %>" />
+./sic/sicsis/inicio.asp:32:    <% if Len(oXML.selectSingleNode("web/zonas/metas/autor").text) >0 Then %>
+./sic/sicsis/inicio.asp:33:        <meta name="author" content="<%= oXML.selectSingleNode("web/zonas/metas/autor").text %>" />
+./sic/sicsis/inicio.asp:35:    <% if Len(oXML.selectSingleNode("web/zonas/metas/copyright").text) >0 Then %>
+./sic/sicsis/inicio.asp:36:        <meta name="copyright" content="<%= oXML.selectSingleNode("web/zonas/metas/copyright").text %>" />
+./sic/sicsis/inicio.asp:40:    <title><% response.write oXML.selectSingleNode("web/zonas/titulo").text %></title>   
+./sic/sicsis/inicio.asp:41:    <%If Len(oXML.selectSingleNode("web/zonas/icono").text)>0 Then%>
+./sic/sicsis/inicio.asp:42:        <link rel="shortcut icon" href="imagenes/<% response.write oXML.selectSingleNode("web/zonas/icono").text %>" />
+./sic/sicsis/inicio.asp:147:        <% ObtenerPaneles "../config/web.xml", "SelectorPaneles.xslt" %>
+./sic/sicsis/inicio.asp:160:<%FinXMLParser
+./sic/sicsis/inicio.asp:161:Set oXML=Nothing
+./sic/sicsis/ListaEtiquetasPanel.asp:4:<!--#INCLUDE file="../includes/isXMLParser.asp"-->
+./sic/sicsis/ListaEtiquetasPanel.asp:10:Dim oXML, IdUsuario, Curso, Filtros, WebElementos,DirPlantilla,PanelInicial, Etiquetas
+./sic/sicsis/ListaEtiquetasPanel.asp:12:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,PanelInicial,"../")
+./sic/sicsis/ListaEtiquetasPanel.asp:19:Response.ContentType = "text/xml"
+./sic/sicsis/ListaEtiquetasPanel.asp:21:Response.Write "<?xml version=""1.0"" encoding=""utf-8""?>"%>
+./sic/EnlaceExterno.asp:15:<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es-es" lang="es-es">
+./sic/CargarCuerpo.asp:4:Dim oXML, IdUsuario, Curso, Filtros, WebElementos,DirPlantilla,PanelInicial
+./sic/CargarCuerpo.asp:6:    Response.ContentType = "text/xml"
+./sic/CargarCuerpo.asp:8:    Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/CargarCuerpo.asp:10:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/CargarCuerpo.asp:14:<%Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,PanelInicial,"")
+./sic/CargarCuerpo.asp:19:    inicioXMLParser()
+./sic/CargarCuerpo.asp:20:    If Len(oXML.selectSingleNode("web/zonas/plantilla").text)>0 Then
+./sic/CargarCuerpo.asp:21:        DirPlantilla = oXML.selectSingleNode("web/zonas/plantilla").text
+./sic/CargarCuerpo.asp:26:    Dim sXSLT, oPaneles, oPanel, sDirPaneles, lXSLT 
+./sic/CargarCuerpo.asp:27:    Set oPaneles = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/CargarCuerpo.asp:29:        oPaneles.load Server.MapPath("config/" & Session("SubDirectorio") & "/paneles.xml")
+./sic/CargarCuerpo.asp:30:        sDirPaneles="config/" & Session("SubDirectorio") & "/paneles.xml"            
+./sic/CargarCuerpo.asp:32:        oPaneles.load Server.MapPath("config/paneles.xml")
+./sic/CargarCuerpo.asp:33:        sDirPaneles="config/paneles.xml"
+./sic/CargarCuerpo.asp:82:    sXSLT="/plantillas/" & DirPlantilla & "/xslt/paneles.xslt"           
+./sic/CargarCuerpo.asp:83:    XMLParserObjeto oPaneles,sXSLT
+./sic/CargarCuerpo.asp:85:    'XMLParserObjeto oPaneles,sXSLT
+./sic/CargarCuerpo.asp:89:<%FinXMLParser
+./sic/CargarCuerpo.asp:90:Set oXML=Nothing%>
+./sic/panelvisor.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/panelvisor.asp:7:<%Dim oXML, Curso, Filtros, WebElementos, Arbol, IdUsuario
+./sic/panelvisor.asp:8:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,Arbol,"")
+./sic/panelvisor.asp:11:<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es" >
+./sic/panelvisor.asp:17:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguaje").text) >0 Then %>
+./sic/panelvisor.asp:18:        <meta name="languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguaje").text %>" />
+./sic/panelvisor.asp:20:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text) >0 Then %>
+./sic/panelvisor.asp:21:        <meta name="DC.Languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text %>" />
+./sic/panelvisor.asp:23:    <% if Len(oXML.selectSingleNode("web/zonas/metas/fecha").text) >0 Then %>
+./sic/panelvisor.asp:24:        <meta name="date" content="<%= oXML.selectSingleNode("web/zonas/metas/fecha").text %>" />
+./sic/panelvisor.asp:26:    <% if Len(oXML.selectSingleNode("web/zonas/metas/autor").text) >0 Then %>
+./sic/panelvisor.asp:27:        <meta name="author" content="<%= oXML.selectSingleNode("web/zonas/metas/autor").text %>" />
+./sic/panelvisor.asp:29:    <% if Len(oXML.selectSingleNode("web/zonas/metas/descripcion").text) >0 Then %>
+./sic/panelvisor.asp:30:        <meta name="description" content="<%= oXML.selectSingleNode("web/zonas/metas/descripcion").text %>" />
+./sic/panelvisor.asp:32:    <% if Len(oXML.selectSingleNode("web/zonas/metas/claves").text) >0 Then %>
+./sic/panelvisor.asp:33:        <meta name="keywords" content="<%= oXML.selectSingleNode("web/zonas/metas/claves").text %>" />
+./sic/panelvisor.asp:35:    <% if Len(oXML.selectSingleNode("web/zonas/metas/url").text) >0 Then %>
+./sic/panelvisor.asp:36:        <meta name="DC.Identifier" content="<%= oXML.selectSingleNode("web/zonas/metas/url").text %>" />
+./sic/panelvisor.asp:38:    <% if Len(oXML.selectSingleNode("web/zonas/metas/responsable").text) >0 Then %>
+./sic/panelvisor.asp:39:        <meta name="DC.Publisher" content="<%= oXML.selectSingleNode("web/zonas/metas/responsable").text %>" />
+./sic/panelvisor.asp:41:    <% if Len(oXML.selectSingleNode("web/zonas/metas/indexacion").text) >0 Then %>
+./sic/panelvisor.asp:42:        <meta name="robots" content="<%= oXML.selectSingleNode("web/zonas/metas/indexacion").text %>" />
+./sic/panelvisor.asp:44:    <% if Len(oXML.selectSingleNode("web/zonas/metas/indexacion").text) >0 Then %>
+./sic/panelvisor.asp:45:        <meta name="robots" content="<%= oXML.selectSingleNode("web/zonas/metas/indexacion").text %>" />
+./sic/panelvisor.asp:47:    <% if Len(oXML.selectSingleNode("web/zonas/metas/copyright").text) >0 Then %>
+./sic/panelvisor.asp:48:        <meta name="copyright" content="<%= oXML.selectSingleNode("web/zonas/metas/copyright").text %>" />
+./sic/panelvisor.asp:51:    <%If Len(oXML.selectSingleNode("web/zonas/plantilla").text)>0 Then
+./sic/panelvisor.asp:52:        'DirPlantilla = oXML.selectSingleNode("web/zonas/plantilla").text%>
+./sic/panelvisor.asp:53:        <link href="plantillas/<%=oXML.selectSingleNode("web/zonas/plantilla").text%>/style/estilo.css" rel="stylesheet" type="text/css" />    
+./sic/panelvisor.asp:57:    <title><% response.write oXML.selectSingleNode("web/zonas/titulo").text %></title>   
+./sic/panelvisor.asp:58:    <%If Len(oXML.selectSingleNode("web/zonas/icono").text)>0 Then%>
+./sic/panelvisor.asp:59:        <link rel="shortcut icon" href="imagenes/<% response.write oXML.selectSingleNode("web/zonas/icono").text %>" />
+./sic/panelvisor.asp:90:    Dim sXSLT, oPaneles, oDatos
+./sic/panelvisor.asp:91:    Set oPaneles = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/panelvisor.asp:92:    'oPaneles.load Server.MapPath("config/paneles.xml")
+./sic/panelvisor.asp:143:    Dim oDsed,sPath,sXML
+./sic/panelvisor.asp:144:    Set oDSED=Server.CreateObject(Application("DLL") & ".Principal")
+./sic/panelvisor.asp:145:    oDSED.Conexion = Application("Conexion")		
+./sic/panelvisor.asp:146:    if oDSED.GetMetaInformacion(IdUsuario,Elementos) then	
+./sic/panelvisor.asp:148:	    sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panelvisor.asp:149:	    sXML= sXML & "<Elemento>" & oDSED.EjemplarXML (Elementos,Ejemplares,IdUsuario,sPath,Curso,,,True)   & "</Elemento>"
+./sic/panelvisor.asp:150:		InicioXMLParser
+./sic/panelvisor.asp:153:        'Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panelvisor.asp:154:        XMLParser sXML, "/xslt/" & Plantilla
+./sic/panelvisor.asp:155:        FinXMLParser
+./sic/panelvisor.asp:157:    set oDSED= Nothing    	    
+./sic/panelvisor.asp:160:    Dim oDsed,sXML
+./sic/panelvisor.asp:161:    Set oDsed = Server.CreateObject(Application("DLL") & ".Principal")
+./sic/panelvisor.asp:162:	oDsed.Conexion = Application("Conexion")
+./sic/panelvisor.asp:163:	If oDsed.GetMetaInformacion (IdUsuario,Elementos) Then
+./sic/panelvisor.asp:164:		sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panelvisor.asp:165:		sXML = sXML & "<isDatos>" 
+./sic/panelvisor.asp:166:        sXML = sXML & oDsed.ListaEjemplarXML (IdUsuario,Etiquetas,Numero,1,0, Elementos ,Orden ,True,False,Curso,True,,,,,false)
+./sic/panelvisor.asp:167:        sXML = sXML & "</isDatos>" 
+./sic/panelvisor.asp:168:        InicioXMLParser
+./sic/panelvisor.asp:171:        'Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panelvisor.asp:172:        XMLParser sXML, "/xslt/" & Plantilla
+./sic/panelvisor.asp:173:        FinXMLParser
+./sic/panelvisor.asp:175:    set oDSED=Nothing
+./sic/panelvisor.asp:178:    Dim sXML
+./sic/panelvisor.asp:179:    sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panelvisor.asp:180:    sXML = sXML & oEnlaces.xml
+./sic/panelvisor.asp:181:    InicioXMLParser
+./sic/panelvisor.asp:184:    'Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panelvisor.asp:185:    XMLParser sXML, "/xslt/" & Plantilla
+./sic/panelvisor.asp:186:    FinXMLParser
+./sic/panelvisor.asp:189:  Dim oDsed,sXML, MaxPagina
+./sic/panelvisor.asp:190:    Set oDsed = Server.CreateObject(Application("DLL") & ".Principal")
+./sic/panelvisor.asp:191:	oDsed.Conexion = Application("Conexion")
+./sic/panelvisor.asp:192:	If oDsed.GetMetaInformacion (IdUsuario,Elementos) Then
+./sic/panelvisor.asp:194:	    sXML= oDsed.ListaEjemplarXML (IdUsuario,Etiquetas,12,1,MaxPagina, Elementos ,"A1" ,True,False,Curso,True,,,,,false)
+./sic/panelvisor.asp:195:	    sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panelvisor.asp:196:		sXML = sXML & "<isDatos>" 
+./sic/panelvisor.asp:197:        sXML = sXML & "<Elementos>" & Elementos & "</Elementos><Etiquetas>" & Etiquetas & "</Etiquetas><Paginas>" & MaxPagina & "</Paginas><informacion>true</informacion>" 
+./sic/panelvisor.asp:198:        sXML = sXML & "</isDatos>" 
+./sic/panelvisor.asp:199:        InicioXMLParser
+./sic/panelvisor.asp:202:        'Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/panelvisor.asp:203:        'response.Write sXML
+./sic/panelvisor.asp:204:        XMLParser sXML, "/xslt/PasaFotos.xslt"
+./sic/panelvisor.asp:206:        FinXMLParser
+./sic/panelvisor.asp:208:    set oDSED=Nothing
+./sic/admin.asp:6:Dim oXML, IdUsuario, Curso, Filtros, WebElementos,DirPlantilla,PanelInicial
+./sic/admin.asp:7:Dim oDSED, Valido, NoAdmin
+./sic/admin.asp:9:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,PanelInicial,"")
+./sic/admin.asp:10:set oDSED=Server.CreateObject(Application("DLL") & ".Acceso")
+./sic/admin.asp:11:oDSED.Conexion = Application("Conexion")
+./sic/admin.asp:13:if oDSED.Validar(false) then
+./sic/admin.asp:19:	oDSED.Permisos CLng(IdUsuario),"1,3,4,5",Curso
+./sic/admin.asp:21:    If iNivel=4 Or sgn(oDSED.Arbol.Alta)>0 Or sgn(oDSED.Arbol.Modificacion)>0 Or sgn(oDSED.Arbol.baja)>0 or sgn(oDSED.Ejemplar.Alta)>0 Or (sgn(oDSED.Ejemplar.Modificacion)>0 and sgn(oDSED.Elemento.Modificacion)>0) Or sgn(oDSED.Ejemplar.baja)>0 then
+./sic/admin.asp:26:    'if oDSED.EsAdministrador(Session("UserId")) then
+./sic/admin.asp:41:<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es" >
+./sic/global.asa:3:    Dim xmlConf 
+./sic/global.asa:4:    Dim xmlPanel,NewNode
+./sic/global.asa:5:    Set xmlConf = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/global.asa:6:    xmlConf.load Server.MapPath("config/general.xml")
+./sic/global.asa:7:    xmlConf.selectSingleNode("sistema/@estado").text="Cargado"
+./sic/global.asa:8:    'xmlConf.save server.MapPath("config/general.xml")
+./sic/global.asa:9:    InicioGeneral xmlConf
+./sic/global.asa:10:    Set xmlConf=Nothing   
+./sic/global.asa:14:    Dim xmlConf
+./sic/global.asa:15:    Dim xmlPanel,NewNode
+./sic/global.asa:16:    Set xmlConf = server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/global.asa:17:    xmlConf.load Server.mapPath("config/general.xml") 
+./sic/global.asa:20:        InicioGeneral xmlConf
+./sic/global.asa:23:    If xmlConf.SelectSingleNode("sistema/@estado").text<>"Cargado" Then        
+./sic/global.asa:24:        xmlConf.SelectSingleNode("sistema/@estado").text="Cargado"
+./sic/global.asa:25:        xmlConf.save server.MapPath("config/general.xml")
+./sic/global.asa:26:        InicioGeneral xmlConf
+./sic/global.asa:29:    Set xmlConf=Nothing
+./sic/global.asa:32:Sub InicioGeneral(xmlConf)
+./sic/global.asa:33:    Application("Conexion")=xmlConf.selectSingleNode("sistema/Conexion").text
+./sic/global.asa:34:    Application("DLL")=xmlConf.selectSingleNode("sistema/Dll").text
+./sic/global.asa:35:    Application("DirRepositorio")=xmlConf.selectSingleNode("sistema/Repositorio/Directorio").text
+./sic/global.asa:36:    Application("DirVirtual")=xmlConf.selectSingleNode("sistema/Repositorio/virtual").text
+./sic/global.asa:37:    Application("IISPath")=Server.MapPath("/" & xmlConf.selectSingleNode("sistema/Path").text)
+./sic/global.asa:38:    Application("XMLSQLPath")=xmlConf.selectSingleNode("sistema/XMLSqlPath").text
+./sic/global.asa:40:    Application("MailHost")=xmlConf.selectSingleNode("sistema/Mail/Host").text
+./sic/global.asa:41:    Application("MailPort")=xmlConf.selectSingleNode("sistema/Mail/Port").text
+./sic/global.asa:42:    Application("MailUser")=xmlConf.selectSingleNode("sistema/Mail/User").text
+./sic/global.asa:43:    Application("MailPass")=xmlConf.selectSingleNode("sistema/Mail/Pass").text
+./sic/global.asa:44:    Application("MailFrom")=xmlConf.selectSingleNode("sistema/Mail/From").text
+./sic/global.asa:45:    Application("MailName")=xmlConf.selectSingleNode("sistema/Mail/Name").text
+./sic/ParticularVer.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/ParticularVer.asp:6:<%Dim oXML, Curso, Filtros, WebElementos, Arbol
+./sic/ParticularVer.asp:7:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,Arbol,"") 'de config.asp
+./sic/ParticularVer.asp:9:Dim oDSED, sIdElems
+./sic/ParticularVer.asp:13:Dim sXSLT,sXML
+./sic/ParticularVer.asp:42:<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es" >
+./sic/ParticularVer.asp:48:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguaje").text) >0 Then %>
+./sic/ParticularVer.asp:49:        <meta name="languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguaje").text %>" />
+./sic/ParticularVer.asp:51:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text) >0 Then %>
+./sic/ParticularVer.asp:52:        <meta name="DC.Languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text %>" />
+./sic/ParticularVer.asp:54:    <% if Len(oXML.selectSingleNode("web/zonas/metas/fecha").text) >0 Then %>
+./sic/ParticularVer.asp:55:        <meta name="date" content="<%= oXML.selectSingleNode("web/zonas/metas/fecha").text %>" />
+./sic/ParticularVer.asp:57:    <% if Len(oXML.selectSingleNode("web/zonas/metas/autor").text) >0 Then %>
+./sic/ParticularVer.asp:58:        <meta name="author" content="<%= oXML.selectSingleNode("web/zonas/metas/autor").text %>" />
+./sic/ParticularVer.asp:60:    <% if Len(oXML.selectSingleNode("web/zonas/metas/descripcion").text) >0 Then %>
+./sic/ParticularVer.asp:61:        <meta name="description" content="<%= oXML.selectSingleNode("web/zonas/metas/descripcion").text %>" />
+./sic/ParticularVer.asp:63:    <% if Len(oXML.selectSingleNode("web/zonas/metas/claves").text) >0 Then %>
+./sic/ParticularVer.asp:64:        <meta name="keywords" content="<%= oXML.selectSingleNode("web/zonas/metas/claves").text %>" />
+./sic/ParticularVer.asp:66:    <% if Len(oXML.selectSingleNode("web/zonas/metas/url").text) >0 Then %>
+./sic/ParticularVer.asp:67:        <meta name="DC.Identifier" content="<%= oXML.selectSingleNode("web/zonas/metas/url").text %>" />
+./sic/ParticularVer.asp:69:    <% if Len(oXML.selectSingleNode("web/zonas/metas/responsable").text) >0 Then %>
+./sic/ParticularVer.asp:70:        <meta name="DC.Publisher" content="<%= oXML.selectSingleNode("web/zonas/metas/responsable").text %>" />
+./sic/ParticularVer.asp:72:    <% if Len(oXML.selectSingleNode("web/zonas/metas/indexacion").text) >0 Then %>
+./sic/ParticularVer.asp:73:        <meta name="robots" content="<%= oXML.selectSingleNode("web/zonas/metas/indexacion").text %>" />
+./sic/ParticularVer.asp:75:    <% if Len(oXML.selectSingleNode("web/zonas/metas/indexacion").text) >0 Then %>
+./sic/ParticularVer.asp:76:        <meta name="robots" content="<%= oXML.selectSingleNode("web/zonas/metas/indexacion").text %>" />
+./sic/ParticularVer.asp:78:    <% if Len(oXML.selectSingleNode("web/zonas/metas/copyright").text) >0 Then %>
+./sic/ParticularVer.asp:79:        <meta name="copyright" content="<%= oXML.selectSingleNode("web/zonas/metas/copyright").text %>" />
+./sic/ParticularVer.asp:82:    <%If Len(oXML.selectSingleNode("web/zonas/plantilla").text)>0 Then
+./sic/ParticularVer.asp:83:        DirPlantilla = oXML.selectSingleNode("web/zonas/plantilla").text%>
+./sic/ParticularVer.asp:84:    <link href="plantillas/<%=oXML.selectSingleNode("web/zonas/plantilla").text%>/style/estilo.css" rel="stylesheet" type="text/css" />
+./sic/ParticularVer.asp:89:    <title><% response.write oXML.selectSingleNode("web/zonas/titulo").text %></title>   
+./sic/ParticularVer.asp:90:    <%If Len(oXML.selectSingleNode("web/zonas/icono").text)>0 Then%>
+./sic/ParticularVer.asp:91:        <link rel="shortcut icon" href="imagenes/<% response.write oXML.selectSingleNode("web/zonas/icono").text %>" />
+./sic/ParticularVer.asp:95:<%If Not oXML.selectSingleNode("web/zonas/style") Is Nothing Then
+./sic/ParticularVer.asp:96:    sStyle=oXML.selectSingleNode("web/zonas/style").text
+./sic/ParticularVer.asp:103:        If oXML.selectSingleNode("web/zonas/cabecera/codigo") Is Nothing Then
+./sic/ParticularVer.asp:104:            sFondo=oXML.selectSingleNode("web/zonas/cabecera/plantilla/fondo/color").text
+./sic/ParticularVer.asp:105:            sImagen=oXML.selectSingleNode("web/zonas/cabecera/fondo/plantilla/imagen").text
+./sic/ParticularVer.asp:110:            sCodigo=Trim(oXML.selectSingleNode("web/zonas/cabecera/codigo").xml)   '¿Para que se hace esto?   trim() Elimina los espacios iniciales y finales de una cadena  
+./sic/ParticularVer.asp:130:Set oDSED=Server.CreateObject(Application("DLL") & ".Principal")
+./sic/ParticularVer.asp:131:oDSED.Conexion = Application("Conexion")		
+./sic/ParticularVer.asp:141:if oDSED.GetMetaInformacion(IdUsuario,sIdElems) Then
+./sic/ParticularVer.asp:142:	Dim sPath, sXMLEle	
+./sic/ParticularVer.asp:144:	sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/ParticularVer.asp:145:	sXMLEle=oDSED.EjemplarXML (IdElemento,IdEjemplar,CLng(IdUsuario),sPath,Curso,,,True)	
+./sic/ParticularVer.asp:147:	If Len(sXMLEle)>0 Then		
+./sic/ParticularVer.asp:148:		'sXSLT="c" & oDSED.Elementos("k" & IdElemento).NombreTabla & ".xslt"
+./sic/ParticularVer.asp:149:		select case oDsed.Elementos("k" & IdElemento).NombreTabla
+./sic/ParticularVer.asp:151:				sXSLT = "/xslt/ccontenidoMensajeForo.xslt"
+./sic/ParticularVer.asp:153:				sXMLEle = "<Elemento><Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Plantilla>contenido.xslt</Plantilla><Nivel>0</Nivel><Editar>0</Editar></Opciones>" & sXMLEle & "</Elemento>"
+./sic/ParticularVer.asp:154:				sXSLT = "/xslt/contenidoActividad.xslt"
+./sic/ParticularVer.asp:156:				dim sXMLTar
+./sic/ParticularVer.asp:158:				idRegtarea= oDSED.ElementoActivo(IdUsuario,"RegTareas")
+./sic/ParticularVer.asp:159:				sXMLTar="<VisorTareas>"
+./sic/ParticularVer.asp:160:				sXMLTar=sXMLTar & sXMLEle 
+./sic/ParticularVer.asp:161:				sXMLTar=sXMLTar	& "<RegTareas>"
+./sic/ParticularVer.asp:162:				sXMLTar=sXMLTar & oDSED.ListaEjemplarXML(IdUsuario,"",0,0,lMaxNumPag,CStr(idRegtarea),"DD",True,false,Curso,false,"0","0")
+./sic/ParticularVer.asp:163:				sXMLTar=sXMLTar & "</RegTareas>"
+./sic/ParticularVer.asp:164:				sXMLTar=sXMLTar & "<Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Nivel>0</Nivel><Editar>0</Editar></Opciones>"
+./sic/ParticularVer.asp:165:				sXMLTar=sXMLTar & "</VisorTareas>"
+./sic/ParticularVer.asp:166:				sXMLEle=sXMLTar
+./sic/ParticularVer.asp:167:				sXSLT="/xslt/contenidoTareas.xslt"
+./sic/ParticularVer.asp:168:				'sXSLT="/xslt/ccontenidoGenerico.xslt"	
+./sic/ParticularVer.asp:172:				'sXMLEle = "<Elemento><Opciones><Usuario>" & Session("Usuario") & "</Usuario><Grupo>" & Session("Curso") & "</Grupo><Plantilla>contenido.xslt</Plantilla></Opciones>" & sXMLEle & "</Elemento>"
+./sic/ParticularVer.asp:173:				sXMLEle = "<Elemento><Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Plantilla>contenido.xslt</Plantilla><Nivel>0</Nivel><Editar>0</Editar></Opciones>" & sXMLEle & "</Elemento>"
+./sic/ParticularVer.asp:175:				    If oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=" & IdElemento & "]/prevision") Is Nothing Then
+./sic/ParticularVer.asp:176:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=0]/prevision").text
+./sic/ParticularVer.asp:178:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=" & IdElemento & "]/prevision").text
+./sic/ParticularVer.asp:181:				    If oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=" & IdElemento & "]/vision") Is Nothing Then
+./sic/ParticularVer.asp:182:				        'sXSLT="/xslt/PlantillasFormacion.xslt"					    
+./sic/ParticularVer.asp:183:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=0]/vision").text				    
+./sic/ParticularVer.asp:185:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=" & IdElemento & "]/vision").text
+./sic/ParticularVer.asp:190:		''if oDsed.Elementos("k" & IdElemento).NombreTabla = "MensajeForo" then
+./sic/ParticularVer.asp:191:		''	sXSLT = "/xslt/ccontenidoMensajeForo.xslt"
+./sic/ParticularVer.asp:192:		''elseif oDsed.Elementos("k" & IdElemento).NombreTabla = "Actividad" then
+./sic/ParticularVer.asp:193:		''	sXSLT = "/xslt/contenidoActividad.xslt"
+./sic/ParticularVer.asp:195:		'	sXSLT="/xslt/ccontenidoGenerico.xslt"
+./sic/ParticularVer.asp:196:		''	sXMLEle = "<Elemento><Opciones><Usuario>" & Session("Usuario") & "</Usuario><Grupo>" & Session("Curso") & "</Grupo><Plantilla>contenido.xslt</Plantilla></Opciones>" & sXMLEle & "</Elemento>"
+./sic/ParticularVer.asp:197:		''	sXSLT="/xslt/PlantillasFormacion.xslt"
+./sic/ParticularVer.asp:200:		sXML=sXML & sXMLEle
+./sic/ParticularVer.asp:201:		'Response.Write "<textArea cols=80 rows=80>" & sXML & "</textArea>" 
+./sic/ParticularVer.asp:202:		'Response.Write "<textarea>" & sXML & "</textarea>"
+./sic/ParticularVer.asp:203:		'Funciones del isXMLParser.asp
+./sic/ParticularVer.asp:204:		InicioXMLParser
+./sic/ParticularVer.asp:206:		    Response.ContentType = "text/xml"
+./sic/ParticularVer.asp:208:            Response.Write "<?xml version='1.0' encoding='utf-8'?>"
+./sic/ParticularVer.asp:214:		XMLParser sXML,sXSLT
+./sic/ParticularVer.asp:215:		'response.Write "<textarea cols=80 rows=10>" & sxml & "</textarea>"
+./sic/ParticularVer.asp:217:		FinXMLParser
+./sic/ParticularVer.asp:223:    <%If Not oXML.selectSingleNode("web/zonas/pie") Is Nothing Then
+./sic/ParticularVer.asp:224:        sCodigo=oXML.selectSingleNode("web/zonas/pie").text
+./sic/ParticularVer.asp:231:Set oDSED=Nothing%>
+./sic/VerUsuarios.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/VerUsuarios.asp:6:<%Dim oXML, Curso, Filtros, WebElementos, Arbol
+./sic/VerUsuarios.asp:7:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,Arbol,"") 'de config.asp
+./sic/VerUsuarios.asp:9:Dim oDSED, sIdElems
+./sic/VerUsuarios.asp:13:Dim sXSLT,sXML
+./sic/VerUsuarios.asp:42:<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es" >
+./sic/VerUsuarios.asp:48:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguaje").text) >0 Then %>
+./sic/VerUsuarios.asp:49:        <meta name="languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguaje").text %>" />
+./sic/VerUsuarios.asp:51:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text) >0 Then %>
+./sic/VerUsuarios.asp:52:        <meta name="DC.Languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text %>" />
+./sic/VerUsuarios.asp:54:    <% if Len(oXML.selectSingleNode("web/zonas/metas/fecha").text) >0 Then %>
+./sic/VerUsuarios.asp:55:        <meta name="date" content="<%= oXML.selectSingleNode("web/zonas/metas/fecha").text %>" />
+./sic/VerUsuarios.asp:57:    <% if Len(oXML.selectSingleNode("web/zonas/metas/autor").text) >0 Then %>
+./sic/VerUsuarios.asp:58:        <meta name="author" content="<%= oXML.selectSingleNode("web/zonas/metas/autor").text %>" />
+./sic/VerUsuarios.asp:60:    <% if Len(oXML.selectSingleNode("web/zonas/metas/descripcion").text) >0 Then %>
+./sic/VerUsuarios.asp:61:        <meta name="description" content="<%= oXML.selectSingleNode("web/zonas/metas/descripcion").text %>" />
+./sic/VerUsuarios.asp:63:    <% if Len(oXML.selectSingleNode("web/zonas/metas/claves").text) >0 Then %>
+./sic/VerUsuarios.asp:64:        <meta name="keywords" content="<%= oXML.selectSingleNode("web/zonas/metas/claves").text %>" />
+./sic/VerUsuarios.asp:66:    <% if Len(oXML.selectSingleNode("web/zonas/metas/url").text) >0 Then %>
+./sic/VerUsuarios.asp:67:        <meta name="DC.Identifier" content="<%= oXML.selectSingleNode("web/zonas/metas/url").text %>" />
+./sic/VerUsuarios.asp:69:    <% if Len(oXML.selectSingleNode("web/zonas/metas/responsable").text) >0 Then %>
+./sic/VerUsuarios.asp:70:        <meta name="DC.Publisher" content="<%= oXML.selectSingleNode("web/zonas/metas/responsable").text %>" />
+./sic/VerUsuarios.asp:72:    <% if Len(oXML.selectSingleNode("web/zonas/metas/indexacion").text) >0 Then %>
+./sic/VerUsuarios.asp:73:        <meta name="robots" content="<%= oXML.selectSingleNode("web/zonas/metas/indexacion").text %>" />
+./sic/VerUsuarios.asp:75:    <% if Len(oXML.selectSingleNode("web/zonas/metas/indexacion").text) >0 Then %>
+./sic/VerUsuarios.asp:76:        <meta name="robots" content="<%= oXML.selectSingleNode("web/zonas/metas/indexacion").text %>" />
+./sic/VerUsuarios.asp:78:    <% if Len(oXML.selectSingleNode("web/zonas/metas/copyright").text) >0 Then %>
+./sic/VerUsuarios.asp:79:        <meta name="copyright" content="<%= oXML.selectSingleNode("web/zonas/metas/copyright").text %>" />
+./sic/VerUsuarios.asp:82:    <%If Len(oXML.selectSingleNode("web/zonas/plantilla").text)>0 Then
+./sic/VerUsuarios.asp:83:        DirPlantilla = oXML.selectSingleNode("web/zonas/plantilla").text%>
+./sic/VerUsuarios.asp:84:    <link href="plantillas/<%=oXML.selectSingleNode("web/zonas/plantilla").text%>/style/estilo.css" rel="stylesheet" type="text/css" />
+./sic/VerUsuarios.asp:89:    <title><% response.write oXML.selectSingleNode("web/zonas/titulo").text %></title>   
+./sic/VerUsuarios.asp:90:    <%If Len(oXML.selectSingleNode("web/zonas/icono").text)>0 Then%>
+./sic/VerUsuarios.asp:91:        <link rel="shortcut icon" href="imagenes/<% response.write oXML.selectSingleNode("web/zonas/icono").text %>" />
+./sic/VerUsuarios.asp:95:<%If Not oXML.selectSingleNode("web/zonas/style") Is Nothing Then
+./sic/VerUsuarios.asp:96:    sStyle=oXML.selectSingleNode("web/zonas/style").text
+./sic/VerUsuarios.asp:103:        If oXML.selectSingleNode("web/zonas/cabecera/codigo") Is Nothing Then
+./sic/VerUsuarios.asp:104:            sFondo=oXML.selectSingleNode("web/zonas/cabecera/plantilla/fondo/color").text
+./sic/VerUsuarios.asp:105:            sImagen=oXML.selectSingleNode("web/zonas/cabecera/fondo/plantilla/imagen").text
+./sic/VerUsuarios.asp:130:Set oDSED=Server.CreateObject(Application("DLL") & ".Principal")
+./sic/VerUsuarios.asp:131:oDSED.Conexion = Application("Conexion")		
+./sic/VerUsuarios.asp:141:if oDSED.GetMetaInformacion(IdUsuario,sIdElems) Then
+./sic/VerUsuarios.asp:142:	Dim sPath, sXMLEle	
+./sic/VerUsuarios.asp:144:	sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/VerUsuarios.asp:145:	sXMLEle=oDSED.EjemplarXML (IdElemento,IdEjemplar,CLng(IdUsuario),sPath,Curso,,,True)	
+./sic/VerUsuarios.asp:147:	If Len(sXMLEle)>0 Then		
+./sic/VerUsuarios.asp:148:		'sXSLT="c" & oDSED.Elementos("k" & IdElemento).NombreTabla & ".xslt"
+./sic/VerUsuarios.asp:149:		select case oDsed.Elementos("k" & IdElemento).NombreTabla
+./sic/VerUsuarios.asp:151:				sXSLT = "/xslt/ccontenidoMensajeForo.xslt"
+./sic/VerUsuarios.asp:153:				sXMLEle = "<Elemento><Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Plantilla>contenido.xslt</Plantilla><Nivel>0</Nivel><Editar>0</Editar></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerUsuarios.asp:154:				sXSLT = "/xslt/contenidoActividad.xslt"
+./sic/VerUsuarios.asp:156:				dim sXMLTar
+./sic/VerUsuarios.asp:158:				idRegtarea= oDSED.ElementoActivo(IdUsuario,"RegTareas")
+./sic/VerUsuarios.asp:159:				sXMLTar="<VisorTareas>"
+./sic/VerUsuarios.asp:160:				sXMLTar=sXMLTar & sXMLEle 
+./sic/VerUsuarios.asp:161:				sXMLTar=sXMLTar	& "<RegTareas>"
+./sic/VerUsuarios.asp:162:				sXMLTar=sXMLTar & oDSED.ListaEjemplarXML(IdUsuario,"",0,0,lMaxNumPag,CStr(idRegtarea),"DD",True,false,Curso,false,"0","0")
+./sic/VerUsuarios.asp:163:				sXMLTar=sXMLTar & "</RegTareas>"
+./sic/VerUsuarios.asp:164:				sXMLTar=sXMLTar & "<Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Nivel>0</Nivel><Editar>0</Editar></Opciones>"
+./sic/VerUsuarios.asp:165:				sXMLTar=sXMLTar & "</VisorTareas>"
+./sic/VerUsuarios.asp:166:				sXMLEle=sXMLTar
+./sic/VerUsuarios.asp:167:				sXSLT="/xslt/contenidoTareas.xslt"
+./sic/VerUsuarios.asp:168:				'sXSLT="/xslt/ccontenidoGenerico.xslt"	
+./sic/VerUsuarios.asp:172:				'sXMLEle = "<Elemento><Opciones><Usuario>" & Session("Usuario") & "</Usuario><Grupo>" & Session("Curso") & "</Grupo><Plantilla>contenido.xslt</Plantilla></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerUsuarios.asp:173:				sXMLEle = "<Elemento><Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Plantilla>contenido.xslt</Plantilla><Nivel>0</Nivel><Editar>0</Editar></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerUsuarios.asp:175:				    If oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=" & IdElemento & "]/prevision") Is Nothing Then
+./sic/VerUsuarios.asp:176:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=0]/prevision").text
+./sic/VerUsuarios.asp:178:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=" & IdElemento & "]/prevision").text
+./sic/VerUsuarios.asp:181:				    If oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=" & IdElemento & "]/vision") Is Nothing Then
+./sic/VerUsuarios.asp:182:				        'sXSLT="/xslt/PlantillasFormacion.xslt"					    
+./sic/VerUsuarios.asp:183:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=0]/vision").text				    
+./sic/VerUsuarios.asp:185:				        sXSLT="/xslt/" & oXML.selectSingleNode("web/zonas/interface/elementos/plantilla[@id=" & IdElemento & "]/vision").text
+./sic/VerUsuarios.asp:190:		''if oDsed.Elementos("k" & IdElemento).NombreTabla = "MensajeForo" then
+./sic/VerUsuarios.asp:191:		''	sXSLT = "/xslt/ccontenidoMensajeForo.xslt"
+./sic/VerUsuarios.asp:192:		''elseif oDsed.Elementos("k" & IdElemento).NombreTabla = "Actividad" then
+./sic/VerUsuarios.asp:193:		''	sXSLT = "/xslt/contenidoActividad.xslt"
+./sic/VerUsuarios.asp:195:		'	sXSLT="/xslt/ccontenidoGenerico.xslt"
+./sic/VerUsuarios.asp:196:		''	sXMLEle = "<Elemento><Opciones><Usuario>" & Session("Usuario") & "</Usuario><Grupo>" & Session("Curso") & "</Grupo><Plantilla>contenido.xslt</Plantilla></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerUsuarios.asp:197:		''	sXSLT="/xslt/PlantillasFormacion.xslt"
+./sic/VerUsuarios.asp:200:		sXML=sXML & sXMLEle
+./sic/VerUsuarios.asp:201:		'Response.Write "<textArea cols=80 rows=80>" & sXML & "</textArea>" 
+./sic/VerUsuarios.asp:202:		'Response.Write "<textarea>" & sXML & "</textarea>"
+./sic/VerUsuarios.asp:203:		'Funciones del isXMLParser.asp
+./sic/VerUsuarios.asp:204:		InicioXMLParser
+./sic/VerUsuarios.asp:206:		    Response.ContentType = "text/xml"
+./sic/VerUsuarios.asp:208:            Response.Write "<?xml version='1.0' encoding='utf-8'?>"
+./sic/VerUsuarios.asp:214:		XMLParser sXML,sXSLT
+./sic/VerUsuarios.asp:215:		'response.Write "<textarea cols=80 rows=10>" & sxml & "</textarea>"
+./sic/VerUsuarios.asp:217:		FinXMLParser
+./sic/VerUsuarios.asp:223:    <%If Not oXML.selectSingleNode("web/zonas/pie") Is Nothing Then
+./sic/VerUsuarios.asp:224:        sCodigo=oXML.selectSingleNode("web/zonas/pie").text
+./sic/VerUsuarios.asp:231:Set oDSED=Nothing%>
+./sic/PasaFotos.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/PasaFotos.asp:6:<%Dim oXML, Curso, Filtros, WebElementos, Arbol, IdUsuario
+./sic/PasaFotos.asp:8:Dim oDsed,sXML, Orden,sElementos
+./sic/PasaFotos.asp:11:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,Arbol,"")
+./sic/PasaFotos.asp:23:Set oDsed = Server.CreateObject(Application("DLL") & ".Principal")
+./sic/PasaFotos.asp:24:oDsed.Conexion = Application("Conexion")
+./sic/PasaFotos.asp:25:If oDsed.GetMetaInformacion (IdUsuario,sElementos) Then
+./sic/PasaFotos.asp:26:	sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/PasaFotos.asp:27:	sXML = sXML & "<isDatos>" 
+./sic/PasaFotos.asp:28:    sXML = sXML & oDsed.ListaEjemplarXML (IdUsuario,FEtiquetas,12,FPagina,0, sElementos ,Orden ,True,False,Curso,True,,,,,false)
+./sic/PasaFotos.asp:29:    sXML = sXML & "</isDatos>" 
+./sic/PasaFotos.asp:30:    InicioXMLParser  
+./sic/PasaFotos.asp:33:            Response.ContentType = "text/xml"
+./sic/PasaFotos.asp:35:            Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/PasaFotos.asp:36:            XMLParser sXML, "/xslt/Fotos.xslt"
+./sic/PasaFotos.asp:46:        Dim xmlConf,xmlEje, sXMLEje, oCampos, oCampo, IdEle, idEje, SXMLEle
+./sic/PasaFotos.asp:47:        Set xmlConf = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/PasaFotos.asp:49:        sXMLEje="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/PasaFotos.asp:50:        sXMLEje=sXMLEje + XMLParserStr(sXML, "/xslt/Fotos.xslt")
+./sic/PasaFotos.asp:51:		xmlConf.loadXML(sXMLEje)
+./sic/PasaFotos.asp:52:		'response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?><textarea>" & sxmleje & "</textarea>"
+./sic/PasaFotos.asp:55:		Set oCampos= xmlConf.SelectNodes("fotos/foto")		     
+./sic/PasaFotos.asp:57:            Response.ContentType = "text/xml"
+./sic/PasaFotos.asp:64:                sXMLEle="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/PasaFotos.asp:65:                sXMLEle= sXMLEle + oDSED.EjemplarXML (IdEle,IdEje,CLng(IdUsuario),sPath,,,,True)
+./sic/PasaFotos.asp:66:                Set xmlEje = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/PasaFotos.asp:67:                'response.Write "<textarea cols=80 rows=20>" & sXMLEle & "</textarea><br />"
+./sic/PasaFotos.asp:68:                xmlEje.loadXML(sXMLEle)
+./sic/PasaFotos.asp:69:                'response.Write "sXMLEle=" & xmlEje.text & "....< br />"
+./sic/PasaFotos.asp:70:                if xmlEje.hasChildNodes Then
+./sic/PasaFotos.asp:72:                    if not xmlEje.selectSingleNode("/Foto/Fichero/Archivo/UrlSinDir") is nothing then
+./sic/PasaFotos.asp:73:                        oCampo.selectSingleNode("url").text= xmlEje.selectSingleNode("/Foto/Fichero/Archivo/UrlSinDir").text 
+./sic/PasaFotos.asp:75:                    if not xmlEje.selectSingleNode("/Foto/Titulo") is nothing then
+./sic/PasaFotos.asp:76:                        oCampo.selectSingleNode("titulo").text=xmlEje.selectSingleNode("/Foto/Titulo").text
+./sic/PasaFotos.asp:78:                    if not xmlEje.selectSingleNode("/Foto/Descripcion") is nothing then
+./sic/PasaFotos.asp:79:                        oCampo.selectSingleNode("descripcion").text=xmlEje.selectSingleNode("/Foto/Descripcion").text
+./sic/PasaFotos.asp:83:                    if not xmlEje.selectSingleNode("/Foto/fechafoto") is nothing then
+./sic/PasaFotos.asp:84:                        oCampo.selectSingleNode("fechaFoto").text=xmlEje.selectSingleNode("/Foto/fechafoto").text
+./sic/PasaFotos.asp:88:                Set xmlEje=nothing
+./sic/PasaFotos.asp:91:        'Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/PasaFotos.asp:92:        Response.Write xmlconf.xml
+./sic/PasaFotos.asp:94:    FinXMLParser
+./sic/PasaFotos.asp:96:set oDSED=Nothing
+./sic/buscarCuerpo.asp:4:Dim oXML, IdUsuario, Curso, Filtros, WebElementos, PanelInicial,DirPlantilla
+./sic/buscarCuerpo.asp:7:    Response.ContentType = "text/xml"
+./sic/buscarCuerpo.asp:9:    Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/buscarCuerpo.asp:11:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/buscarCuerpo.asp:15:<%Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,PanelInicial,"")
+./sic/buscarCuerpo.asp:21:        <%Dim oDSED,i
+./sic/buscarCuerpo.asp:22:        set oDSED = Server.CreateObject(Application("DLL") & ".Principal")
+./sic/buscarCuerpo.asp:23:        oDSED.Conexion=Application("Conexion")
+./sic/buscarCuerpo.asp:24:        If Not oXML.selectSingleNode("web/zonas/cabecera/enlaces/buscar/elementos") Is Nothing Then
+./sic/buscarCuerpo.asp:25:            eleBus=oXML.selectSingleNode("web/zonas/cabecera/enlaces/buscar/elementos").text
+./sic/buscarCuerpo.asp:27:        if oDSED.GetMetaInformacion(IdUsuario,eleBus) Then%>
+./sic/buscarCuerpo.asp:30:            <%For i=1 to oDSED.Elementos.count%>
+./sic/buscarCuerpo.asp:31:            <div class="ItemBusqueda" id="EleBusqueda<%=i%>"><a href="javascript:buscarTexto(<%=i%>,<%=oDSED.Elementos(i).IdElemento%>);"><%=oDSED.Elementos(i).Nombre%></a></div>
+./sic/buscarCuerpo.asp:35:            <input type="hidden" id="Max" name="Max" value="<%=oDSED.Elementos.Count%>" />
+./sic/buscarCuerpo.asp:36:            <%For i=0 to oDSED.Elementos.count%>
+./sic/buscarCuerpo.asp:39:                <tr><td>Introduzca las palabras clave:</td><td><input type="text" id="txtBuscar<%=i%>" name="txtBuscar" value="<%=txtBus%>" /></td><td><input type="button" id="btnBuscar" name="btnBuscar" value="Buscar" onclick="javascript:buscarTexto(<%=i%>,<%If i=0 Then%>0<%Else response.write oDSED.Elementos(i).IdElemento End If%>);"/></td></tr>
+./sic/buscarCuerpo.asp:46:                    <div class="TituloBusqueda">Resultado de la b&uacute;squeda de <%If i=0 Then%>Todos<%Else response.Write oDSED.Elementos(i).Nombre End If%></div>
+./sic/buscarCuerpo.asp:57:<%Set oXML=Nothing%>
+./sic/inicioEnero2008.asp:4:Dim oXML, IdUsuario, Curso, Filtros, WebElementos, Arbol%>
+./sic/inicioEnero2008.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/inicioEnero2008.asp:9:<%Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,Arbol,"")%>
+./sic/inicioEnero2008.asp:11:<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es" >
+./sic/inicioEnero2008.asp:17:<%If Len(oXML.selectSingleNode("web/zonas/plantilla").text)>0 Then%>
+./sic/inicioEnero2008.asp:19:<link href="plantillas/<%=oXML.selectSingleNode("web/zonas/plantilla").text%>/style/webie6.css" rel="stylesheet" type="text/css" />
+./sic/inicioEnero2008.asp:22:<link href="plantillas/<%=oXML.selectSingleNode("web/zonas/plantilla").text%>/style/web.css" rel="stylesheet" type="text/css" />
+./sic/inicioEnero2008.asp:34:<title><% response.write oXML.selectSingleNode("web/zonas/titulo").text %></title>   
+./sic/inicioEnero2008.asp:35:<%If Len(oXML.selectSingleNode("web/zonas/icono").text)>0 Then%>
+./sic/inicioEnero2008.asp:36:    <link rel="shortcut icon" href="imagenes/<% response.write oXML.selectSingleNode("web/zonas/icono").text %>" />
+./sic/inicioEnero2008.asp:39:<%If Not oXML.selectSingleNode("web/zonas/@style") Is Nothing Then
+./sic/inicioEnero2008.asp:40:    sStyle=oXML.selectSingleNode("web/zonas/@style").text
+./sic/inicioEnero2008.asp:43:<%If Not oXML.selectSingleNode("web/zonas/style") Is Nothing Then
+./sic/inicioEnero2008.asp:44:    sStyle=oXML.selectSingleNode("web/zonas/style").text
+./sic/inicioEnero2008.asp:50:    If oXML.selectSingleNode("web/zonas/cabecera/codigo") Is Nothing Then
+./sic/inicioEnero2008.asp:51:        sFondo=oXML.selectSingleNode("web/zonas/cabecera/plantilla/fondo/color").text
+./sic/inicioEnero2008.asp:52:        sImagen=oXML.selectSingleNode("web/zonas/cabecera/fondo/plantilla/imagen").text
+./sic/inicioEnero2008.asp:57:        sCodigo=Trim(oXML.selectSingleNode("web/zonas/cabecera/codigo").xml)        
+./sic/inicioEnero2008.asp:64:        If Not oXML.selectSingleNode("web/zonas/cabecera/codigo/@style") Is Nothing Then
+./sic/inicioEnero2008.asp:65:            sStyle=oXML.selectSingleNode("web/zonas/cabecera/codigo/@style").text
+./sic/inicioEnero2008.asp:77:        <%InicioXMLParser()        
+./sic/inicioEnero2008.asp:78:        XMLParser oXML.xml,"/xslt/enlace.xslt"%>
+./sic/inicioEnero2008.asp:87:    <%If Not oXML.selectSingleNode("web/zonas/pie") Is Nothing Then
+./sic/inicioEnero2008.asp:88:        sCodigo=oXML.selectSingleNode("web/zonas/pie").text
+./sic/inicioEnero2008.asp:95:<%Set oXML=Nothing%>
+./sic/ListaEjemInd.asp:3:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/ListaEjemInd.asp:4:<%Dim oXML, Curso, Filtros, WebElementos, Arbol
+./sic/ListaEjemInd.asp:8:Dim oDSED,aDatos
+./sic/ListaEjemInd.asp:16:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,Arbol,"")
+./sic/ListaEjemInd.asp:18:If Len(oXML.selectSingleNode("web/zonas/plantilla").text)>0 Then
+./sic/ListaEjemInd.asp:19:    sPlantilla="plantillas/" & oXML.selectSingleNode("web/zonas/plantilla").text & "/"    
+./sic/ListaEjemInd.asp:24:If Len(oXML.selectSingleNode("web/prevision").text)>0 Then
+./sic/ListaEjemInd.asp:25:    Prevision=Trim(oXML.selectSingleNode("web/prevision").text)
+./sic/ListaEjemInd.asp:49:	dim sXSLT 
+./sic/ListaEjemInd.asp:50:	sXSLT="/xslt/Arbol.xslt"
+./sic/ListaEjemInd.asp:53:		dim sXML,sXMLEle,sXMLx
+./sic/ListaEjemInd.asp:61:	    sXMLEle=oD.EjemplarXML(PlaArbol,iArbol,IdUsuario,"",0,true,false,false)
+./sic/ListaEjemInd.asp:67:		sXMLx=sXMLEle & oD.ListaEjemplarXML (IdUsuario,"",0,0,0,PlaRama,"A6",true,false,,false,"0",false,false,true)
+./sic/ListaEjemInd.asp:68:'		sXMLx=sXMLEle & oD.ListaEjemplarXML (IdUsuario,"",0,0,0,PlaRama,"A6",true,false,session("Curso"),false,"0",false,false,true)
+./sic/ListaEjemInd.asp:72:		'sXML=sXML & OpcionesXML()
+./sic/ListaEjemInd.asp:73:	sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>" & "<root>" & sXMLx & "</root>"
+./sic/ListaEjemInd.asp:74:		 'Response.ContentType = "text/xml"
+./sic/ListaEjemInd.asp:76:         'Response.Write "<?xml version='1.0' encoding='utf-8'?>" 
+./sic/ListaEjemInd.asp:77:		'InicioXMLParser
+./sic/ListaEjemInd.asp:78:	'Response.Write "<textarea style='width:100%; height:100%'>" & sXML & "</textarea>"
+./sic/ListaEjemInd.asp:81:		'XMLParser sXML,sXSLT
+./sic/ListaEjemInd.asp:83:		'FinXMLParser
+./sic/ListaEjemInd.asp:84:		If Len(sXML)>0 Then
+./sic/ListaEjemInd.asp:85:            InicioXMLParser
+./sic/ListaEjemInd.asp:86:             Set xmlConf = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/ListaEjemInd.asp:87:             xmlConf.loadXML(sXML)
+./sic/ListaEjemInd.asp:88:             'response.Write xmlConf.selectSingleNode("ListaEjemplar/PagActual").text
+./sic/ListaEjemInd.asp:89:             sXMLRes="<Extensiones>"
+./sic/ListaEjemInd.asp:90:             Set oCampos= xmlConf.SelectNodes("root/ListaEjemplar/Ejemplar")
+./sic/ListaEjemInd.asp:93:                    sXMLRes=sXMLRes & "<Extension>"
+./sic/ListaEjemInd.asp:94:                    sXMLRes=sXMLRes & "<Ejemplar>" & oCampo.selectSingleNode("Datos/Numero").text & "</Ejemplar>"
+./sic/ListaEjemInd.asp:97:                    sXMLEle=oD.EjemplarXML (IdEle,IdEje,CLng(IdUsuario),sPath,,,,True)
+./sic/ListaEjemInd.asp:98:                    'sXMLs=sXMLs & sXMLEle
+./sic/ListaEjemInd.asp:99:                    sXMLRes=sXMLRes & "<Definicion>" & sXMLEle & "</Definicion></Extension>"
+./sic/ListaEjemInd.asp:102:             sXMLRes=sXMLRes & "</Extensiones>" 
+./sic/ListaEjemInd.asp:103:             sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?><Raiz>"
+./sic/ListaEjemInd.asp:104:             sXML=sXML & "<Opciones><Plantilla>"  & sPlantilla &"</Plantilla><PexWebSisPrevision01>" & Prevision & "</PexWebSisPrevision01></Opciones>"
+./sic/ListaEjemInd.asp:105:             sXML=sXML & sXMLx & sXMLRes & "</Raiz>"
+./sic/ListaEjemInd.asp:106:             Response.ContentType = "text/xml"
+./sic/ListaEjemInd.asp:108:            Response.Write "<?xml version='1.0' encoding='utf-8'?>" 
+./sic/ListaEjemInd.asp:109:            'response.Write "<textarea>" & sXML & "</textarea>"
+./sic/ListaEjemInd.asp:111:            XMLParser sXML,sXSLT
+./sic/ListaEjemInd.asp:112:            FinXMLParser
+./sic/inicio.asp:4:Dim oXML, IdUsuario, Curso, Filtros, WebElementos,DirPlantilla,PanelInicial
+./sic/inicio.asp:6:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/inicio.asp:9:<%Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,PanelInicial,"")
+./sic/inicio.asp:12:<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es" >
+./sic/inicio.asp:18:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguaje").text) >0 Then %>
+./sic/inicio.asp:19:        <meta name="languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguaje").text %>" />
+./sic/inicio.asp:21:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text) >0 Then %>
+./sic/inicio.asp:22:        <meta name="DC.Languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text %>" />
+./sic/inicio.asp:24:    <% if Len(oXML.selectSingleNode("web/zonas/metas/fecha").text) >0 Then %>
+./sic/inicio.asp:25:        <meta name="date" content="<%= oXML.selectSingleNode("web/zonas/metas/fecha").text %>" />
+./sic/inicio.asp:27:    <% if Len(oXML.selectSingleNode("web/zonas/metas/autor").text) >0 Then %>
+./sic/inicio.asp:28:        <meta name="author" content="<%= oXML.selectSingleNode("web/zonas/metas/autor").text %>" />
+./sic/inicio.asp:30:    <% if Len(oXML.selectSingleNode("web/zonas/metas/descripcion").text) >0 Then %>
+./sic/inicio.asp:31:        <meta name="description" content="<%= oXML.selectSingleNode("web/zonas/metas/descripcion").text %>" />
+./sic/inicio.asp:33:    <% if Len(oXML.selectSingleNode("web/zonas/metas/claves").text) >0 Then %>
+./sic/inicio.asp:34:        <meta name="keywords" content="<%= oXML.selectSingleNode("web/zonas/metas/claves").text %>" />
+./sic/inicio.asp:36:    <% if Len(oXML.selectSingleNode("web/zonas/metas/url").text) >0 Then %>
+./sic/inicio.asp:37:        <meta name="DC.Identifier" content="<%= oXML.selectSingleNode("web/zonas/metas/url").text %>" />
+./sic/inicio.asp:39:    <% if Len(oXML.selectSingleNode("web/zonas/metas/responsable").text) >0 Then %>
+./sic/inicio.asp:40:        <meta name="DC.Publisher" content="<%= oXML.selectSingleNode("web/zonas/metas/responsable").text %>" />
+./sic/inicio.asp:42:    <% if Len(oXML.selectSingleNode("web/zonas/metas/indexacion").text) >0 Then %>
+./sic/inicio.asp:43:        <meta name="robots" content="<%= oXML.selectSingleNode("web/zonas/metas/indexacion").text %>" />
+./sic/inicio.asp:45:    <% if Len(oXML.selectSingleNode("web/zonas/metas/indexacion").text) >0 Then %>
+./sic/inicio.asp:46:        <meta name="robots" content="<%= oXML.selectSingleNode("web/zonas/metas/indexacion").text %>" />
+./sic/inicio.asp:48:    <% if Len(oXML.selectSingleNode("web/zonas/metas/copyright").text) >0 Then %>
+./sic/inicio.asp:49:        <meta name="copyright" content="<%= oXML.selectSingleNode("web/zonas/metas/copyright").text %>" />
+./sic/inicio.asp:52:    <%If Len(oXML.selectSingleNode("web/zonas/plantilla").text)>0 Then
+./sic/inicio.asp:53:        DirPlantilla = oXML.selectSingleNode("web/zonas/plantilla").text%>
+./sic/inicio.asp:54:    <link href="plantillas/<%=oXML.selectSingleNode("web/zonas/plantilla").text%>/style/estilo.css" rel="stylesheet" type="text/css" />
+./sic/inicio.asp:67:    <title><% response.write oXML.selectSingleNode("web/zonas/titulo").text %></title>   
+./sic/inicio.asp:68:    <%If Len(oXML.selectSingleNode("web/zonas/icono").text)>0 Then%>
+./sic/inicio.asp:69:        <link rel="shortcut icon" href="imagenes/<% response.write oXML.selectSingleNode("web/zonas/icono").text %>" />
+./sic/inicio.asp:83:        If Not oXML.selectSingleNode("web/zonas/cabecera/codigo") Is Nothing Then
+./sic/inicio.asp:84:            sCodigo=Trim(oXML.selectSingleNode("web/zonas/cabecera/codigo").xml)   '¿Para que se hace esto?   trim() Elimina los espacios iniciales y finales de una cadena  
+./sic/inicio.asp:100:                <%inicioXMLParser() 
+./sic/inicio.asp:101:                XMLParser oXML.xml,"/plantillas/" & DirPlantilla & "/xslt/enlace.xslt"
+./sic/inicio.asp:109:    <%If Not oXML.selectSingleNode("web/zonas/pie") Is Nothing Then
+./sic/inicio.asp:110:        sCodigo=oXML.selectSingleNode("web/zonas/pie").text
+./sic/inicio.asp:119:        <%Dim oNodGeneral, oNodDir, lXSLT
+./sic/inicio.asp:120:        If Not oXML.selectSingleNode("web/zonas/logos/logo") Is Nothing Then
+./sic/inicio.asp:121:            Set oNodGeneral=oXML.selectSingleNode("web/general")
+./sic/inicio.asp:122:            Set oNodDir=oXML.createElement("directorio")
+./sic/inicio.asp:124:            oXML.selectSingleNode("web").insertBefore oNodDir, oNodGeneral
+./sic/inicio.asp:125:            lXSLT="/plantillas/" & DirPlantilla & "/xslt/logos.xslt"         
+./sic/inicio.asp:126:            XMLParser oXML.xml,lXSLT
+./sic/inicio.asp:132:<%FinXMLParser
+./sic/inicio.asp:133:Set oXML=Nothing%>
+./sic/recordar.asp:4:Dim oXML, IdUsuario, Curso, Filtros, WebElementos,DirPlantilla,PanelInicial%>
+./sic/recordar.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/recordar.asp:7:<%Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,PanelInicial,"")%>
+./sic/recordar.asp:9:<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es-es" lang="es-es">
+./sic/recordar.asp:15:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguaje").text) >0 Then %>
+./sic/recordar.asp:16:        <meta name="languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguaje").text %>" />
+./sic/recordar.asp:18:    <% if Len(oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text) >0 Then %>
+./sic/recordar.asp:19:        <meta name="DC.Languaje" content="<%= oXML.selectSingleNode("web/zonas/metas/lenguajeDC").text %>" />
+./sic/recordar.asp:21:    <% if Len(oXML.selectSingleNode("web/zonas/metas/fecha").text) >0 Then %>
+./sic/recordar.asp:22:        <meta name="date" content="<%= oXML.selectSingleNode("web/zonas/metas/fecha").text %>" />
+./sic/recordar.asp:24:    <% if Len(oXML.selectSingleNode("web/zonas/metas/autor").text) >0 Then %>
+./sic/recordar.asp:25:        <meta name="author" content="<%= oXML.selectSingleNode("web/zonas/metas/autor").text %>" />
+./sic/recordar.asp:27:    <% if Len(oXML.selectSingleNode("web/zonas/metas/descripcion").text) >0 Then %>
+./sic/recordar.asp:28:        <meta name="description" content="<%= oXML.selectSingleNode("web/zonas/metas/descripcion").text %>" />
+./sic/recordar.asp:30:    <% if Len(oXML.selectSingleNode("web/zonas/metas/claves").text) >0 Then %>
+./sic/recordar.asp:31:        <meta name="keywords" content="<%= oXML.selectSingleNode("web/zonas/metas/claves").text %>" />
+./sic/recordar.asp:33:    <% if Len(oXML.selectSingleNode("web/zonas/metas/url").text) >0 Then %>
+./sic/recordar.asp:34:        <meta name="DC.Identifier" content="<%= oXML.selectSingleNode("web/zonas/metas/url").text %>" />
+./sic/recordar.asp:36:    <% if Len(oXML.selectSingleNode("web/zonas/metas/responsable").text) >0 Then %>
+./sic/recordar.asp:37:        <meta name="DC.Publisher" content="<%= oXML.selectSingleNode("web/zonas/metas/responsable").text %>" />
+./sic/recordar.asp:39:    <% if Len(oXML.selectSingleNode("web/zonas/metas/indexacion").text) >0 Then %>
+./sic/recordar.asp:40:        <meta name="robots" content="<%= oXML.selectSingleNode("web/zonas/metas/indexacion").text %>" />
+./sic/recordar.asp:42:    <% if Len(oXML.selectSingleNode("web/zonas/metas/indexacion").text) >0 Then %>
+./sic/recordar.asp:43:        <meta name="robots" content="<%= oXML.selectSingleNode("web/zonas/metas/indexacion").text %>" />
+./sic/recordar.asp:45:    <% if Len(oXML.selectSingleNode("web/zonas/metas/copyright").text) >0 Then %>
+./sic/recordar.asp:46:        <meta name="copyright" content="<%= oXML.selectSingleNode("web/zonas/metas/copyright").text %>" />
+./sic/recordar.asp:49:    <%If Len(oXML.selectSingleNode("web/zonas/plantilla").text)>0 Then
+./sic/recordar.asp:50:        DirPlantilla = oXML.selectSingleNode("web/zonas/plantilla").text%>
+./sic/recordar.asp:51:    <link href="plantillas/<%=oXML.selectSingleNode("web/zonas/plantilla").text%>/style/estilo.css" rel="stylesheet" type="text/css" />
+./sic/recordar.asp:55:    <title><% response.write oXML.selectSingleNode("web/zonas/titulo").text %></title>   
+./sic/recordar.asp:56:    <%If Len(oXML.selectSingleNode("web/zonas/icono").text)>0 Then%>
+./sic/recordar.asp:57:        <link rel="shortcut icon" href="imagenes/<% response.write oXML.selectSingleNode("web/zonas/icono").text %>" />
+./sic/recordar.asp:89:        If Not oXML.selectSingleNode("web/zonas/cabecera/codigo") Is Nothing Then
+./sic/recordar.asp:90:            sCodigo=Trim(oXML.selectSingleNode("web/zonas/cabecera/codigo").xml)   '¿Para que se hace esto?   trim() Elimina los espacios iniciales y finales de una cadena  
+./sic/recordar.asp:103:                <%inicioXMLParser()%>
+./sic/recordar.asp:128:    <%If Not oXML.selectSingleNode("web/zonas/pie") Is Nothing Then
+./sic/recordar.asp:129:        sCodigo=oXML.selectSingleNode("web/zonas/pie").text
+./sic/recordar.asp:138:        <%Dim oNodGeneral, oNodDir, lXSLT
+./sic/recordar.asp:139:        If Not oXML.selectSingleNode("web/zonas/logos/logo") Is Nothing Then
+./sic/recordar.asp:140:            Set oNodGeneral=oXML.selectSingleNode("web/general")
+./sic/recordar.asp:141:            Set oNodDir=oXML.createElement("directorio")
+./sic/recordar.asp:143:            oXML.selectSingleNode("web").insertBefore oNodDir, oNodGeneral
+./sic/recordar.asp:144:            lXSLT="/plantillas/" & DirPlantilla & "/xslt/logos.xslt"         
+./sic/recordar.asp:145:            XMLParser oXML.xml,lXSLT
+./sic/recordar.asp:151:<%FinXMLParser
+./sic/recordar.asp:152:Set oXML=Nothing%>
+./sic/VerEjemplar.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/VerEjemplar.asp:6:<%Dim oXML, Curso, Filtros, WebElementos, Arbol
+./sic/VerEjemplar.asp:7:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,Arbol,"")
+./sic/VerEjemplar.asp:9:Dim oDSED, sIdElems
+./sic/VerEjemplar.asp:13:Dim sXSLT,sXML
+./sic/VerEjemplar.asp:204:<%Set oDSED=Server.CreateObject(Application("DLL") & ".Principal")
+./sic/VerEjemplar.asp:205:oDSED.Conexion = Application("Conexion")		
+./sic/VerEjemplar.asp:215:if oDSED.GetMetaInformacion(IdUsuario,sIdElems) then
+./sic/VerEjemplar.asp:216:	Dim sPath, sXMLEle	
+./sic/VerEjemplar.asp:218:	sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/VerEjemplar.asp:219:	sXMLEle=oDSED.EjemplarXML (IdElemento,IdEjemplar,CLng(IdUsuario),sPath,Curso,,,True)
+./sic/VerEjemplar.asp:221:	If Len(sXMLEle)>0 Then
+./sic/VerEjemplar.asp:223:		'sXSLT="c" & oDSED.Elementos("k" & IdElemento).NombreTabla & ".xslt"
+./sic/VerEjemplar.asp:224:		select case oDsed.Elementos("k" & IdElemento).NombreTabla
+./sic/VerEjemplar.asp:226:				sXSLT = "/xslt/ccontenidoMensajeForo.xslt"
+./sic/VerEjemplar.asp:228:				sXMLEle = "<Elemento><Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Plantilla>contenido.xslt</Plantilla><Nivel>0</Nivel><Editar>0</Editar></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerEjemplar.asp:229:				sXSLT = "/xslt/contenidoActividad.xslt"
+./sic/VerEjemplar.asp:231:				dim sXMLTar
+./sic/VerEjemplar.asp:233:				idRegtarea= oDSED.ElementoActivo(IdUsuario,"RegTareas")
+./sic/VerEjemplar.asp:234:				sXMLTar="<VisorTareas>"
+./sic/VerEjemplar.asp:235:				sXMLTar=sXMLTar & sXMLEle 
+./sic/VerEjemplar.asp:236:				sXMLTar=sXMLTar	& "<RegTareas>"
+./sic/VerEjemplar.asp:237:				sXMLTar=sXMLTar & oDSED.ListaEjemplarXML(IdUsuario,"",0,0,lMaxNumPag,CStr(idRegtarea),"DD",True,false,Curso,false,"0","0")		
+./sic/VerEjemplar.asp:238:				sXMLTar=sXMLTar & "</RegTareas>"
+./sic/VerEjemplar.asp:239:				sXMLTar=sXMLTar & "<Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Nivel>0</Nivel><Editar>0</Editar></Opciones>"
+./sic/VerEjemplar.asp:240:				sXMLTar=sXMLTar & "</VisorTareas>"
+./sic/VerEjemplar.asp:241:				sXMLEle=sXMLTar
+./sic/VerEjemplar.asp:242:				sXSLT="/xslt/contenidoTareas.xslt"
+./sic/VerEjemplar.asp:243:				'sXSLT="/xslt/ccontenidoGenerico.xslt"	
+./sic/VerEjemplar.asp:247:				'sXMLEle = "<Elemento><Opciones><Usuario>" & Session("Usuario") & "</Usuario><Grupo>" & Session("Curso") & "</Grupo><Plantilla>contenido.xslt</Plantilla></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerEjemplar.asp:248:				sXMLEle = "<Elemento><Opciones><Usuario>" & IdUsuario & "</Usuario><Grupo>" & Curso & "</Grupo><Plantilla>contenido.xslt</Plantilla><Nivel>0</Nivel><Editar>0</Editar></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerEjemplar.asp:249:				sXSLT="/xslt/PlantillasFormacion.xslt"	
+./sic/VerEjemplar.asp:251:		''if oDsed.Elementos("k" & IdElemento).NombreTabla = "MensajeForo" then
+./sic/VerEjemplar.asp:252:		''	sXSLT = "/xslt/ccontenidoMensajeForo.xslt"
+./sic/VerEjemplar.asp:253:		''elseif oDsed.Elementos("k" & IdElemento).NombreTabla = "Actividad" then
+./sic/VerEjemplar.asp:254:		''	sXSLT = "/xslt/contenidoActividad.xslt"
+./sic/VerEjemplar.asp:256:		'	sXSLT="/xslt/ccontenidoGenerico.xslt"
+./sic/VerEjemplar.asp:257:		''	sXMLEle = "<Elemento><Opciones><Usuario>" & Session("Usuario") & "</Usuario><Grupo>" & Session("Curso") & "</Grupo><Plantilla>contenido.xslt</Plantilla></Opciones>" & sXMLEle & "</Elemento>"
+./sic/VerEjemplar.asp:258:		''	sXSLT="/xslt/PlantillasFormacion.xslt"
+./sic/VerEjemplar.asp:260:		sXML=sXML & sXMLEle
+./sic/VerEjemplar.asp:261:		'Response.Write "<textarea>" & sXML & "</textarea>"
+./sic/VerEjemplar.asp:262:		InicioXMLParser
+./sic/VerEjemplar.asp:263:		XMLParser sXML,sXSLT
+./sic/VerEjemplar.asp:264:		FinXMLParser
+./sic/VerEjemplar.asp:267:Set oDSED=Nothing%>
+./sic/logear.asp:3:    Dim oDSED, oPaneles
+./sic/logear.asp:4:	Set oDSED=Server.CreateObject(Application("DLL") & ".Acceso")
+./sic/logear.asp:5:	oDSED.Conexion = Application("Conexion")
+./sic/logear.asp:6:	Response.ContentType = "text/xml"
+./sic/logear.asp:8:    Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"    
+./sic/logear.asp:10:    If oDSED.Validar(false) then
+./sic/logear.asp:14:		Set oPaneles = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/logear.asp:15:        oPaneles.load Server.MapPath("config/paneles.xml")
+./sic/nimad/Inicio.asp:4:Dim oDSED, Valido, NoAdmin
+./sic/nimad/Inicio.asp:5:set oDSED=Server.CreateObject(Application("DLL") & ".Acceso")
+./sic/nimad/Inicio.asp:6:oDSED.Conexion = Application("Conexion")
+./sic/nimad/Inicio.asp:8:if oDSED.Validar(false) then
+./sic/nimad/Inicio.asp:9:    if oDSED.EsAdministrador(Session("UserId")) then
+./sic/nimad/Inicio.asp:21:<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es" >
+./sic/ListaEjemFil.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/ListaEjemFil.asp:6:<%Dim oXML, Curso, Filtros, WebElementos, Arbol
+./sic/ListaEjemFil.asp:7:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,Arbol,"")
+./sic/ListaEjemFil.asp:11:If Len(oXML.selectSingleNode("web/prevision").text)>0 Then
+./sic/ListaEjemFil.asp:12:    Prevision=Trim(oXML.selectSingleNode("web/prevision").text)
+./sic/ListaEjemFil.asp:14:Dim oDSED, sIdElems
+./sic/ListaEjemFil.asp:18:Dim sXSLT,sXML
+./sic/ListaEjemFil.asp:41:Dim Registros,lmaxnumpag,Pagina,xmlConf,oCampos,oCampo,sXMLs,IdEle,IdEje
+./sic/ListaEjemFil.asp:44:Set oDSED=Server.CreateObject(Application("DLL") & ".Principal")
+./sic/ListaEjemFil.asp:45:oDSED.Conexion = Application("Conexion")		
+./sic/ListaEjemFil.asp:46:sXSLT="/xslt/ListaEjemFil.xslt"
+./sic/ListaEjemFil.asp:47:If oDSED.GetMetaInformacion(IdUsuario,webElementos) Then
+./sic/ListaEjemFil.asp:48:	Dim sPath, sXMLEle	
+./sic/ListaEjemFil.asp:50:	InicioXMLParser
+./sic/ListaEjemFil.asp:51:	sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "ISO-8859-1" & chr(34) & "?>"
+./sic/ListaEjemFil.asp:52:	sXMLs="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "ISO-8859-1" & chr(34) & "?><Raiz>"
+./sic/ListaEjemFil.asp:53:    sXMLs=sXMLs & "<PexWebSisPrevision01>" & Prevision & "</PexWebSisPrevision01>"
+./sic/ListaEjemFil.asp:56:	    sXMLEle=oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,,sOrden,True,False,Curso,False,"",,,,,,True)	
+./sic/ListaEjemFil.asp:57:	    If Len(sXMLEle)>0 Then	        
+./sic/ListaEjemFil.asp:58:		    sXML=sXML & sXMLEle
+./sic/ListaEjemFil.asp:60:		     Set xmlConf = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/ListaEjemFil.asp:61:		     xmlConf.loadXML(sXML)
+./sic/ListaEjemFil.asp:62:		     Set oCampos= xmlConf.SelectNodes("ListaEjemplar/Ejemplar")		     
+./sic/ListaEjemFil.asp:64:		        sXMLs = sXMLs & "<ListaEjemplar>"
+./sic/ListaEjemFil.asp:68:		            sXMLEle=oDSED.EjemplarXML (IdEle,IdEje,CLng(IdUsuario),sPath,,,,True)
+./sic/ListaEjemFil.asp:69:		            sXMLs=sXMLs & "<Ejemplar><Datos>" & sXMLEle & "</Datos></Ejemplar>"
+./sic/ListaEjemFil.asp:71:		        sXMLs = sXMLs & "</ListaEjemplar>"
+./sic/ListaEjemFil.asp:75:        sXMLs=sXMLs & oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,IdElemParticular,sOrden,True,True,Curso,True,"",,,,,,True)	
+./sic/ListaEjemFil.asp:77:    sXMLs=sXMLs & "</Raiz>"
+./sic/ListaEjemFil.asp:78:    Response.ContentType = "text/xml"
+./sic/ListaEjemFil.asp:80:    Response.Write "<?xml version='1.0' encoding='utf-8'?>" 
+./sic/ListaEjemFil.asp:82:    XMLParser sXMLs,sXSLT
+./sic/ListaEjemFil.asp:83:    'response.Write "<textarea cols=80 rows=40>" & sxmls &"</textarea>"
+./sic/ListaEjemFil.asp:85:    FinXMLParser
+./sic/ListaEjemFil.asp:87:Set oDSED=Nothing%>
+./sic/scrollTitulares.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/scrollTitulares.asp:6:<%Dim oXML, Curso, Filtros, WebElementos, Arbol, IdUsuario
+./sic/scrollTitulares.asp:8:Dim oDsed,sXML, Orden,sElementos
+./sic/scrollTitulares.asp:10:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,Arbol,"")
+./sic/scrollTitulares.asp:21:Set oDsed = Server.CreateObject(Application("DLL") & ".Principal")
+./sic/scrollTitulares.asp:22:oDsed.Conexion = Application("Conexion")
+./sic/scrollTitulares.asp:23:If oDsed.GetMetaInformacion (IdUsuario,sElementos) Then
+./sic/scrollTitulares.asp:24:	sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/scrollTitulares.asp:25:	sXML = sXML & "<isDatos>" 
+./sic/scrollTitulares.asp:26:    sXML = sXML & oDsed.ListaEjemplarXML (IdUsuario,FEtiquetas,10,1,0, sElementos ,Orden ,True,False,Curso,True,,,,,false)
+./sic/scrollTitulares.asp:27:    sXML = sXML & "</isDatos>" 
+./sic/scrollTitulares.asp:28:    InicioXMLParser  
+./sic/scrollTitulares.asp:30:    Response.ContentType = "text/xml"
+./sic/scrollTitulares.asp:32:    Response.Write "<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/scrollTitulares.asp:33:    XMLParser sXML, "/xslt/Noticias.xslt"
+./sic/scrollTitulares.asp:34:    ''response.Write "<textarea>" & sxml & "</textarea>"
+./sic/scrollTitulares.asp:35:    FinXMLParser
+./sic/scrollTitulares.asp:37:set oDSED=Nothing
+./sic/ListaEjemFotosFil.asp:5:<!--#INCLUDE file="includes/isXMLParser.asp"-->
+./sic/ListaEjemFotosFil.asp:6:<%Dim oXML, Curso, Filtros, WebElementos, Arbol
+./sic/ListaEjemFotosFil.asp:7:Set oXML=ConfiguracionWeb(IdUsuario,Curso,Filtros,WebElementos,Arbol,"")
+./sic/ListaEjemFotosFil.asp:11:If Len(oXML.selectSingleNode("web/prevision").text)>0 Then
+./sic/ListaEjemFotosFil.asp:12:    Prevision=Trim(oXML.selectSingleNode("web/prevision").text)
+./sic/ListaEjemFotosFil.asp:14:Dim oDSED, sIdElems
+./sic/ListaEjemFotosFil.asp:18:Dim sXSLT,sXML
+./sic/ListaEjemFotosFil.asp:23:If Len(oXML.selectSingleNode("web/zonas/listados/orden").text)>0 Then
+./sic/ListaEjemFotosFil.asp:24:    sOrden=Trim(oXML.selectSingleNode("web/zonas/listados/orden").text)
+./sic/ListaEjemFotosFil.asp:47:Dim Registros,lmaxnumpag,Pagina,xmlConf,oCampos,oCampo,sXMLs,IdEle,IdEje
+./sic/ListaEjemFotosFil.asp:48:If Len(oXML.selectSingleNode("web/zonas/listados/registros").text)>0 Then
+./sic/ListaEjemFotosFil.asp:49:    Registros=Trim(oXML.selectSingleNode("web/zonas/listados/registros").text)
+./sic/ListaEjemFotosFil.asp:54:If Len(oXML.selectSingleNode("web/zonas/listados/lista/@activo").text)>0 Then
+./sic/ListaEjemFotosFil.asp:55:    If Trim(oXML.selectSingleNode("web/zonas/listados/lista/@activo").text)="1" Then
+./sic/ListaEjemFotosFil.asp:63:If Len(oXML.selectSingleNode("web/zonas/listados/pasafotos/@activo").text)>0 Then
+./sic/ListaEjemFotosFil.asp:64:    If Trim(oXML.selectSingleNode("web/zonas/listados/pasafotos/@activo").text)="1" Then
+./sic/ListaEjemFotosFil.asp:73:Set oDSED=Server.CreateObject(Application("DLL") & ".Principal")
+./sic/ListaEjemFotosFil.asp:74:oDSED.Conexion = Application("Conexion")		
+./sic/ListaEjemFotosFil.asp:75:If oDSED.GetMetaInformacion(IdUsuario,webElementos) Then
+./sic/ListaEjemFotosFil.asp:76:	Dim sPath, sXMLEle	
+./sic/ListaEjemFotosFil.asp:78:	InicioXMLParser
+./sic/ListaEjemFotosFil.asp:79:	sXML="<?xml version=""1.0"" encoding=""ISO-8859-1""?>"
+./sic/ListaEjemFotosFil.asp:80:	sXMLs="<?xml version=""1.0"" encoding=""ISO-8859-1""?><Raiz>"
+./sic/ListaEjemFotosFil.asp:81:'	sXML="<?xml version=""1.0"" encoding=""utf-8""?>"
+./sic/ListaEjemFotosFil.asp:82:'	sXMLs="<?xml version=""1.0"" encoding=""utf-8""?><Raiz>"
+./sic/ListaEjemFotosFil.asp:84:    sXMLs=sXMLs & "<PexWebSisPrevision01>" & Prevision & "</PexWebSisPrevision01>"
+./sic/ListaEjemFotosFil.asp:87:	    sXMLEle=oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,,sOrden,True,False,Curso,False,"",,,,,,True)
+./sic/ListaEjemFotosFil.asp:89:	        sXMLs=sXMLs & "<PagActual>" & Pagina & "</PagActual>"
+./sic/ListaEjemFotosFil.asp:90:	        sXMLs=sXMLs & "<Paginas>" & lmaxnumpag & "</Paginas>"
+./sic/ListaEjemFotosFil.asp:91:	        sXMLs=sXMLs & "<Filtros>" & sFiltros & "</Filtros>"
+./sic/ListaEjemFotosFil.asp:92:	        sXMLs=sXMLs & "<Elementos></Elementos>"
+./sic/ListaEjemFotosFil.asp:93:	        If Len(sXMLEle)>0 Then	        
+./sic/ListaEjemFotosFil.asp:94:		        sXML=sXML & sXMLEle
+./sic/ListaEjemFotosFil.asp:96:		         Set xmlConf = Server.CreateObject("Msxml2.DOMDocument.4.0")
+./sic/ListaEjemFotosFil.asp:97:		         xmlConf.loadXML(sXML)
+./sic/ListaEjemFotosFil.asp:98:		         Set oCampos= xmlConf.SelectNodes("ListaEjemplar/Ejemplar")		     
+./sic/ListaEjemFotosFil.asp:100:		            sXMLs = sXMLs & "<ListaEjemplar>"
+./sic/ListaEjemFotosFil.asp:104:		                sXMLEle=oDSED.EjemplarXML (IdEle,IdEje,CLng(IdUsuario),sPath,,,,True)
+./sic/ListaEjemFotosFil.asp:105:		                sXMLs=sXMLs & "<Ejemplar><Datos>" & sXMLEle & "</Datos></Ejemplar>"
+./sic/ListaEjemFotosFil.asp:107:		            sXMLs = sXMLs & "</ListaEjemplar>"
+./sic/ListaEjemFotosFil.asp:112:        sXMLEle= oDSED.ListaEjemplarXML (IdUsuario,sFiltros,Registros,Pagina,lmaxnumpag,IdElemParticular,sOrden,True,True,Curso,True,"",,,,,,True)	
+./sic/ListaEjemFotosFil.asp:113:        sXMLs=sXMLs & "<PagActual>" & Pagina & "</PagActual>"
+./sic/ListaEjemFotosFil.asp:114:	    sXMLs=sXMLs & "<Paginas>" & lmaxnumpag & "</Paginas>"
+./sic/ListaEjemFotosFil.asp:115:	    sXMLs=sXMLs & "<Filtros>" & sFiltros & "</Filtros>"
+./sic/ListaEjemFotosFil.asp:116:	    sXMLs=sXMLs & "<Elementos>" & IdElemParticular & "</Elementos>"
+./sic/ListaEjemFotosFil.asp:117:        sXMLs=sXMLs &sXMLEle
+./sic/ListaEjemFotosFil.asp:119:    sXMLs=sXMLs & "</Raiz>"
+./sic/ListaEjemFotosFil.asp:120:    Response.ContentType = "text/xml"
+./sic/ListaEjemFotosFil.asp:122:    Response.Write "<?xml version='1.0' encoding='utf-8'?>"%>
+./sic/ListaEjemFotosFil.asp:133:    If Len(oXML.selectSingleNode("web/zonas/listados/registros").text)>0 Then
+./sic/ListaEjemFotosFil.asp:134:        sXSLT= "/xslt/" + Trim(oXML.selectSingleNode("web/zonas/listados/lista").text)
+./sic/ListaEjemFotosFil.asp:136:        sXSLT="/xslt/ListaEjemFil.xslt"
+./sic/ListaEjemFotosFil.asp:138:    XMLParser sXMLs,sXSLT
+./sic/ListaEjemFotosFil.asp:139:    'response.Write "<textarea cols=80 rows=40>" & sxmls &"</textarea>"
+./sic/ListaEjemFotosFil.asp:145:    <%sXML="<?xml version=" & chr(34) & "1.0" & chr(34) & " encoding=" & chr(34) & "utf-8" & chr(34) & "?>"
+./sic/ListaEjemFotosFil.asp:146:		sXML = sXML & "<isDatos>" 
+./sic/ListaEjemFotosFil.asp:147:        sXML = sXML & "<Elementos>" & IdElemParticular & "</Elementos><Etiquetas>" & sFiltros & "</Etiquetas><Paginas>" & lmaxnumpag & "</Paginas><informacion>true</informacion>"
+./sic/ListaEjemFotosFil.asp:148:        sXML = sXML & "</isDatos>" 
+./sic/ListaEjemFotosFil.asp:150:        If Len(oXML.selectSingleNode("web/zonas/listados/registros").text)>0 Then
+./sic/ListaEjemFotosFil.asp:151:            sXSLT= "/xslt/" + Trim(oXML.selectSingleNode("web/zonas/listados/pasafotos").text)
+./sic/ListaEjemFotosFil.asp:153:            sXSLT="/xslt/PasaFotos.xslt"
+./sic/ListaEjemFotosFil.asp:155:        response.Write XMLParserStr(sXML,sXSLT)%>
+./sic/ListaEjemFotosFil.asp:159:    <%FinXMLParser
+./sic/ListaEjemFotosFil.asp:161:Set oDSED=Nothing%>
+
+===== REQUEST / QUERYSTRING =====
+./sic/recordar2.asp:10:	if Request.Form("Usuario") & "" <> "" and Request.Form("mail") & "" <> "" then
+./sic/recordar2.asp:17:		oCmd.Parameters.Append oCmd.CreateParameter("NombreEntrada",200,,255, Request.Form("Usuario"))
+./sic/recordar2.asp:18:		oCmd.Parameters.Append oCmd.CreateParameter("Correo",200,,255, Request.Form("Mail"))
+./sic/ListaEjemFotosFilAjax.asp:20:Param=Request.QueryString("P")
+./sic/ListaEjemFotosFilAjax.asp:22:    Param=Request.Form("P")
+./sic/panel.asp:10:Param=Request.Form("D")
+./sic/panel.asp:12:    Param=Request.QueryString("D")
+./sic/includes/isAvisos.asp:65:			For i=1 To Request.Form.Count								
+./sic/includes/isAvisos.asp:66:				sDato=Left(Request.Form.key(i),7)
+./sic/includes/isAvisos.asp:68:					sDato=Request.Form.key(i)
+./sic/includes/isAvisos.asp:71:					sValores=sValores & "'" & Request.Form(i) & "',"
+./sic/includes/isAvisos.asp:86:			If Request.Form("AvshRe" & sTipo)="0" Then
+./sic/includes/Copia de Arbol.asp:22:If Request.QueryString("A")<>"" then
+./sic/includes/Copia de Arbol.asp:23:	iArbol=Request.QueryString("A")
+./sic/buscarAccion.asp:21:sXML = Request.Form
+./sic/buscarAccion.asp:44:sTexto=Request.QueryString("T")
+./sic/ListaPasaFotosFil.asp:14:Param=Request.QueryString("P")
+./sic/ListaPasaFotosFil.asp:16:    Param=Request.Form("P")
+./sic/Foro/MensajeForo.asp:12:if Request.Form.Count >0 then
+./sic/Foro/MensajeForo.asp:13:	set o=Request.Form 
+./sic/Foro/MensajeForo.asp:15:	set o=Request.QueryString 
+./sic/Foro/MensajeForo.asp:30:If Request.QueryString.Count>0 And Session("Curso")="" Then
+./sic/Foro/MensajeForo.asp:31:	If Request.QueryString("G")<>"" Then
+./sic/Foro/MensajeForo.asp:32:		iCurso=Request.QueryString("G")
+./sic/Foro/CreaForo.asp:28:'	if Request.QueryString.Count > 0 then
+./sic/Foro/CreaForo.asp:29:'		set o=Request.QueryString
+./sic/Foro/CreaForo.asp:31:'		set o=Request.Form
+./sic/Foro/CreaForo.asp:67:						oMeta.GuardarAtributoMultiple o.Campos("Elemento").Valor,0,id,Request.Form.Item(i),Request.Form.Key(i)
+./sic/EnlaceExterno.asp:5:Directorio= Request.ServerVariables("URL")
+./sic/EnlaceExterno.asp:12:Enlace = "http://" & Request.ServerVariables("SERVER_NAME") & Directorio &"ParticularVer.asp?P="& Request.QueryString("E") & "&HT=1"
+./sic/CargarCuerpo.asp:16:    If Request.Form("P")<>"" Then
+./sic/CargarCuerpo.asp:17:        PanelInicial=Request.Form("P")
+./sic/panelvisor.asp:77:Param=Request.Form("D")
+./sic/panelvisor.asp:79:    Param=Request.QueryString("D")
+./sic/admin.asp:64:    <%If not NoAdmin and request.Form("btnEnvio")<>"" Then %>
+./sic/ParticularVer.asp:17:Param=Request.QueryString("P")
+./sic/ParticularVer.asp:19:    Param=Request.Form("P")
+./sic/ParticularVer.asp:26:If Request.Form("PV")<>"" Then
+./sic/ParticularVer.asp:27:    If Request.Form("PV")="1" Then
+./sic/ParticularVer.asp:31:If Request.QueryString("R")<>"" Then
+./sic/ParticularVer.asp:32:	Session("IdRama")=Request.QueryString("R")
+./sic/ParticularVer.asp:35:If Request.QueryString("HT")<>"" Then
+./sic/ParticularVer.asp:36:    If Request.QueryString("HT")="1" Then
+./sic/VerUsuarios.asp:17:Param=Request.QueryString("P")
+./sic/VerUsuarios.asp:19:    Param=Request.Form("P")
+./sic/VerUsuarios.asp:26:If Request.Form("PV")<>"" Then
+./sic/VerUsuarios.asp:27:    If Request.Form("PV")="1" Then
+./sic/VerUsuarios.asp:31:If Request.QueryString("R")<>"" Then
+./sic/VerUsuarios.asp:32:	Session("IdRama")=Request.QueryString("R")
+./sic/VerUsuarios.asp:35:If Request.QueryString("HT")<>"" Then
+./sic/VerUsuarios.asp:36:    If Request.QueryString("HT")="1" Then
+./sic/PasaFotos.asp:13:FPagina=Request.QueryString("Pag")
+./sic/PasaFotos.asp:14:FElementos=Request.QueryString("Elementos")
+./sic/PasaFotos.asp:15:FEtiquetas=Request.QueryString("Etiquetas")
+./sic/buscarCuerpo.asp:17:txtBus=Request.Form("T")%>
+./sic/ListaEjemInd.asp:34:If Request.QueryString("A")<>"" Then
+./sic/ListaEjemInd.asp:35:	iArbol=Request.QueryString("A")
+./sic/ListaEjemInd.asp:37:Param=Request.Form("P")
+./sic/ListaEjemInd.asp:39:    Param=request.QueryString("P")
+./sic/VerEjemplar.asp:14:Param=Request.QueryString("P")
+./sic/VerEjemplar.asp:16:Param=Request.Form("P")
+./sic/VerEjemplar.asp:23:If Request.QueryString("R")<>"" Then
+./sic/VerEjemplar.asp:24:	Session("IdRama")=Request.QueryString("R")
+./sic/logear.asp:13:		Session("SubDirectorio")=Request.Form("Z")
+./sic/nimad/Inicio.asp:44:    <%If not NoAdmin and request.Form("btnEnvio")<>"" Then %>
+./sic/ListaEjemFil.asp:19:Param=Request.QueryString("P")
+./sic/ListaEjemFil.asp:21:    Param=Request.Form("P")
+./sic/scrollTitulares.asp:12:FElementos=Request.QueryString("Elementos")
+./sic/scrollTitulares.asp:13:FEtiquetas=Request.QueryString("Etiquetas")
+./sic/ListaEjemFotosFil.asp:19:Param=Request.QueryString("P")
+./sic/ListaEjemFotosFil.asp:21:    Param=Request.Form("P")
