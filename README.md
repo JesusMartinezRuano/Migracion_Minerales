@@ -816,42 +816,50 @@ __pycache__/
 
 # 25. Estado del proyecto
 
-## Fase 1. Clonación de la base de datos
+## Fase 1. Clonación SQL Server → MariaDB
 
 **COMPLETADA**
 
-```text
-SQL Server
-    │
-    │
-    ▼
-MariaDB
-```
+Se ha realizado la clonación relacional de la base de datos original de SQL Server a MariaDB, conservando la estructura y los datos necesarios para la reconstrucción posterior del sistema.
+
+## Fase 2. Análisis y reconstrucción del modelo
+
+**COMPLETADA**
+
+Se ha analizado el modelo original y se han identificado las entidades, relaciones y estructuras necesarias para la reconstrucción funcional del sistema.
+
+## Fase 3. Preparación del entorno WordPress
+
+**COMPLETADA**
+
+Se ha preparado un entorno WordPress actualizado sobre Docker y MariaDB para la nueva aplicación.
 
 Estado:
 
-```text
-✓ Estructura
-✓ Tablas
-✓ Columnas
-✓ Registros
-✓ Contenido
-✓ Claves primarias
-✓ Índices
-✓ Foreign Keys
-✓ Validación
-```
+- WordPress actualizado
+- MariaDB operativo
+- Base de datos migrada disponible
+- Entorno Docker operativo
+- Instalación WordPress validada
+- Entorno preparado para la migración funcional
 
-## Fase 2. Análisis del sistema ASP
+La fase finaliza con el entorno WordPress preparado y la base de datos original disponible en MariaDB.
 
-**PENDIENTE**
+## Fase 4. Reconstrucción semántica y migración funcional
 
-## Fase 3. Desarrollo de la nueva aplicación WordPress
+**EN CURSO**
 
-**PENDIENTE**
+En esta fase se reconstruyen las relaciones funcionales del sistema original y se define su correspondencia con WordPress.
 
-## Fase 4. Migración funcional y puesta en producción
+Incluye:
 
-**PENDIENTE**
+- Entidades y relaciones
+- Taxonomías
+- Tipos de contenido
+- Relaciones entre minerales y ejemplares
+- Fotografías y documentos
+- Migración funcional a WordPress
 
-Este README está planteado para que el repositorio documente **la reproducción del procedimiento**, sin incluir credenciales reales ni el historial de incidencias durante el desarrollo.
+La transformación funcional se realiza después de disponer de la copia relacional validada y del modelo analizado.
+
+Este README documenta el procedimiento reproducible y no debe contener credenciales, secretos ni copias de bases de datos.

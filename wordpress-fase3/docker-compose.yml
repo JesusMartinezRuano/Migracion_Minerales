@@ -1,0 +1,24 @@
+services:
+  wordpress:
+    image: wordpress:php8.3-apache
+    container_name: wordpress-minerales-fase3
+    restart: unless-stopped
+
+    ports:
+      - "3180:80"
+
+    environment:
+      WORDPRESS_DB_HOST: ${WORDPRESS_DB_HOST}
+      WORDPRESS_DB_NAME: ${WORDPRESS_DB_NAME}
+      WORDPRESS_DB_USER: ${WORDPRESS_DB_USER}
+      WORDPRESS_DB_PASSWORD: ${WORDPRESS_DB_PASSWORD}
+
+    volumes:
+      - ./wordpress:/var/www/html
+
+    networks:
+      - mariadb_default
+
+networks:
+  mariadb_default:
+    external: true
