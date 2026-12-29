@@ -8,3 +8,7 @@ busqueda_credenciales_sqlserver*.txt
 candidatos_password_sqlserver.txt
 
 wordpress-fase3/wordpress/
+
+# Artefactos binarios temporales de la migración
+staging/
+wordpress-fase3/.env

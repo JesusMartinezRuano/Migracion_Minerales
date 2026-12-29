@@ -1,0 +1,159 @@
+IdMineralPar	MineralPar	IdMineralGen	MineralGen	Lugar	SicResumen	Procedencia	Foto
+474	ORO (Municipios donde se encuentra)	2	ORO		Ficha donde se muestra las localidades españolas donde se encuentra el mineral		7038
+497	OROPIMENTE (Municipios donde se encuentra)	2	ORO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+475	PLATA (Municipios donde se encuentra)	3	PLATA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+476	COBRE (Municipios donde se encuentra)	4	COBRE	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+477	PLATINO (Municipios donde se encuentra)	5	PLATINO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+478	HIERRO (Municipios donde se encuentra)	6	HIERRO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+479	ARSENICO (Municipios donde se encuentra)	7	ARSENICO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+480	ANTIMONIO (Municipios donde se encuentra)	8	ANTIMONIO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+481	BISMUTO (Municipios donde se encuentra)	9	BISMUTO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+482	AZUFRE (Municipios donde se encuentra)	10	AZUFRE	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+483	DIAMANTE (Municipios donde se encuentra)	11	DIAMANTE	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+484	GRAFITO (Municipios donde se encuentra)	12	GRAFITO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+485	MERCURIO (Municipios donde se encuentra)	13	MERCURIO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+486	ACANTITA (Municipios donde se encuentra)	14	ACANTITA		Ficha donde se muestra las localidades españolas donde se encuentra el mineral		7038
+487	CALCOSINA (Municipios donde se encuentra)	15	CALCOSINA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+488	BORNITA (Municipios donde se encuentra)	16	BORNITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+489	ESFALERITA (Municipios donde se encuentra)	17	ESFALERITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+490	GALENA (Municipios donde se encuentra)	18	GALENA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+491	CALCOPIRITA (Municipios donde se encuentra)	19	CALCOPIRITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+492	PIRROTINA (Municipios donde se encuentra)	20	PIRROTINA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+493	NIQUELINA (Municipios donde se encuentra)	21	NIQUELINA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+494	MILERITA (Municipios donde se encuentra)	22	MILERITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+495	CINABRIO (Municipios donde se encuentra)	23	CINABRIO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+496	REJALGAR (Municipios donde se encuentra)	24	REJALGAR	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+497	OROPIMENTE (Municipios donde se encuentra)	25	OROPIMENTE	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+498	ESTIBINA (Municipios donde se encuentra)	26	ESTIBINA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+491	CALCOPIRITA (Municipios donde se encuentra)	27	PIRITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+499	PIRITA (Municipios donde se encuentra)	27	PIRITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+502	ARSENOPIRITA (Municipios donde se encuentra)	27	PIRITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+500	COBALTITA (Municipios donde se encuentra)	28	COBALTITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+501	MARCASITA (Municipios donde se encuentra)	29	MARCASITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+502	ARSENOPIRITA (Municipios donde se encuentra)	30	ARSENOPIRITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+503	MOLIBDENITA (Municipios donde se encuentra)	31	MOLIBDENITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+504	PIRARGIRITA (Municipios donde se encuentra)	32	PIRARGIRITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+505	PROUSTITA (Municipios donde se encuentra)	33	PROUSTITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+506	TETRAEDRITA (Municipios donde se encuentra)	34	TETRAEDRITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+507	TENNANTITA (Municipios donde se encuentra)	35	TENNANTITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+508	ENARGITA (Municipios donde se encuentra)	36	ENARGITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+509	BOURNONITA (Municipios donde se encuentra)	37	BOURNONITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+510	JAMESONITA (Municipios donde se encuentra)	38	JAMESONITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+511	FREISLEBENITA (Municipios donde se encuentra)	39	FREISLEBENITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+512	CUPRITA (Municipios donde se encuentra)	40	CUPRITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+513	CORINDON (Municipios donde se encuentra)	41	CORINDON	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+514	HEMATITES (Municipios donde se encuentra)	42	HEMATITES	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+515	ILMENITA (Municipios donde se encuentra)	43	ILMENITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+516	PIROLUSITA (Municipios donde se encuentra)	44	PIROLUSITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+517	RUTILO (Municipios donde se encuentra)	45	RUTILO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+518	CASITERITA (Municipios donde se encuentra)	46	CASITERITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+519	URANINITA (Municipios donde se encuentra)	47	URANINITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+520	ESPINELA (Municipios donde se encuentra)	48	ESPINELA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+521	MAGNETITA (Municipios donde se encuentra)	49	MAGNETITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+522	CROMITA (Municipios donde se encuentra)	50	CROMITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+523	FRANKLINITA (Municipios donde se encuentra)	51	FRANKLINITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+524	CRISOBERILO (Municipios donde se encuentra)	52	CRISOBERILO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+525	MANGANITA (Municipios donde se encuentra)	53	MANGANITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+526	PSILOMELANA (Municipios donde se encuentra)	54	PSILOMELANA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+527	GOETHITA (Municipios donde se encuentra)	55	GOETHITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+528	HALITA (Municipios donde se encuentra)	56	HALITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+529	SILVINA (Municipios donde se encuentra)	57	SILVINA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+530	CARNALITA (Municipios donde se encuentra)	58	CARNALITA		Ficha donde se muestra las localidades españolas donde se encuentra el mineral		7038
+531	FLUORITA (Municipios donde se encuentra)	59	FLUORITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+532	ATACAMITA (Municipios donde se encuentra)	60	ATACAMITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+533	CALCITA (Municipios donde se encuentra)	61	CALCITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+544	AURICALCITA (Municipios donde se encuentra)	61	CALCITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+534	MAGNESITA (Municipios donde se encuentra)	62	MAGNESITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+535	SIDERITA (Municipios donde se encuentra)	63	SIDERITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+536	RODOCROSITA (Municipios donde se encuentra)	64	RODOCROSITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+537	SMITHSONITA (Municipios donde se encuentra)	65	SMITHSONITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+538	ARAGONITO (Municipios donde se encuentra)	66	ARAGONITO		Ficha donde se muestra las localidades españolas donde se encuentra el mineral		7038
+539	CERUSITA (Municipios donde se encuentra)	67	CERUSITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+540	DOLOMITA (Municipios donde se encuentra)	68	DOLOMITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+541	ANKERITA (Municipios donde se encuentra)	69	ANKERITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+542	MALAQUITA (Municipios donde se encuentra)	70	MALAQUITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+543	AZURITA (Municipios donde se encuentra)	71	AZURITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+622	LAZURITA (Municipios donde se encuentra)	71	AZURITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+544	AURICALCITA (Municipios donde se encuentra)	72	AURICALCITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+545	BARITINA (Municipios donde se encuentra)	73	BARITINA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+546	CELESTINA (Municipios donde se encuentra)	74	CELESTINA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+547	ANGLESITA (Municipios donde se encuentra)	75	ANGLESITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+548	ANHIDRITA (Municipios donde se encuentra)	76	ANHIDRITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+549	CROCOITA (Municipios donde se encuentra)	77	CROCOITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+550	YESO (Municipios donde se encuentra)	78	YESO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+551	THENARDITA (Municipios donde se encuentra)	79	THENARDITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+552	GLAUBERITA (Municipios donde se encuentra)	80	GLAUBERITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+553	CALCANTITA (Municipios donde se encuentra)	81	CALCANTITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+554	EPSOMITA (Municipios donde se encuentra)	82	EPSOMITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+555	NITRO (Municipios donde se encuentra)	83	NITRO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+556	BORAX (Municipios donde se encuentra)	84	BORAX	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+557	ULEXITA (Municipios donde se encuentra)	85	ULEXITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+558	WOLFRAMITA (Municipios donde se encuentra) (Municipios donde se encuentra)	86	WOLFRAMITA		Ficha donde se muestra las localidades españolas donde se encuentra el mineral		7038
+559	SCHEELITA (Municipios donde se encuentra)	87	SCHEELITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+560	WULFENITA (Municipios donde se encuentra)	88	WULFENITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+561	APATITO (Municipios donde se encuentra)	89	APATITO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+562	PIROMORFITA (Municipios donde se encuentra)	90	PIROMORFITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+563	VARISCITA (Municipios donde se encuentra)	91	VARISCITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+564	VANADINITA (Municipios donde se encuentra)	92	VANADINITA		Ficha donde se muestra las localidades españolas donde se encuentra el mineral		7038
+565	ERITRINA (Municipios donde se encuentra)	93	ERITRINA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+566	WAVELITA (Municipios donde se encuentra)	94	WAVELITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+567	TURQUESA (Municipios donde se encuentra)	95	TURQUESA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+568	AUTUNITA (Municipios donde se encuentra)	96	AUTUNITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+569	TORBERNITA (Municipios donde se encuentra)	97	TORBERNITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+570	MIMETITA (Municipios donde se encuentra)	98	MIMETITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+571	VIVIANITA (Municipios donde se encuentra)	99	VIVIANITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+572	OLIVINO (Municipios donde se encuentra)	100	OLIVINO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+573	CUARZO (Municipios donde se encuentra)	101	CUARZO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+574	MICROCLINA (Municipios donde se encuentra)	102	MICROCLINA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+575	APOFILITA (Municipios donde se encuentra)	103	APOFILITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+576	OPALO (Municipios donde se encuentra)	104	OPALO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+577	BIOTITA (Municipios donde se encuentra)	105	BIOTITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+578	MOSCOVITA (Municipios donde se encuentra)	106	MOSCOVITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+579	GRANATE ALMANDINO (Municipios donde se encuentra)	107	GRANATE ALMANDINO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+524	CRISOBERILO (Municipios donde se encuentra)	108	BERILO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+580	BERILO (Municipios donde se encuentra)	108	BERILO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+581	TURMALINA ELBAITA (Municipios donde se encuentra)	109	TURMALINA ELBAITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+582	CIRCON (Municipios donde se encuentra)	110	CIRCON	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+583	ANDALUCITA (Municipios donde se encuentra)	111	ANDALUCITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+584	GRANATE PIROPO (Municipios donde se encuentra)	112	GRANATE PIROPO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+585	GRANATE ANDRADITA (Municipios donde se encuentra)	113	GRANATE ANDRADITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+586	SILLIMANITA (Municipios donde se encuentra)	114	SILLIMANITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+587	CIANITA (Municipios donde se encuentra)	115	CIANITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+588	TOPACIO (Municipios donde se encuentra)	116	TOPACIO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+589	ESTAUROLITA (Municipios donde se encuentra)	117	ESTAUROLITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+590	HEMIMORFITA (Municipios donde se encuentra)	118	HEMIMORFITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+591	EPIDOTA (Municipios donde se encuentra)	119	EPIDOTA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+592	IDOCRASA (Municipios donde se encuentra)	120	IDOCRASA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+593	CORDIERITA (Municipios donde se encuentra)	121	CORDIERITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+594	TURMALINA CHORLO (Municipios donde se encuentra)	122	TURMALINA CHORLO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+595	DIOPSIDO (Municipios donde se encuentra)	123	DIOPSIDO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+596	HEDENBERGITA (Municipios donde se encuentra)	124	HEDENBERGITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+597	AUGITA (Municipios donde se encuentra)	125	AUGITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+598	ESPODUMENA (Municipios donde se encuentra)	126	ESPODUMENA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+599	WOLLASTONITA (Municipios donde se encuentra)	127	WOLLASTONITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+600	RODONITA (Municipios donde se encuentra)	128	RODONITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+601	TREMOLITA (Municipios donde se encuentra)	129	TREMOLITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+602	ACTINOLITA (Municipios donde se encuentra)	130	ACTINOLITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+603	HORNBLENDA (Municipios donde se encuentra)	131	HORNBLENDA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+604	SERPENTINA (Municipios donde se encuentra)	132	SERPENTINA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+605	CAOLINITA (Municipios donde se encuentra)	133	CAOLINITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+606	TALCO (Municipios donde se encuentra)	134	TALCO	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+607	PIROFILITA (Municipios donde se encuentra)	135	PIROFILITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+608	FLOGOPITA (Municipios donde se encuentra)	136	FLOGOPITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+609	LEPIDOLITA (Municipios donde se encuentra)	137	LEPIDOLITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+610	CLORITA (Municipios donde se encuentra)	138	CLORITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+611	PREHNITA (Municipios donde se encuentra)	139	PREHNITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+612	CRISOCOLA (Municipios donde se encuentra)	140	CRISOCOLA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+613	DIOPTASA (Municipios donde se encuentra)	141	DIOPTASA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+614	SEPIOLITA (Municipios donde se encuentra)	142	SEPIOLITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+615	ORTOSA (Municipios donde se encuentra)	143	ORTOSA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+617	PLAGIOCLASA ALBITA (Municipios donde se encuentra)	144	PLAGIOCLASA ALBITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+616	PLAGIOCLASA ANORTITA (Municipios donde se encuentra)	145	PLAGIOCLASA ANORTITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+618	LEUCITA (Municipios donde se encuentra)	146	LEUCITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+619	NEFELINA (Municipios donde se encuentra)	147	NEFELINA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+620	ESTILBITA (Municipios donde se encuentra)	148	ESTILBITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+621	SODALITA (Municipios donde se encuentra)	149	SODALITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+622	LAZURITA (Municipios donde se encuentra)	150	LAZURITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+623	CHABACITA (Municipios donde se encuentra)	151	CHABACITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+624	HEULANDITA (Municipios donde se encuentra)	152	HEULANDITA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038
+625	GRANATE GROSULARIA (Municipios donde se encuentra)	153	GRANATE GROSULARIA	NULL	Ficha donde se muestra las localidades españolas donde se encuentra el mineral	NULL	7038

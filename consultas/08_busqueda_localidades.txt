@@ -1,0 +1,25 @@
+TABLE_NAME	COLUMN_NAME	DATA_TYPE	CHARACTER_MAXIMUM_LENGTH
+Localidad	IdLocalidad	decimal	NULL
+MINBORRAR	Localidad	varchar	255
+MINCOVER	IdEtiProvincia	int	NULL
+Minerales de muro en Vitrina	Municipio	varchar	50
+Minerales de muro en Vitrina	Provincia	varchar	50
+Minerales de muro en Vitrina	País	varchar	50
+mineralesETSIMinas	Municipio	varchar	255
+mineralesETSIMinas	Municipio antiguo	varchar	255
+mineralesETSIMinas	País	varchar	255
+mineralesETSIMinas	Provincia	varchar	255
+MineralGen	Yacimiento	longtext	4294967295
+MineralPar	Lugar	longtext	4294967295
+MineralPar2	Lugar	longtext	4294967295
+MINGEN$	PROVINCIA1	double	NULL
+MINGEN$	PROVINCIA2	double	NULL
+MINGEN$	PROVINCIA3	double	NULL
+MINGEN$	PROVINCIA4	double	NULL
+MINGEN$	PROVINCIA5	double	NULL
+MINGEN$	PAIS1	double	NULL
+MINGEN$	PAIS2	double	NULL
+MINGEN$	PAIS3	double	NULL
+SegUsuarios	Localidad	varchar	255
+TABLE_NAME	TABLE_ROWS
+Localidad	0

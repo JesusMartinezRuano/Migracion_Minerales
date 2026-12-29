@@ -6,7 +6,7 @@ OUT="$HOME/migracion_minerales_mariadb/sql/03_create_indexes_fk.sql"
 
 SERVER="localhost,1433"
 USER="sa"
-PASSWORD='MineralesSQL2026!Aa9'
+PASSWORD="${Migracion_Minerales_Maria_SA_Pwd:?Falta Migracion_Minerales_Maria_SA_Pwd}"
 DB="minerales_original"
 
 echo "Generando índices, claves primarias y claves foráneas..."

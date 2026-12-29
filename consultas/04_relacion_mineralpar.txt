@@ -1,0 +1,309 @@
+IdMineralPar	Titulo	Foto	Lugar	SicResumen	AutorFoto	Procedencia
+30	Plata	89			NULL	NULL
+35	Oro	94			NULL	NULL
+78	Calcita	138			NULL	NULL
+93	Cuarzo	153			NULL	NULL
+114	Calcita	180			NULL	NULL
+128	Cuarzo	194			NULL	NULL
+176	Oro	246				
+184	Plata	254			NULL	NULL
+211	Calcita	281	Aqui va el lugar dle mineral. Es un ejemplo: á é í ó ú	El mineral está en fase de revisión		
+212	Calcita	282	Este es otro ejemplo	Sólo es para verificar el formato de presentación	NULL	NULL
+213	Calcita	283			NULL	NULL
+214	Calcita	284			NULL	NULL
+215	Calcita	285				
+216	Calcita	286			NULL	NULL
+217	Calcita	287			NULL	NULL
+218	Calcita	288			NULL	NULL
+219	Calcita	289			NULL	NULL
+220	Calcita	290			NULL	NULL
+221	Calcita	291			NULL	NULL
+222	Calcita	292			NULL	NULL
+223	Calcita	293			NULL	NULL
+224	Calcita	294			NULL	NULL
+225	Calcita	295			NULL	NULL
+226	Calcita	296			NULL	NULL
+264	Cuarzo	334			NULL	NULL
+265	Cuarzo	335			NULL	NULL
+266	Cuarzo	336			NULL	NULL
+267	Cuarzo	337			NULL	NULL
+268	Cuarzo	338			NULL	NULL
+346	Oro	416			NULL	NULL
+347	Oro	417	INDIA	ESTO ES EL RESUMEN	NULL	NULL
+348	Oro	418	España	Pieza de museo	NULL	NULL
+349	Oro	419				
+372	Plata	442			NULL	NULL
+373	Plata	443			NULL	NULL
+374	Plata	444			NULL	NULL
+375	Plata	445			NULL	NULL
+376	Plata	446			NULL	NULL
+378	Plata	448			NULL	NULL
+414	Cuarzo	496			NULL	NULL
+417	Calcita	499			NULL	NULL
+418	Calcita	500			NULL	NULL
+443	Cuarzo	526			NULL	NULL
+457	Oro	540			NULL	NULL
+458	Oro	541			NULL	NULL
+459	Oro	542			NULL	NULL
+471	Calcita	617	Proximidades del refugio Teniente-Coronel López Huici del Pirineo Aragonés.	Critales de calcita recristalizados en una fisura intercalada en el flysch, encontrados a lo largo de una excursión efectuada por las proximidades del refugio Teniente-Coronel López Huici del Pirineo Aragonés.	NULL	NULL
+633	PLATA	685			NULL	NULL
+634	PLATA	686			NULL	NULL
+650	Calcita	732	Mina Manolita - Campos de Golf - Los Belones - Murcia		Cosme R. Pérez-Puig	
+651	Calcita	733	Mina Manolita - Campos de Golf - Los Belones - Murcia		Cosme R. Pérez-Puig	
+652	Calcita	734	Mina Manolita - Campos de Golf - Los Belones - Murcia		Cosme R. Pérez-Puig	
+653	Calcita	735	Mina Manolita - Campos de Golf - Los Belones - Murcia		Cosme R. Pérez-Puig	
+654	Calcita	736	Mina Manolita - Campos de Golf - Los Belones (Murcia)		Cosme R. Pérez-Puig	
+655	Calcita	737	Mina Delfina - Ortiguero - Asturias		Cosme R. Pérez-Puig	
+669	CALCITA	1065	Se han localizado ejemplares en (), CUMBERLAND ,  (), REINO UNIDO	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+948	CALCITA	1043	Se han localizado ejemplares en MACIZO DEL HARZ(), ,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 13
+955	CALCITA	4592	Se han localizado ejemplares en SCHNEEBERG(), SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 13
+966	CALCITA	1047	Se han localizado ejemplares en LEIYANG(), HUNAN,  (), CHINA	Se puede encontrar en la mina o cantera MINA SHUIKOUSHAN	NULL	Se encuentra en la SALA CENTRAL vitrina nº 13
+968	CALCITA	1050	Se han localizado ejemplares en (), VIZCAYA, PAIS VASCO (), ESPAÑA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 13
+969	CALCITA	1051	Se han localizado ejemplares en MACIZO DEL HARZ(), ,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 13
+973	CALCITA	1039	Se han localizado ejemplares en (), DERBYSHIRE,  (), REINO UNIDO	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 13
+976	CALCITA	1046	Se han localizado ejemplares en MACIZO DEL HARZ(), ,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 13
+987	CALCITA	1070	Se han localizado ejemplares en MACIZO DEL HARZ(), ,  (), ALEMANIA	Se puede encontrar en la mina o cantera MINA SAN ANDREA BERG	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+988	CALCITA	1074	Se han localizado ejemplares en (), DERBYSHIRE,  (), REINO UNIDO	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+989	CALCITA	1075	Se han localizado ejemplares en CLAUSTHAL-ZELLERFIELD(), BAJA SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera MINA DOROTHEA LANDESKRONE	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+990	CALCITA	1080	Se han localizado ejemplares en MACIZO DEL HARZ(), ,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+992	CALCITA	1087	Se han localizado ejemplares en (), DERBYSHIRE,  (), REINO UNIDO	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+994	CALCITA	1096	Se han localizado ejemplares en CASTELINHO(), RIO GRANDE DO SUL,  (), BRASIL	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+995	CALCITA	1099	Se han localizado ejemplares en BRÄUNSDORF(), SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+996	CALCITA	1100	Se han localizado ejemplares en CASTELINHO(), RIO GRANDE DO SUL,  (), BRASIL	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+997	CALCITA	2728	Se han localizado ejemplares en MACIZO DEL HARZ(), ,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+998	CALCITA	1069	Se han localizado ejemplares en SCHNEEBERG(), SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1000	CALCITA	1073	Se han localizado ejemplares en BRAND-ERBISDORF, FREIBERG(), SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera MINA HIMMELSFÜRT	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1001	CALCITA	1077	Se han localizado ejemplares en SCHNEEBERG(), SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1002	CALCITA	1081	Se han localizado ejemplares en (), DERBYSHIRE,  (), REINO UNIDO	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1004	CALCITA	1091	Se han localizado ejemplares en MACIZO DEL HARZ(), ,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1005	CALCITA	1093	Se han localizado ejemplares en (), CUMBERLAND ,  (), REINO UNIDO	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1006	CALCITA	1095	Se han localizado ejemplares en SCHNEEBERG(), SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1007	CALCITA	1097	Se han localizado ejemplares en SAINT JOSEPH LEAD DISTRICT(), MISSOURI,  (), USA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1008	CALCITA	1098	Se han localizado ejemplares en SANKT ANDREASBERG(), BAJA SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1009	CALCITA	2788	Se han localizado ejemplares en GUANAJUATO(), ,  (), MÉJICO	Se puede encontrar en la mina o cantera MINA LA VALENCIANA	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1010	CALCITA	1066	Se han localizado ejemplares en SCHNEEBERG(), SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1011	CALCITA	1068	Se han localizado ejemplares en BRÄUNSDORF(), SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1012	CALCITA	1072	Se han localizado ejemplares en MACIZO DEL HARZ(), ,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1013	CALCITA	1078	Se han localizado ejemplares en BRÄUNSDORF(), SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1014	CALCITA	1083	Se han localizado ejemplares en BRÄUNSDORF(), SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1016	CALCITA	1085	Se han localizado ejemplares en FREIBERG(), SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera MINA BESCHERTGLUCK	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1017	CALCITA	1089	Se han localizado ejemplares en SCHMITZ(), ,  (), REP. CHECA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1018	CALCITA	1090	Se han localizado ejemplares en MACIZO DEL HARZ(), ,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1019	CALCITA	1094	Se han localizado ejemplares en BRÄUNSDORF(), SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1020	CALCITA	1101	Se han localizado ejemplares en BRÄUNSDORF(), SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1021	CALCITA	1102	Se han localizado ejemplares en (), DERBYSHIRE,  (), REINO UNIDO	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1022	CALCITA	1103	Se han localizado ejemplares en TAHRANDT(), SAJONIA,  (), ALEMANIA	Se puede encontrar en la mina o cantera 	NULL	Se encuentra en la SALA CENTRAL vitrina nº 14
+1140	Entrega de Diplomas CEPSA. Curso 2009-2010	5359				
+1141	Entrega de Diplomas CEPSA. Curso 2009-2010	5360				
+1142	Entrega de Diplomas CEPSA. Curso 2009-2010	5361				
+1143	Entrega de Diplomas CEPSA. Curso 2009-2010	5362				
+1144	Entrega de Diplomas CEPSA. Curso 2009-2010	5363				
+1145	Entrega de Diplomas CEPSA. Curso 2009-2010	5364				
+1146	Entrega de Diplomas CEPSA. Curso 2009-2010	5365				
+1147	Entrega de Diplomas CEPSA. Curso 2009-2010	5366				
+1148	Entrega de Diplomas CEPSA. Curso 2009-2010	5367				
+1149	Entrega de Diplomas CEPSA. Curso 2009-2010	5368				
+1150	Entrega de Diplomas CEPSA. Curso 2009-2010	5369				
+1151	Entrega de Diplomas CEPSA. Curso 2009-2010	5370				
+1152	Entrega de Diplomas CEPSA. Curso 2009-2010	5371				
+1153	Entrega de Diplomas CEPSA. Curso 2009-2010	5372				
+1154	Entrega de Diplomas CEPSA. Curso 2009-2010	5373				
+1155	Entrega de Diplomas CEPSA. Curso 2009-2010	5374				
+1156	Entrega de Diplomas CEPSA. Curso 2009-2010	5375				
+1157	Entrega de Diplomas CEPSA. Curso 2009-2010	5376				
+1158	Entrega de Diplomas CEPSA. Curso 2009-2010	5377				
+1159	Entrega de Diplomas CEPSA. Curso 2009-2010	5378				
+1160	Entrega de Diplomas CEPSA. Curso 2009-2010	5379				
+1161	Entrega de Diplomas CEPSA. Curso 2009-2010	5380				
+1162	Entrega de Diplomas CEPSA. Curso 2009-2010	5381				
+1163	Entrega de Diplomas CEPSA. Curso 2009-2010	5382				
+1164	Entrega de Diplomas CEPSA. Curso 2009-2010	5383				
+1165	Entrega de Diplomas CEPSA. Curso 2009-2010	5384				
+1166	Entrega de Diplomas CEPSA. Curso 2009-2010	5385				
+1167	Entrega de Diplomas CEPSA. Curso 2009-2010	5386				
+1168	Entrega de Diplomas CEPSA. Curso 2009-2010	5387				
+1169	Entrega de Diplomas CEPSA. Curso 2009-2010	5388				
+1170	Entrega de Diplomas CEPSA. Curso 2009-2010	5389				
+1171	Entrega de Diplomas CEPSA. Curso 2009-2010	5390				
+1172	Entrega de Diplomas CEPSA. Curso 2009-2010	5391				
+1173	Entrega de Diplomas CEPSA. Curso 2009-2010	5392				
+1174	Entrega de Diplomas CEPSA. Curso 2009-2010	5393				
+1175	Entrega de Diplomas CEPSA. Curso 2009-2010	5394				
+1176	Entrega de Diplomas CEPSA. Curso 2009-2010	5395				
+1177	Entrega de Diplomas CEPSA. Curso 2009-2010	5396				
+1178	Entrega de Diplomas CEPSA. Curso 2009-2010	5397				
+1179	Entrega de Diplomas CEPSA. Curso 2009-2010	5399				
+1181	Entrega de Diplomas CEPSA. Curso 2009-2010	5401				
+1182	Entrega de Diplomas CEPSA. Curso 2009-2010	5402				
+1183	Entrega de Diplomas CEPSA. Curso 2009-2010	5403				
+1184	Entrega de Diplomas CEPSA. Curso 2009-2010	5404				
+1185	Feria del Libro 2010	5409				
+1186	Feria del Libro 2010	5410				
+1187	Feria del Libro 2010	5411				
+1188	Feria del Libro 2010	5412				
+1189	Feria del Libro 2010	5413				
+1190	Feria del Libro 2010	5414				
+1191	Feria del Libro 2010	5415				
+1192	Feria del Libro 2010	5416				
+1193	Feria del Libro 2010	5417				
+1194	Feria del Libro 2010	5418				
+1195	Feria del Libro 2010	5419				
+1196	Feria del Libro 2010	5420				
+1197	Feria del Libro 2010	5421				
+1198	Feria del Libro 2010	5422				
+1199	Feria del Libro 2010	5423				
+1200	Feria del Libro 2010	5424				
+1201	Feria del Libro 2010	5425				
+1202	Feria del Libro 2010	5426				
+1203	Feria del Libro 2010	5427				
+1204	Feria del Libro 2010	5428				
+1205	Feria del Libro 2010	5429				
+1206	Feria del Libro 2010	5430				
+1207	Feria del Libro 2010	5431				
+1208	Feria del Libro 2010	5432				
+1209	Feria del Libro 2010	5433				
+1210	Feria del Libro 2010	5434				
+1211	Feria del Libro 2010	5435				
+1212	Feria del Libro 2010	5436				
+1213	Feria del Libro 2010	5437				
+1214	Feria del Libro 2010	5438				
+1215	Feria del Libro 2010	5439				
+1216	Feria del Libro 2010	5440				
+1356	MINA 1	5672				
+1588	Cuarzo	6000	ARKANSAS (EE.UU.)		Alejandro Fariza	ETSIM - Colección Alajarín
+1589	Cuarzo	6001	ARKANSAS (EE.UU.)		Alejandro Fariza	ETSIM - Colección Alajarín
+1590	Cuarzo	6002	ARKANSAS (EE.UU.)		Alejandro Fariza	ETSIM - Colección Alajarín
+1591	Cuarzo	6003	ARKANSAS (EE.UU.)		Alejandro Fariza	ETSIM - Colección Alajarín
+1592	Cuarzo	6004	Desconocido		Alejandro Fariza	ETSIM - Colección Alajarín
+1593	Cuarzo	6005			Alejandro Fariza	ETSIM - Colección Alajarín
+1598	Cuarzo	6008	ARKANSAS (EE.UU.) 		Alejandro Fariza	ETSIM - Colección Alajarín
+1599	Cuarzo	6009	Cuarzo. ARKANSAS (EE.UU.)		Alejandro Fariza	ETSIM - Colección Alajarín
+1605	Cuarzo	6015	MONTE IDA, ARKANSAS (EE.UU.)		Alejandro Fariz	ETSIM - Colección Alajarín
+1606	Cuarzo	6016	GRISONES (Suiza)		Alejandro Fariza	ETSIM - Colección Alajarín
+1607	Cuarzo	6017	MINAS GERAIS (Brasil)		Alejandro Fariza	ETSIM - Colección Alajarín
+1613	Cuarzo	6023	MINAS GERAIS (Brasil)		Alejandro Fariza	ETSIM - Colección Alajarín
+1614	Cuarzo	6024	ARKANSAS (EE.UU.)		Alejandro Fariza	ETSIM - Colección Alajarín
+1615	Cuarzo	6025	ARKANSAS (U.S.A.)		Alejandro Fariza	ETSIM - Colección Alajarín
+1616	Cuarzo	6026	MINAS GERAIS (Brasil)		Alejandro Fariza	ETSIM - Colección Alajarín
+1626	Cuarzo	6036	Arkansas (EE.UU.). AL-39		Alejandro Fariza	ETSIM - Colección Alajarín
+1627	Cuarzo	6037	Arkansas (EE.UU.). AL-42		Alejandro Fariza	ETSIM - Colección Alajarín
+1628	Cuarzo	6038	MINAS GERAIS (Brasil). AL-41		Alejandro Fariza	ETSIM - Colección Alajarín
+1629	Cuarzo	6039	MINAS GERAIS (Brasil) AL·46		Alejandro Fariza	ETSIM - Colección Alajarín
+1630	Cuarzo	6040	MINAS GERAIS (Brasil). AL-47		Alejandro Fariza	ETSIM - Colección Alajarín
+1631	Cuarzo	6041	MINAS GERAIS (Brasil). AL-48		Alejandro Fariza	ETSIM - Colección Alajarín
+1632	Cuarzo	6042	MINAS GERAIS (Brasil). AL-49		Alejandro Fariza	ETSIM - Colección Alajarín
+1633	Cuarzo	6043	MINAS GERAIS (Brasil). AL-51		Alejandro Fariza	ETSIM - Colección Alajarín
+1634	Cuarzo	6044	MINAS GERAIS (Brasil). AL-58		Alejandro Fariza	ETSIM - Colección Alajarín
+1635	Cuarzo	6045	MINAS GERAIS (Brasil). AL-56		Alejandro Fariza	ETSIM - Colección Alajarín
+1636	Cuarzo	6046	MINAS GERAIS (Brasil). AL-59		Alejandro Fariza	ETSIM - Colección Alajarín
+1637	Cuarzo	6047	MINAS GERAIS (Brasil). AL-61		Alejandro Fariza	ETSIM - Colección Alajarín
+1638	Cuarzo	6048	MINAS GERAIS (Brasil). AL-64		Alejandro Fariza	ETSIM - Colección Alajarín
+1639	Cuarzo	6049	MINAS GERAIS (Brasil). AL-67		Alejandro Fariza	ETSIM - Colección Alajarín
+1640	Cuarzo	6050	MINAS GERAIS (Brasil). AL-68		Alejandro Fariza	ETSIM - Colección Alajarín
+1641	Cuarzo	6051	MINAS GERAIS (Brasil). AL-74		Alejandro Fariza	Colección Alajarín
+1642	Cuarzo	6052	MINAS GERAIS (Brasil). AL-78		Alejandro Fariza	ETSIM - Colección Alajarín
+1643	Cuarzo	6053	Nuevo León. Linares (México). AL-62		Alejandro Fariza	ETSIM - Colección Alajarín
+1652	Calcita	6057	AL·120. Espato de Islandia		Alejandro Fariza	ETSIM - Colección Alajarín
+1653	Calcita	6058	AL·130. Río Grande do Sul (Brasil)		Alejandro Fariza	ETSIM - Colección Alajarín
+1654	Calcita AL·131	6059	Desconocido		Alejandro Fariza	ETSIM - Colección Alajarín
+1658	Calcita	6063	AL·136. Río Grande do Sul. Irai (Brasil)		Alejandro Fariza	ETSIM - Colección Alajarín
+1661	Calcita	6066	Reocin, Torrelavega. Cantabria (España)		Alejandro Fariza	ETSIM - Colección Alajarín
+1696	Calcita	6101	Brasil		Alejandro Fariza	ETSIM - Colección Alajarín
+1702	Barita sobre calcita. AL·190	6103	Mina Gloria. Sierra Albarracines (Córdoba)		Alejandro Fariza	ETSIM - Colección Alajarín
+1768	Plata	6158	Argentina		cahesar	Museo Facultad de minas (madrid)
+1827	Cuarzo 	6213			alejandro sanz alvarez GIE 2	
+1828	cuarzo	6214			ignacio sanchez alvarado GIE 2	
+1829	CALCITA	6215		La calcita es un mineral del grupo de los Carbonatos,que corresponde a la fórmula de CACO3,de color pardo-amarillo,raya blanca,cuyo lustre es vítreo,translucido,cristaliza de forma trigonal y hexagonal.Fractura desigual cuya dureza es 3 en la escala de Mohs.Su densidad es 2,71g/cm3.En cuanto a su solubilidad,reacciona fuertemente con el ácido clorhídrico	Alejandro Asensio	
+1839	Calcita	6225	Cantera a cielo abierto de las proximidades de la localidad de Mota del Cuervo (Cuenca)		Manuel Díaz González	Manuel Díaz González
+1861	Cuarzo	6247			Rodrigo Garcia Ruiz	
+1877	Cuarzo	6263	Madrid		Isabel Mª Nogales Romero	
+1879	cuarzo	6265	Colección privada		Carlos Losada Godoy, GIE1	
+1880	cuarzo	6266	Colección particular		Carlos Losada Godoy GIE1	
+1923	Cuarzo	6307	(Muelas del Pan) Zamora		rosario menedez alfonso	
+1931	Calcita	6315				
+1938	Cuarzo	6322	Exfiliana (Granada)		Oliva Quesada Aguilera	
+1948	Cuarzo	6332	Muelas del Pan (Zamora)		rosario menéndez alfonso	
+1975	Cuarzo 	6359	Brasil			
+1976	Cuarzo 	6360	Brasil			
+1981	Cuarzo	6365				
+1999	Cuarzo	6383	Sierra de Madrid	Este óxido de silicio es incoloro y traslucido pertenece a una colección privada pero se puede encontrar comunmente en la sierra de Madrid.	Nicolás Ramírez Goicoechea	Colección privada
+2076	cuarzo	6460			internet	google
+2095	Cuarzo	6478	Este mineral fue recogido en la cordillera del Atlas en Marruecos.		Sergio Garcia Casado	particular
+2097	Cuarzo	6480	Este mineral fue recogido en la cordillera dl Atlas en Marruecos		Sergio Garcia Casado	particular
+2121	Cuarzo	6504	Este mineral fue comprado en una tienda especializada en minerales.	Piedra tallado limpiamente, y pulida, en la que se puede observar en el interior de la misma la parte correspondiente al mineral.	David Borrull Maassen	Yo mismo
+2128	CALCITA	6511	 \nSon excelentes los cristales en diente de perro que aparecen en los yacimientos de esfalerita y fluorita en Asturias y Cantabria.\n\n \nExcepcionales las grandes masas espáticas, a veces coloreadas, que aparecen junto a la galena en Linares y La Carolina (Jaén).\n\n \nEn proximidad de Madrid, en la faja del cretácico calizo se encuentran ejemplares con cristalitos muy brillantes y de buena conformación.\n\n \nEs famoso el Espato de Islandia de la localidad de Dima (Vizcaya) por su pureza.	CaCO3,blando, transparente y se suele encontrar en las proximidades de Madrid además de otros lugares.	Anónima	región de murcia digital(pagina web)
+2129	CALCITA	6512	 \nSon excelentes los cristales en diente de perro que aparecen en los yacimientos de esfalerita y fluorita en Asturias y Cantabria.\n\n \nExcepcionales las grandes masas espáticas, a veces coloreadas, que aparecen junto a la galena en Linares y La Carolina (Jaén).\n\n \nEn proximidad de Madrid, en la faja del cretácico calizo se encuentran ejemplares con cristalitos muy brillantes y de buena conformación.\n\n \nEs famoso el Espato de Islandia de la localidad de Dima (Vizcaya) por su pureza.	CaCO3,blando, transparente y se suele encontrar en las proximidades de Madrid además de otros lugares.	Anónima	región de murcia digital(pagina web)
+2140	cuarzo	6523	El cuarzo  podemos encontrarlo principalmente en Segovia donde hay gran cantidad. Este cuarzo es de los alrededores de Zamora.		berta roa cabellos	
+2161	Cuarzo	6544				
+2168	cuarzo	6551			iñigo muñoz gonzalez	
+2188	Cuarzo	6570	Cordoba, Argentina		cristian wisultschew puigdellivol	
+2214	CALCITA	6596	El mineral procede de Loroñe, una pequeña localidad, componente de un consejo de villas cuya capital es Colunga, de la Comunidad Autónoma del Principado  de Asturias	Dureza: 3; Densidad: 2.8; Raya : blanca; incoloro-blanco; Brilo: vitreo ; Exfoliación-Fractura: perfecta; Transparencia:  opaco; 	José Luis NDONG MEMBA	Personal
+2215	CALCITA	6597	El mineral procede de Loroñe, una pequeña localidad, componente de un consejo de villas cuya capital es Colunga, de la Comunidad Autónoma del Principado  de Asturias	Dureza: 3; Densidad: 2.8; Raya : blanca; incoloro-blanco; Brilo: vitreo ; Exfoliación-Fractura: perfecta; Transparencia:  opaco; 	José Luis NDONG MEMBA	Personal
+2224	Calcita	6605	En las proximidades de Madrid	Se caracteriza por su dureza que lo diferencia nuevamente del cuarzo, que no se raya con púa de acero y del yeso que se raya con la uña. Su densidad sirve para no confundirlo con algunos sulfatos como la barita y celestina, mucho más pesados. Su insolubilidad en agua, para no confundirlo con la halita y con otros cloruros comunes. Además es muy reactivo incluso frente a ácidos débiles.\n\n     Es uno de los minerales más abundantes en la superficie terrestre, apareciendo asociado a diferentes tipos genéticos de rocas, especialmente a sedimentarias, pero también es muy común en rocas metamórficas y filones hidrotermales.\n\n\nSe caracteriza por su dureza que lo diferencia nuevamente del cuarzo, que no se raya con púa de acero y del yeso que se raya con la uña. Su densidad sirve para no confundirlo con algunos sulfatos como la barita y celestina, mucho más pesados. Su insolubilidad en agua, para no confundirlo con la halita y con otros cloruros comunes. Además es muy reactivo.	Elena López de Silanes Enciso	Particular
+2234	Calcita	6615	La calcita es muy común y tiene una amplia distribución por todo el planeta, se calcula que aproximadamente el 4% en peso de la corteza terrestre es de calcita.			
+2243	ORO	6624	Cerca del yacimiento del río Sil (León).	Color: Amarillo.\n\nRaya:  Amarilla brillante.\n\nBrillo: Metálico.\n\nDureza: 2.5\n\nDensidad: 19.3 g/cm3\n\nHábito: Diseminado en láminas, escamoso o masivo.\n\nOtras características: Ductilidad y maleabilidad.\n\n	Gonzalo Ubieto Udina	Personal
+2516	CALCITA	7248	REINO UNIDO	Vitrina: 13. Estante: 3. Código: C237	NULL	Museo
+2517	CALCITA	7253	ALEMANIA	Vitrina: 13. Estante: 1. Código: C241	NULL	Museo
+2518	CALCITA	7257	ALEMANIA	Vitrina: 13. Estante: 3. Código: C244	NULL	Museo
+2519	CALCITA	7258	CHINA	Vitrina: 13. Estante: 2. Código: C245	NULL	Museo
+2520	CALCITA	7262	ESPAÑA	Vitrina: 13. Estante: 2. Código: C248	NULL	Museo
+2521	CALCITA	7263	ALEMANIA	Vitrina: 13. Estante: 2. Código: C249	NULL	Museo
+2522	CALCITA	7425	ALEMANIA	Vitrina: 13. Estante: 1. Código: C3790	NULL	Museo
+2545	CALCITA	7192	ALEMANIA	Vitrina: 14. Estante: 1. Código: C1926	NULL	Museo
+2546	CALCITA	7199	MÉJICO	Vitrina: 14. Estante: 2. Código: C1986	NULL	Museo
+2547	CALCITA	7280	REINO UNIDO	Vitrina: 14. Estante: 3. Código: C263	NULL	Museo
+2548	CALCITA	7281	ALEMANIA	Vitrina: 14. Estante: 3. Código: C264	NULL	Museo
+2549	CALCITA	7282	ALEMANIA	Vitrina: 14. Estante: 3. Código: C266	NULL	Museo
+2550	CALCITA	7284	ALEMANIA	Vitrina: 14. Estante: 2. Código: C267	NULL	Museo
+2551	CALCITA	7285	ALEMANIA	Vitrina: 14. Estante: 1. Código: C268	NULL	Museo
+2552	CALCITA	7289	ALEMANIA	Vitrina: 14. Estante: 3. Código: C270	NULL	Museo
+2553	CALCITA	7290	ALEMANIA	Vitrina: 14. Estante: 2. Código: C271	NULL	Museo
+2554	CALCITA	7291	REINO UNIDO	Vitrina: 14. Estante: 1. Código: C272	NULL	Museo
+2555	CALCITA	7292	ALEMANIA	Vitrina: 14. Estante: 1. Código: C273	NULL	Museo
+2556	CALCITA	7293	ALEMANIA	Vitrina: 14. Estante: 2. Código: C275	NULL	Museo
+2557	CALCITA	7296	ALEMANIA	Vitrina: 14. Estante: 3. Código: C276	NULL	Museo
+2558	CALCITA	7300	ALEMANIA	Vitrina: 14. Estante: 1. Código: C278	NULL	Museo
+2559	CALCITA	7302	REINO UNIDO	Vitrina: 14. Estante: 2. Código: C279	NULL	Museo
+2560	CALCITA	7309	ALEMANIA	Vitrina: 14. Estante: 3. Código: C281	NULL	Museo
+2561	CALCITA	7312	ALEMANIA	Vitrina: 14. Estante: 3. Código: C283	NULL	Museo
+2562	CALCITA	7314	REINO UNIDO	Vitrina: 14. Estante: 1. Código: C285	NULL	Museo
+2563	CALCITA	7316	REP. CHECA	Vitrina: 14. Estante: 3. Código: C287	NULL	Museo
+2564	CALCITA	7319	ALEMANIA	Vitrina: 14. Estante: 3. Código: C288	NULL	Museo
+2565	CALCITA	7320	ALEMANIA	Vitrina: 14. Estante: 2. Código: C289	NULL	Museo
+2566	CALCITA	7323	REINO UNIDO	Vitrina: 14. Estante: 2. Código: C291	NULL	Museo
+2567	CALCITA	7324	ALEMANIA	Vitrina: 14. Estante: 3. Código: C292	NULL	Museo
+2568	CALCITA	7325	ALEMANIA	Vitrina: 14. Estante: 2. Código: C293	NULL	Museo
+2569	CALCITA	7326	BRASIL	Vitrina: 14. Estante: 1. Código: C294	NULL	Museo
+2570	CALCITA	7327	USA	Vitrina: 14. Estante: 2. Código: C295	NULL	Museo
+2571	CALCITA	7328	ALEMANIA	Vitrina: 14. Estante: 2. Código: C296	NULL	Museo
+2572	CALCITA	7331	ALEMANIA	Vitrina: 14. Estante: 1. Código: C297	NULL	Museo
+2573	CALCITA	7332	BRASIL	Vitrina: 14. Estante: 1. Código: C298	NULL	Museo
+2574	CALCITA	7333	ALEMANIA	Vitrina: 14. Estante: 3. Código: C299	NULL	Museo
+2575	CALCITA	7335	REINO UNIDO	Vitrina: 14. Estante: 3. Código: C300	NULL	Museo
+2576	CALCITA	7337	ALEMANIA	Vitrina: 14. Estante: 3. Código: C301	NULL	Museo
+2892	CUARZO	7343	MÉJICO	Vitrina: 22. Estante: 2. Código: C3044	NULL	Museo
+2893	CUARZO	7446	GRECIA	Vitrina: 22. Estante: 3. Código: C3988	NULL	Museo
+2894	CUARZO	7548	RUMANIA	Vitrina: 22. Estante: 2. Código: C4594	NULL	Museo
+2895	CUARZO	7623	GRECIA	Vitrina: 22. Estante: 1. Código: C5355	NULL	Museo
+2896	CUARZO	7624	ESPAÑA	Vitrina: 22. Estante: 2. Código: C5357	NULL	Museo
+2897	CUARZO	7626	BRASIL	Vitrina: 22. Estante: 3. Código: C5359	NULL	Museo
+2898	CUARZO	7629	URUGUAY	Vitrina: 22. Estante: 2. Código: C5361	NULL	Museo
+2899	CUARZO	7631	MÉJICO	Vitrina: 22. Estante: 3. Código: C5363	NULL	Museo
+2900	CUARZO	7632	MÉJICO	Vitrina: 22. Estante: 2. Código: C5364	NULL	Museo
+2901	CUARZO	7633	ESPAÑA	Vitrina: 22. Estante: 2. Código: C5365	NULL	Museo
+2902	CUARZO	7634	BRASIL	Vitrina: 22. Estante: 1. Código: C5366	NULL	Museo
+2903	CUARZO	7635	BRASIL	Vitrina: 22. Estante: 2. Código: C5367	NULL	Museo
+2904	CUARZO	7654	CHINA	Vitrina: 22. Estante: 2. Código: C5524	NULL	Museo
+2905	CUARZO	7655	BRASIL	Vitrina: 22. Estante: 2. Código: C5525	NULL	Museo
+2906	CUARZO	7657	BRASIL	Vitrina: 22. Estante: 2. Código: C55371	NULL	Museo
+2907	CUARZO	7674	CHINA	Vitrina: 22. Estante: 1. Código: C576	NULL	Museo
+2908	CUARZO	7675	POLONIA	Vitrina: 22. Estante: 3. Código: C577	NULL	Museo
+2909	CUARZO	7677	ALEMANIA	Vitrina: 22. Estante: 2. Código: C579	NULL	Museo
+2910	CUARZO	7679	HUNGRIA	Vitrina: 22. Estante: 1. Código: C580	NULL	Museo
+2911	CUARZO	7681	REINO UNIDO	Vitrina: 22. Estante: 1. Código: C582	NULL	Museo
+2912	CUARZO	7683	ESPAÑA	Vitrina: 22. Estante: 3. Código: C585	NULL	Museo
+2913	CUARZO	7688	FRANCIA	Vitrina: 22. Estante: 1. Código: C592	NULL	Museo
+2914	CUARZO	7693	ALEMANIA	Vitrina: 22. Estante: 3. Código: C600	NULL	Museo
+2915	CUARZO	7695	BRASIL	Vitrina: 22. Estante: 2. Código: C606	NULL	Museo
+2916	CUARZO	7697	SUIZA	Vitrina: 22. Estante: 3. Código: C608	NULL	Museo
+2917	CUARZO	7700	BRASIL	Vitrina: 22. Estante: 3. Código: C611	NULL	Museo

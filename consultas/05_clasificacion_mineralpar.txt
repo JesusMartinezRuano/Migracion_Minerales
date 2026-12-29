@@ -1,0 +1,1582 @@
+Analisis	Registros	Detalle
+PROCEDENCIA	1333	[NULL/VACIO]
+PROCEDENCIA	664	Museo
+PROCEDENCIA	184	ETSIM - Colección Alajarín
+PROCEDENCIA	66	Particular
+PROCEDENCIA	49	Se encuentra en la SALA CENTRAL vitrina nº 17
+PROCEDENCIA	44	Se encuentra en la SALA CENTRAL vitrina nº 13
+PROCEDENCIA	43	Se encuentra en la SALA CENTRAL vitrina nº 18
+PROCEDENCIA	41	Se encuentra en la SALA CENTRAL vitrina nº 11
+PROCEDENCIA	41	Se encuentra en la SALA CENTRAL vitrina nº 08
+PROCEDENCIA	40	Se encuentra en la SALA CENTRAL vitrina nº 09
+PROCEDENCIA	40	Se encuentra en la SALA CENTRAL vitrina nº 07
+PROCEDENCIA	39	Se encuentra en la SALA CENTRAL vitrina nº 14
+PROCEDENCIA	36	Se encuentra en la SALA CENTRAL vitrina nº 10
+PROCEDENCIA	36	Se encuentra en la SALA CENTRAL vitrina nº 12
+PROCEDENCIA	33	Se encuentra en la SALA CENTRAL vitrina nº 15
+PROCEDENCIA	27	Se encuentra en la SALA CENTRAL vitrina nº 16
+PROCEDENCIA	16	Personal
+PROCEDENCIA	9	Coleccion propia
+PROCEDENCIA	8	Colección privada
+PROCEDENCIA	7	Colección particular
+PROCEDENCIA	5	Propietario de la foto
+PROCEDENCIA	4	Jacobo Couceiro Molina
+PROCEDENCIA	3	Google
+PROCEDENCIA	3	yo
+PROCEDENCIA	3	internet
+PROCEDENCIA	3	Colección Susana de Andrés
+PROCEDENCIA	3	E.T.S.I. Minas
+PROCEDENCIA	3	Propio
+PROCEDENCIA	3	Privada
+PROCEDENCIA	3	Propia
+PROCEDENCIA	2	ETSI Minas
+PROCEDENCIA	2	Colección de minerales
+PROCEDENCIA	2	Yo mismo
+PROCEDENCIA	2	Cristina Matilla
+PROCEDENCIA	2	Museo Geominero
+PROCEDENCIA	2	región de murcia digital(pagina web)
+PROCEDENCIA	2	Wikipedia
+PROCEDENCIA	2	Colección personal
+PROCEDENCIA	2	privado
+PROCEDENCIA	2	Tomás Rubio
+PROCEDENCIA	2	David González González
+PROCEDENCIA	2	Elena García Ramos
+PROCEDENCIA	2	foto  personal
+PROCEDENCIA	1	http://www.mineral-s.com/olivino.html
+PROCEDENCIA	1	Tomás Rubio Jurado
+PROCEDENCIA	1	Colección Alajarín
+PROCEDENCIA	1	maria sanchez
+PROCEDENCIA	1	Diego Encinas Arnanz
+PROCEDENCIA	1	Particulr
+PROCEDENCIA	1	Se encuentra en la SALA CENTRAL vitrina nº 09\n
+PROCEDENCIA	1	Sierra de Madrid. Localidad: Bustarviejo
+PROCEDENCIA	1	Ana Carmen Galán Arquiaga
+PROCEDENCIA	1	La foto se realizo en mi casa.
+PROCEDENCIA	1	Museo Minas Madrid
+PROCEDENCIA	1	Escuela de guerra del ejercito de tierra en España
+PROCEDENCIA	1	Samuel Madrigal Caballo
+PROCEDENCIA	1	Jorge Garcia Recio
+PROCEDENCIA	1	Colección personal de Graciano Tornero Mínguez
+PROCEDENCIA	1	Museo Don Felipe de Borbón y Grecia
+PROCEDENCIA	1	E.T.S.I. de MONTES - U.P.M.
+PROCEDENCIA	1	Propiedad particular.
+PROCEDENCIA	1	Fotografía realizada a partir de una muestra obtenida en el laboratorio de Quimica I
+PROCEDENCIA	1	Una explanada
+PROCEDENCIA	1	Marta Ruiz Zapatero
+PROCEDENCIA	1	Diego Esteban de Ramón S.A.
+PROCEDENCIA	1	ETSI Minas (Madrid)
+PROCEDENCIA	1	Google Imágenes
+PROCEDENCIA	1	Tienda Arte Mineral
+PROCEDENCIA	1	Andrea Martinez Rodriguez
+PROCEDENCIA	1	Laura del Valle Vallejo
+PROCEDENCIA	1	Musero geominero
+PROCEDENCIA	1	ESCUELA DE MINAS
+PROCEDENCIA	1	Santiago Fernández Valero
+PROCEDENCIA	1	Jorge Lobera
+PROCEDENCIA	1	Coleccion prevada
+PROCEDENCIA	1	Museo Escuela de Ingenieros de Minas (madrid)
+PROCEDENCIA	1	Fuente propia
+PROCEDENCIA	1	Internet - Wikipedia
+PROCEDENCIA	1	Universidad Politecnica de Minas
+PROCEDENCIA	1	Colección Paco Mayor
+PROCEDENCIA	1	Mi casa
+PROCEDENCIA	1	Diego Esteban S.A.
+PROCEDENCIA	1	Pertenece a la colección Iberdrola, Museo D. Felipe de Borbon y Grecia
+PROCEDENCIA	1	ETSIM - Alejandro Fariza
+PROCEDENCIA	1	Granada, España
+PROCEDENCIA	1	Toledo
+PROCEDENCIA	1	Camara
+PROCEDENCIA	1	LITI (Laboratorio de Innovación en Tecnologías de la Información)
+PROCEDENCIA	1	Pablo Gnirss Martínez (Particular)
+PROCEDENCIA	1	Escuela Técnica Superior de Ingenieros de Minas
+PROCEDENCIA	1	Santos Alonso Guzmán
+PROCEDENCIA	1	""""
+PROCEDENCIA	1	Jorge Lobera Martínez
+PROCEDENCIA	1	Yo mismo.
+PROCEDENCIA	1	Museo Facultad de minas (madrid)
+PROCEDENCIA	1	el mineral procede de Mieres(Asturias)
+PROCEDENCIA	1	Fuente propia.
+PROCEDENCIA	1	Internet Wikipedia
+PROCEDENCIA	1	Usuario
+PROCEDENCIA	1	Miguel Cabrerizo González
+PROCEDENCIA	1	Diego Tomás Vacas García
+PROCEDENCIA	1	Hector S.A
+PROCEDENCIA	1	Toledo, España
+PROCEDENCIA	1	Cámara digital
+PROCEDENCIA	1	Manuel Díaz González
+PROCEDENCIA	1	DANIEL DURAN PEREZ
+PROCEDENCIA	1	Esificio M1 ETSI Minas
+PROCEDENCIA	1	Jose Manuel Frias Mateo
+PROCEDENCIA	1	Colección Privada Andreotti
+PROCEDENCIA	1	El ordenador.
+PROCEDENCIA	1	Gabriel Hurtado González
+PROCEDENCIA	1	E.T.S.I MINAS
+PROCEDENCIA	1	Fernando Jesús Martínez Redondo
+PROCEDENCIA	1	http://amplacionbg443.blogspot.com/2009/11/trabajo-sobre-el-azufre.html
+PROCEDENCIA	1	Christian Losada Molina
+PROCEDENCIA	1	Manuel Ramírez Resino
+PROCEDENCIA	1	Particular.
+PROCEDENCIA	1	Estudiante E.T.S.I Minas UPM
+PROCEDENCIA	1	Álvaro Martín Jiménez
+PROCEDENCIA	1	L.I.T.I.
+PROCEDENCIA	1	Colección privada de Diego Toledano
+PROCEDENCIA	1	museo geominero de madrid
+PROCEDENCIA	1	Rocío Orueta
+PROCEDENCIA	1	Gabriel Pedroche Sánchez
+PROCEDENCIA	1	Jacobo Lansac Nieto
+PROCEDENCIA	1	www.diorita.es/img/secciones/piedras/jaspe2.jpg
+PROCEDENCIA	1	colección personal de Diego Sanz Martín
+PROCEDENCIA	1	Museo de Minas de Madrid
+PROCEDENCIA	1	E.T.S.I. de Minas de la Universidad Politécnica de Madrid
+TITULOS	119	Calcita
+TITULOS	89	Cuarzo
+TITULOS	76	Fluorita
+TITULOS	58	Pirita
+TITULOS	44	Entrega de Diplomas CEPSA. Curso 2009-2010
+TITULOS	39	Yeso
+TITULOS	33	Galena
+TITULOS	32	Feria del Libro 2010
+TITULOS	27	Casiterita
+TITULOS	25	Grafito
+TITULOS	25	Malaquita
+TITULOS	23	BARITA
+TITULOS	22	Aragonito
+TITULOS	22	Magnetita
+TITULOS	21	ORO NATIVO
+TITULOS	21	Piromorfita
+TITULOS	21	Cuarzo Amatista
+TITULOS	20	Cinabrio
+TITULOS	20	Goethita
+TITULOS	20	Granate Andradita
+TITULOS	19	Mineral 2.0 en Navasfrias
+TITULOS	18	Navasfrias. El municipio.
+TITULOS	17	Dolomita
+TITULOS	17	Celestina
+TITULOS	17	Berilo
+TITULOS	16	Pirargirita
+TITULOS	15	Opalo
+TITULOS	15	Presentacion de Osa de la Vega
+TITULOS	15	Esfalerita
+TITULOS	14	Vanadinita
+TITULOS	14	Granate Almandino
+TITULOS	14	Azurita
+TITULOS	14	Crocoita
+TITULOS	14	Premios Club Deportivo
+TITULOS	14	Wulfenita
+TITULOS	14	AZURITA Y MALAQUITA
+TITULOS	14	Halita
+TITULOS	13	Presentacion de Navasfrias en la ETSIM
+TITULOS	12	Topacio
+TITULOS	12	Cobre
+TITULOS	12	CUARZO-CALCEDONIA
+TITULOS	11	Smithsonita
+TITULOS	11	Plata
+TITULOS	11	Alabastro
+TITULOS	11	COBRE NATIVO
+TITULOS	10	Blenda
+TITULOS	10	WOLFRAMITA - FERBERITA
+TITULOS	10	Azufre
+TITULOS	10	Cuprita
+TITULOS	10	Oro
+TITULOS	10	Osa de la Vega - Patrimonio minero
+TITULOS	10	AZUFRE NATIVO
+TITULOS	10	Manganita
+TITULOS	10	TURMALINA-ELBAÍTA
+TITULOS	9	Lapis Specularis
+TITULOS	9	Mercadillo de Intercambio
+TITULOS	9	Olivino
+TITULOS	9	Rosa del desierto
+TITULOS	9	Dioptasa
+TITULOS	9	Skutterudita
+TITULOS	8	Hematites
+TITULOS	8	Tetraedrita
+TITULOS	8	Scheelita
+TITULOS	8	Vivianita
+TITULOS	8	Rutilo
+TITULOS	7	ORTOCLASA
+TITULOS	7	Amatista
+TITULOS	7	ESFALERITA Y CUARZO
+TITULOS	7	Osa de la Vega. El municipio.
+TITULOS	7	Ortosa
+TITULOS	7	Pirolusita
+TITULOS	7	Granate
+TITULOS	7	Andalucita
+TITULOS	7	Apatito
+TITULOS	7	Eritrina
+TITULOS	6	Franklinita
+TITULOS	6	Estaurolita
+TITULOS	6	CIANITA
+TITULOS	6	Diopsido
+TITULOS	6	Granate Grosularia
+TITULOS	6	Club de Juegos de Rol y Simulacion
+TITULOS	6	WOLFRAMITA - HÜBNERITA s. CUARZO
+TITULOS	6	MIMETESITA
+TITULOS	6	Corindon
+TITULOS	6	OLIVENITA
+TITULOS	6	Torbernita
+TITULOS	6	Siderita
+TITULOS	5	Epidota
+TITULOS	5	Silvina
+TITULOS	5	Cerusita
+TITULOS	5	Cuarzo con calcopirita
+TITULOS	5	Marcasita
+TITULOS	5	BAUXITA
+TITULOS	5	Atacamita
+TITULOS	5	Datolita
+TITULOS	5	Hemimorfita
+TITULOS	5	Diamante
+TITULOS	5	Arsenopirita
+TITULOS	5	Estilbita
+TITULOS	5	Lapislazuli
+TITULOS	5	Linarita
+TITULOS	5	Esferocobaltita
+TITULOS	5	Ilmenita
+TITULOS	5	Mica Moscovita
+TITULOS	5	Pirrotina
+TITULOS	5	Antimonita
+TITULOS	5	PLATA NATIVA
+TITULOS	5	Molibdenita
+TITULOS	5	Rodocrosita
+TITULOS	4	PIRITA Y CUARZO
+TITULOS	4	CALCOPIRITA s. CUARZO
+TITULOS	4	Sepiolita
+TITULOS	4	Clinocloro
+TITULOS	4	Uraninita
+TITULOS	4	Proustita
+TITULOS	4	Cuarzo con hematites
+TITULOS	4	Tremolita
+TITULOS	4	Heulandita
+TITULOS	4	Natrolita
+TITULOS	4	Jamesonita
+TITULOS	4	Cuarzo Hematoideo (Jacinto de Compostela)
+TITULOS	4	Xilopalo
+TITULOS	4	Enargita
+TITULOS	4	ADAMITA
+TITULOS	4	GRANATE ESPESSARTINA
+TITULOS	4	Bournonita
+TITULOS	4	Mercurio
+TITULOS	4	PIROCLORO
+TITULOS	4	ORO NATIVO s. CUARZO
+TITULOS	4	Serpentina
+TITULOS	4	CLINOMIMETESITA
+TITULOS	4	WAVELLITA
+TITULOS	4	Mica Biotita
+TITULOS	4	ESCAPOLITA-MEIONITA
+TITULOS	4	Freieslebenita
+TITULOS	4	ANTIMONIO NATIVO
+TITULOS	4	FERROHORNBLENDA
+TITULOS	4	Fenaquita
+TITULOS	4	Anhidrita
+TITULOS	4	CALOMELANO
+TITULOS	4	HEMATITES PSEUD. DE CALCITA
+TITULOS	4	Oropimente
+TITULOS	4	DESCLOIZITA
+TITULOS	4	Calcosina
+TITULOS	4	Bornita
+TITULOS	4	CALCITA s. CUARZO
+TITULOS	4	Biotita
+TITULOS	4	PREHNITA
+TITULOS	4	PEROVSKITA
+TITULOS	4	SILVANITA
+TITULOS	4	MICROCLINA
+TITULOS	4	Enstatita
+TITULOS	4	Cromita
+TITULOS	4	Turmalina
+TITULOS	4	ANALCIMA
+TITULOS	4	Talco
+TITULOS	4	Actinolita
+TITULOS	3	Baritina
+TITULOS	3	FLUORAPOFILITA Y ESTILBITA
+TITULOS	3	Ankerita
+TITULOS	3	Aragonito de Pantoja
+TITULOS	3	FLUORITA s. ESFALERITA
+TITULOS	3	Niquelina
+TITULOS	3	Espinela
+TITULOS	3	Turquesa
+TITULOS	3	Estibina
+TITULOS	3	Geoda de ágata
+TITULOS	3	Visita a la Mina Marcelo Jorissen de la ETSIM
+TITULOS	3	Cuarzo Blanco
+TITULOS	3	Cordierita
+TITULOS	3	VANADINITA s. ROMANECHITA
+TITULOS	3	Limonita
+TITULOS	3	Cervantita
+TITULOS	3	Magnesita
+TITULOS	3	Sillimanita
+TITULOS	3	Bismuto
+TITULOS	3	Yeso rojo
+TITULOS	3	CACOXENITA
+TITULOS	3	Calcita Espatica
+TITULOS	3	ALBITA
+TITULOS	3	Obsidiana
+TITULOS	3	TITANITA
+TITULOS	3	Condrodita
+TITULOS	3	FERROTANTALITA
+TITULOS	3	Laumontita
+TITULOS	3	Calcantita
+TITULOS	3	Geoda
+TITULOS	3	ESTEFANITA
+TITULOS	3	FLUORAPATITO
+TITULOS	3	ESCOLECITA
+TITULOS	3	WULFENITA-MIMETESITA
+TITULOS	2	HETEROMORFITA
+TITULOS	2	Colemanita
+TITULOS	2	CUARZO PSEUD. DE RIEBECKITA
+TITULOS	2	ZIRCONOLITA
+TITULOS	2	FERBERITA PSEUD. SCHEELITA
+TITULOS	2	REJALGAR Y CINABRIO
+TITULOS	2	TENNANTITA y CUARZO
+TITULOS	2	WITHERITA
+TITULOS	2	Cuarzo con calcita
+TITULOS	2	ASISTENTES A LA PRESENTACION
+TITULOS	2	ESTIBARSÉNICO
+TITULOS	2	HEMATITES ROJA
+TITULOS	2	DOLOMITA Y MALAQUITA
+TITULOS	2	CASITERITA PSEUD. DE ORTOCLASA
+TITULOS	2	FLUORAPATITO s. CALCITA
+TITULOS	2	LEPIDOLITA
+TITULOS	2	Cuarzo biterminado
+TITULOS	2	ANAPAITA
+TITULOS	2	WURTZITA
+TITULOS	2	BOLEITA
+TITULOS	2	Caolinita
+TITULOS	2	HIERRO NATIVO
+TITULOS	2	METAVIVIANITA
+TITULOS	2	ANTIMONITA Y CUARZO
+TITULOS	2	Thenardita
+TITULOS	2	LAZULITA
+TITULOS	2	Fluorita con Barita
+TITULOS	2	Wollastonita
+TITULOS	2	Clorita
+TITULOS	2	BOULANGERITA
+TITULOS	2	PSEUDOMALAQUITA
+TITULOS	2	JAVIER TRUEBA, DIRECTOR Y PRODUCTOR CINEMATOGRÁFICO
+TITULOS	2	Zoisita
+TITULOS	2	ACANTITA
+TITULOS	2	ROSELITA
+TITULOS	2	ARDENNITA
+TITULOS	2	CALCOPIRITA s. MANGANOCALCITA
+TITULOS	2	HALOTRIQUITA
+TITULOS	2	CLINOHUMITA
+TITULOS	2	DIÁSPORO
+TITULOS	2	HEMATITES Y CUARZO
+TITULOS	2	YODARGIRITA
+TITULOS	2	CASITERITA s. MOSCOVITA
+TITULOS	2	Idocrasa
+TITULOS	2	COVELLINA
+TITULOS	2	FLUORAPOFILITA
+TITULOS	2	GRANATE UVAROVITA s. CROMITA
+TITULOS	2	Anatasa
+TITULOS	2	ARSENOPIRITA Y CUARZO
+TITULOS	2	Pedro Esteban Gorriz
+TITULOS	2	BORACITA
+TITULOS	2	AUSTINITA
+TITULOS	2	ESTRONCIANITA
+TITULOS	2	BRUCITA
+TITULOS	2	Mica
+TITULOS	2	LAZURITA (LAPISLÁZULI)
+TITULOS	2	Sal gema
+TITULOS	2	LUDLAMITA s. SMITHSONITA
+TITULOS	2	ARSÉNICO NATIVO
+TITULOS	2	CALCOSTIBITA
+TITULOS	2	Sodalita
+TITULOS	2	WOLFRAMITA - HÜBNERITA
+TITULOS	2	BISMUTINITA
+TITULOS	2	Cuarzo con clorita
+TITULOS	2	SILVITA
+TITULOS	2	Cuarzo Herkimer
+TITULOS	2	YTROTANTALITA-(Y)
+TITULOS	2	FARMACOLITA
+TITULOS	2	TARAMITA
+TITULOS	2	CREDNERITA
+TITULOS	2	MILLERITA
+TITULOS	2	TOPACIO IMPERIAL
+TITULOS	2	Alabastro (Yeso)
+TITULOS	2	ESCORODITA
+TITULOS	2	CINABRIO s. DOLOMITA
+TITULOS	2	Turmalina Chorlo
+TITULOS	2	ANATASA s. CUARCITA
+TITULOS	2	Ulexita
+TITULOS	2	Cuarzo con pirita
+TITULOS	2	ANGLESITA y GALENA
+TITULOS	2	AUTUNITA
+TITULOS	2	Cartografía de Hiendelaencina
+TITULOS	2	HOLLANDITA
+TITULOS	2	BARITA Y CINABRIO
+TITULOS	2	AERINITA
+TITULOS	2	PLATINO NATIVO
+TITULOS	2	ESPODUMENA
+TITULOS	2	Blenda o esfalerita
+TITULOS	2	CALIZA (PAESINA)
+TITULOS	2	HEULANDITA y ESTILBITA
+TITULOS	2	OLIVINO-FORSTERITA
+TITULOS	2	TETRAEDRITA Y FLUORITA
+TITULOS	2	BARITO-CELESTINA
+TITULOS	2	CARBONATOHIDROXILAPATITO
+TITULOS	2	URANOCIRCITA
+TITULOS	2	ZINCITA
+TITULOS	2	Rejalgar
+TITULOS	2	TEFROITA
+TITULOS	2	CREEDITA
+TITULOS	2	PLAGIONITA
+TITULOS	2	rosa del desierto(yeso)
+TITULOS	2	Chabacita
+TITULOS	2	TOPACIO s. RIOLITA
+TITULOS	2	Wernerita
+TITULOS	2	BERTHIERITA
+TITULOS	2	CALCOPIRITA
+TITULOS	2	SCHEELITA s. CUARZO
+TITULOS	2	CIRCÓN
+TITULOS	2	ANATASA s. CUARZO
+TITULOS	2	ARTINITA
+TITULOS	2	ESTAUROLITA Y CIANITA
+TITULOS	2	Hornblenda
+TITULOS	2	Opalo de Fuego
+TITULOS	2	ROMANECHITA
+TITULOS	2	CROCOITA y VAUQUELINITA
+TITULOS	2	AESCHYNITA-(Y)
+TITULOS	2	Fluorita con Cuarzo
+TITULOS	2	POLIBASITA
+TITULOS	2	Morganita
+TITULOS	2	Parrillada
+TITULOS	2	Nefelina
+TITULOS	2	Freislebenita
+TITULOS	2	Cuarzo Rosa
+TITULOS	2	MERCURIO NATIVO
+TITULOS	2	LINNEITA
+TITULOS	2	ALUNÓGENO Y VOLTAITA
+TITULOS	2	ARGIRODITA
+TITULOS	2	Castillo de Trevejo
+TITULOS	2	CRIOLITA
+TITULOS	2	Mimetita
+TITULOS	2	Plano Geológico de Hiendelaencina
+TITULOS	2	Leucita
+TITULOS	2	SCHEELITA y ZINNWALDITA
+TITULOS	2	Turmalina Elbaita
+TITULOS	2	DIAMANTE FANCY BROWN (OCTAEDRO)
+TITULOS	2	ASBOLANA
+TITULOS	2	ojo de tigre
+TITULOS	2	PIRARGIRITA s. CUARZO AMATISTA
+TITULOS	2	ROMANECHITA Y CALCITA
+TITULOS	2	SAMARSKITA-(Y)
+TITULOS	2	CILINDRITA
+TITULOS	2	Moscovita
+TITULOS	2	HEMATITES PSEUD. MAGNETITA
+TITULOS	2	AURICALCITA
+TITULOS	2	CONGLOMERADO AURÍFERO
+TITULOS	2	cuarzo rosado
+TITULOS	2	MESOLITA
+TITULOS	2	CRISOTILO
+TITULOS	2	LAVENDULANA
+TITULOS	2	Aragonita
+TITULOS	2	LITIOFILITA
+TITULOS	2	DESCLOIZITA s. LIMONITA 
+TITULOS	2	BISMUTO NATIVO
+TITULOS	2	CLORARGIRITA
+TITULOS	1	PETALITA
+TITULOS	1	BORNITA (Municipios donde se encuentra)
+TITULOS	1	FRANCKEITA
+TITULOS	1	Prueba para Pepe
+TITULOS	1	Carnalita
+TITULOS	1	Jaspilita
+TITULOS	1	MARTITA
+TITULOS	1	ANTIGUA CASA MINERA 4
+TITULOS	1	El Bardal
+TITULOS	1	Olivina
+TITULOS	1	Azufre. AL·232
+TITULOS	1	CALCANTITA (Municipios donde se encuentra)
+TITULOS	1	geoda amatista violeta
+TITULOS	1	CAVANSITA s. ESTILBITA y PREHNITA
+TITULOS	1	ILVAITA s. EPIDOTA
+TITULOS	1	Crisoberilo (Alejandrita)
+TITULOS	1	25-02-2011
+TITULOS	1	VISTA DEL CAMPO
+TITULOS	1	Cuarzo. AL·77 
+TITULOS	1	MIMETITA (Municipios donde se encuentra)
+TITULOS	1	Apofilita. AL·231
+TITULOS	1	Calcita XX
+TITULOS	1	ROSASITA
+TITULOS	1	CHABASITA
+TITULOS	1	Imagenes Hiendelaencina: 23
+TITULOS	1	TORBERNITA (Municipios donde se encuentra)
+TITULOS	1	Cuarzo ahumado
+TITULOS	1	LEUCITA (Municipios donde se encuentra)
+TITULOS	1	ALCALDE Y DIPUTADA
+TITULOS	1	Damburita
+TITULOS	1	Aragonitos negros
+TITULOS	1	Esfalerita sobre calcita
+TITULOS	1	Panel de Cuevas Turísticas de España (A.C.T.E)
+TITULOS	1	BIOTITA (Municipios donde se encuentra)
+TITULOS	1	Fluroapofilita con estilbitas. AL·252
+TITULOS	1	PREHNITA (Municipios donde se encuentra)
+TITULOS	1	HALITA (Municipios donde se encuentra)
+TITULOS	1	Imagenes Hiendelaencina: 5
+TITULOS	1	TURMALINA ELBAITA (Municipios donde se encuentra)
+TITULOS	1	Mangano calcita con esfalerita y pirita. AL·218
+TITULOS	1	ANDALUCITA (Municipios donde se encuentra)
+TITULOS	1	Yeso Alabastro
+TITULOS	1	DIAMANTE s. KIMBERLITA
+TITULOS	1	Museo Etnográfico
+TITULOS	1	Cobaltocalcita
+TITULOS	1	Jadeita
+TITULOS	1	Cuarzo cristal de roca
+TITULOS	1	MARISA BATEANDO DESCALZA
+TITULOS	1	Yeso. Rosa del desierto. AL·222 
+TITULOS	1	Okenita
+TITULOS	1	Ayto. Bustarviejo
+TITULOS	1	Expedicion a Bustarviejo. 
+TITULOS	1	BUSCANDO EN EL FONDO DEL AGUA
+TITULOS	1	galena con anglesita
+TITULOS	1	quitar esta Wolframita
+TITULOS	1	Hubnerita
+TITULOS	1	Taller de Reconocimiento de Mineral
+TITULOS	1	Covelina
+TITULOS	1	La Nevera
+TITULOS	1	"BAUXITA\n"
+TITULOS	1	Visita a Finales de Septiembre 2009
+TITULOS	1	CUARZO-CALCEDONIA PSEUD. DE FLUORITA
+TITULOS	1	MICROCLINA (Municipios donde se encuentra)
+TITULOS	1	APATITO (Municipios donde se encuentra)
+TITULOS	1	Entrada a la bocamina.
+TITULOS	1	OPALO NOBLE
+TITULOS	1	Barita. AL·195
+TITULOS	1	Pizarra
+TITULOS	1	Calcita con pirita
+TITULOS	1	Rosa de Yeso
+TITULOS	1	Imagenes Hiendelaencina: 19
+TITULOS	1	CROMITA (Municipios donde se encuentra)
+TITULOS	1	Ágata. AL·88
+TITULOS	1	Vonsenita
+TITULOS	1	CUMMINGTONITA
+TITULOS	1	MINA 7
+TITULOS	1	ESCOMBRERA DE LAPIS SPECULARIS
+TITULOS	1	ORTOSA (Municipios donde se encuentra)
+TITULOS	1	Berilo (agua marina)
+TITULOS	1	PONENTES DE "EL MISTERIO DE LOS CRISTALES GIGANTES"
+TITULOS	1	Calcita. AL·189 
+TITULOS	1	GRANATE PIROPO (Municipios donde se encuentra)
+TITULOS	1	SANIDINA
+TITULOS	1	Imagenes Hiendelaencina: 33
+TITULOS	1	turmalina "chorlo"
+TITULOS	1	MAGNETITA (Municipios donde se encuentra)
+TITULOS	1	Detalle de las mandibulas de la maquina.
+TITULOS	1	MOSCOVITA (Municipios donde se encuentra)
+TITULOS	1	Arsenopirita encontrada en la escombrera.
+TITULOS	1	ESQUISTO MICACEO
+TITULOS	1	PECTOLITA (LARIMAR)
+TITULOS	1	FOTO DE SENDERISMO 7
+TITULOS	1	Maquinaria de Trituración del Mineral del S XX
+TITULOS	1	Anglesita
+TITULOS	1	Yeso. AL·173
+TITULOS	1	Distena
+TITULOS	1	AURICALCITA (Municipios donde se encuentra)
+TITULOS	1	Estilbita. AL·261
+TITULOS	1	PILAR MINA "LA CONDENADA"
+TITULOS	1	BREWSTERITA-SR
+TITULOS	1	Frontera de Ciudad Rodrigo en 1643
+TITULOS	1	PUBLICO RECOGIENDO FICHAS
+TITULOS	1	Cartel junto a la Torre de la Mina
+TITULOS	1	TALCO (Municipios donde se encuentra)
+TITULOS	1	Conicalcita. AL·290 
+TITULOS	1	KINOITA Y APOFILITA
+TITULOS	1	Variscita
+TITULOS	1	Cuarzo sobre Epidota
+TITULOS	1	Enargirita
+TITULOS	1	FLOGOPITA (Municipios donde se encuentra)
+TITULOS	1	Calcita AL·134
+TITULOS	1	GIROLITA s. PREHNITA
+TITULOS	1	RODOCROSITA (Municipios donde se encuentra)
+TITULOS	1	CELSO INDICANDO DONDE HAY MAS AGUA
+TITULOS	1	Imagenes Hiendelaencina: 14
+TITULOS	1	Cristobalita en obsidiana. AL·263
+TITULOS	1	ACTINOLITA (Municipios donde se encuentra)
+TITULOS	1	Vista Otoñal de la Mina
+TITULOS	1	Cuarzo. AL·91
+TITULOS	1	MINA 2
+TITULOS	1	ERITRINA (Municipios donde se encuentra)
+TITULOS	1	BAUXITA\n
+TITULOS	1	PLATA NATIVA s/DOLOMITA
+TITULOS	1	Calcita. AL·152
+TITULOS	1	Granate Espesartina
+TITULOS	1	Sal
+TITULOS	1	Chozo
+TITULOS	1	Imagenes Hiendelaencina: 29 - Pozo San Carlos
+TITULOS	1	Cuarzo amatista  AL·83
+TITULOS	1	Löllingita
+TITULOS	1	Desconocido AL·148
+TITULOS	1	Molidenita
+TITULOS	1	ARSENICO (Municipios donde se encuentra)
+TITULOS	1	Panel informativo sobre la maquina machacadora de mandibulas.
+TITULOS	1	FOTO DE SENDERISMO 2
+TITULOS	1	Calcosita
+TITULOS	1	SIDERITA (Municipios donde se encuentra)
+TITULOS	1	Inesita
+TITULOS	1	PHILLIPSITA
+TITULOS	1	CARNALITA (Municipios donde se encuentra)
+TITULOS	1	SMITHSONITA (Municipios donde se encuentra)
+TITULOS	1	Columnas
+TITULOS	1	VANADINITA (Municipios donde se encuentra)
+TITULOS	1	Cuarzo pseudomórfico de anhidrita
+TITULOS	1	ANTIGUA CASA MINERA 5
+TITULOS	1	El Colegio
+TITULOS	1	Pirita. AL·264
+TITULOS	1	Calcedonia Azul
+TITULOS	1	Representantes de Bustarviejo y del proyecto 'Mineral 2.0' en la ETSIM
+TITULOS	1	CELADONITA
+TITULOS	1	Imagenes Hiendelaencina: 1
+TITULOS	1	CRISOBERILO (Municipios donde se encuentra)
+TITULOS	1	Lapis specularis o espejuelo.
+TITULOS	1	Vista del valle desde la Torre del Indiano. 
+TITULOS	1	Cuarzo. AL·78
+TITULOS	1	MINA "LA CONDENADA" I
+TITULOS	1	Apofilita. AL·234
+TITULOS	1	EPIDOTA (Municipios donde se encuentra)
+TITULOS	1	ORO NATIVO s. CALCEDONIA
+TITULOS	1	BARITINA (Municipios donde se encuentra)
+TITULOS	1	Fluorapofilita. AL·236
+TITULOS	1	PLATA (Municipios donde se encuentra)
+TITULOS	1	Calcita. AL-139
+TITULOS	1	GRANATE ALMANDINO (Municipios donde se encuentra)
+TITULOS	1	CHABASITA-NA
+TITULOS	1	Imagenes Hiendelaencina: 24
+TITULOS	1	Toros
+TITULOS	1	Cuarzo ahumado AL·57
+TITULOS	1	Libro sobre la Sierra de Madrid
+TITULOS	1	Alcalde y vecinos visitando la Mina Marcelo Jorissen de la ETSIM
+TITULOS	1	DANBURITA c. CALCITA
+TITULOS	1	MINERAL1
+TITULOS	1	Panel de Usos y Aplicaciones de los minerales
+TITULOS	1	Biotita. AL·249
+TITULOS	1	FOSFOFILITA
+TITULOS	1	PREHNITA Y FLUORAPOFILITA
+TITULOS	1	SEPIOLITA (Municipios donde se encuentra)
+TITULOS	1	Imagenes Hiendelaencina: 6
+TITULOS	1	TURMALINA NEGRA
+TITULOS	1	Manganocalcita. AL·220
+TITULOS	1	Andradita
+TITULOS	1	Yeso Cristalizado
+TITULOS	1	ASTROFILITA
+TITULOS	1	CAOLINITA (Municipios donde se encuentra)
+TITULOS	1	SILVINA (Municipios donde se encuentra)
+TITULOS	1	URANINITA (Municipios donde se encuentra)
+TITULOS	1	MARISA BATEANDO Y RAMON BUSCANDO SU BATEA
+TITULOS	1	ANKERITA (Municipios donde se encuentra)
+TITULOS	1	DOYLEITA y GIBBSITA
+TITULOS	1	OKENITA Y GIROLITA
+TITULOS	1	Exposición de Minerales en las Antiguas Escuelas
+TITULOS	1	PIRITA (ESFÉRICA) EN PIZARRA
+TITULOS	1	Bustarviejo. Terreno pedregoso.
+TITULOS	1	Galena con pirita
+TITULOS	1	Rafael y Angel analizando las muestras recogidas.
+TITULOS	1	Tantalita
+TITULOS	1	La Nevera (Reconstrucción)
+TITULOS	1	"Bocamina" o Acceso Horizontal a la Mina
+TITULOS	1	Cuarzo, pirita, esfalerita
+TITULOS	1	MILERITA (Municipios donde se encuentra)
+TITULOS	1	Apatito con Moscovita
+TITULOS	1	ENTRADA A MINA DE LAPIS SPECULARIS
+TITULOS	1	Ópalo. AL· 200
+TITULOS	1	Barita. AL·199
+TITULOS	1	PLAGIOCLASA ALBITA (Municipios donde se encuentra)
+TITULOS	1	Calcita con pirita. AL·161
+TITULOS	1	GRAFITO (Municipios donde se encuentra)
+TITULOS	1	CERUSITA (Municipios donde se encuentra)
+TITULOS	1	Imagenes Hiendelaencina: 2
+TITULOS	1	TOPACIO (Municipios donde se encuentra)
+TITULOS	1	Cruz de Alcántara
+TITULOS	1	LEPIDOLITA (Municipios donde se encuentra)
+TITULOS	1	WAVELITA (Municipios donde se encuentra)
+TITULOS	1	MINA 8
+TITULOS	1	Aragonito sobre Yeso rojo
+TITULOS	1	Escombrera, Torre del Indiano y Valle.
+TITULOS	1	Ortosa sobre cuarzo
+TITULOS	1	BERILO (Municipios donde se encuentra)
+TITULOS	1	Fluorita sobre calcita
+TITULOS	1	PONENTES DE IZQDA A DCHA: JUAN M. GARCÍA RUIZ, JOSÉ LUIS PARRA, Y JAVIER TRUEBA
+TITULOS	1	Calcita. AL·225
+TITULOS	1	CINABRIO (Municipios donde se encuentra)
+TITULOS	1	Imagenes Hiendelaencina: 34
+TITULOS	1	Turmalina (dravita). AL·253. 
+TITULOS	1	Detalle de una de las muestras recogidas partida a la mitad.
+TITULOS	1	Moscovita con ortoclasa. AL·267
+TITULOS	1	Foto Histórica
+TITULOS	1	PROUSTITA (Municipios donde se encuentra)
+TITULOS	1	TURQUESA (Municipios donde se encuentra)
+TITULOS	1	Cuarzo con Hübnerita
+TITULOS	1	ANGLESITA (Municipios donde se encuentra)
+TITULOS	1	Yeso. AL·185 
+TITULOS	1	NIQUELINA (Municipios donde se encuentra)
+TITULOS	1	PINITA (MOSCOVITA y CLORITA PSEUD. DE CORDIERITA)
+TITULOS	1	fuchsita
+TITULOS	1	Puente del Villar en El Payo
+TITULOS	1	CARTELES Y POZO MINERO
+TITULOS	1	HIPERSTENA
+TITULOS	1	Talco Blanco
+TITULOS	1	Konsbergita
+TITULOS	1	VARISCITA (Municipios donde se encuentra)
+TITULOS	1	Cuarzo y cleavelandita
+TITULOS	1	ANTOFILITA
+TITULOS	1	OPALO (Cristobalita-Tridimita)
+TITULOS	1	Barita sobre calcita. AL·190
+TITULOS	1	FLOGOPITA Y APATITO
+TITULOS	1	PIROMORFITA (Municipios donde se encuentra)
+TITULOS	1	Calcita AL·135
+TITULOS	1	GISMONDINA
+TITULOS	1	RODONITA (Municipios donde se encuentra)
+TITULOS	1	CELSO RAMOS CON EL OBSEQUIO DE LA ETSIM
+TITULOS	1	Imagenes Hiendelaencina: 15
+TITULOS	1	THENARDITA (Municipios donde se encuentra)
+TITULOS	1	Cuarzo(amastita)
+TITULOS	1	MINA 3
+TITULOS	1	ARAGONITO (Municipios donde se encuentra)
+TITULOS	1	ESCALERAS INTERIOR MINA "LA CONDENADA"
+TITULOS	1	Ortoclasa con cuarzo. AL·271
+TITULOS	1	Fluorita con Baritina
+TITULOS	1	PLATINO (Municipios donde se encuentra)
+TITULOS	1	Calcita. AL·153
+TITULOS	1	Imagenes Hiendelaencina: 3
+TITULOS	1	TREMOLITA (Municipios donde se encuentra)
+TITULOS	1	Cuarzo Amatista.
+TITULOS	1	Amatista "Cuarzo"
+TITULOS	1	WOLLASTONITA (Municipios donde se encuentra)
+TITULOS	1	Desde Barcelona Visitan La Mina
+TITULOS	1	Momento del Coloquio
+TITULOS	1	ESPINELA (Municipios donde se encuentra)
+TITULOS	1	Panel informativo sobre la trituradora giratoria.
+TITULOS	1	Blenda acaramelada
+TITULOS	1	FOTO DE SENDERISMO 3
+TITULOS	1	Presentacion de Navsfrias en la ETSIM
+TITULOS	1	HEMATITES (Municipios donde se encuentra)
+TITULOS	1	SÍLEX
+TITULOS	1	CLORITA (Municipios donde se encuentra)
+TITULOS	1	Inicio de la marcha hacia la Torre del Indiano
+TITULOS	1	ESTIBINA (Municipios donde se encuentra)
+TITULOS	1	PIAMONTITA
+TITULOS	1	FRANKLINITA (Municipios donde se encuentra)
+TITULOS	1	Psicomelana
+TITULOS	1	CARRETERA TRANQUILA
+TITULOS	1	HEULANDITA (Municipios donde se encuentra)
+TITULOS	1	COMPONENTES DE LA MESA
+TITULOS	1	JOSÉ LUIS PARRA Y ALFARO, SUBDIRECTOR DE ORDENACIÓN ACADÉMICA
+TITULOS	1	Cuarzo pseudomórfico de calcita
+TITULOS	1	ANTIMONIO (Municipios donde se encuentra)
+TITULOS	1	EL MINERO JOSE BELLANCO
+TITULOS	1	OLIVINO (Municipios donde se encuentra)
+TITULOS	1	AZURITA (Municipios donde se encuentra)
+TITULOS	1	FERROAXINITA y CALCITA
+TITULOS	1	Geoda de ágata. AL·270
+TITULOS	1	Restos de una Machacadora de Mandíbulas del S XX
+TITULOS	1	Imagenes Hiendelaencina: 10
+TITULOS	1	TETRAEDRITA (Municipios donde se encuentra)
+TITULOS	1	CRISOCOLA
+TITULOS	1	lapis speculatis
+TITULOS	1	ACANTITA (Municipios donde se encuentra)
+TITULOS	1	Vista del Valle Hermoso (Bustarviejo).
+TITULOS	1	Cuarzo. AL·79 
+TITULOS	1	MINA 1
+TITULOS	1	Apofilita. AL·242
+TITULOS	1	EPIDOTA s. CUARZO
+TITULOS	1	Baritina. AL·212
+TITULOS	1	Plata en Bornita
+TITULOS	1	Calcita. AL-155
+TITULOS	1	Granate almandino. AL-282
+TITULOS	1	Rufino y Jose Manuel Fernandez.
+TITULOS	1	Charoita
+TITULOS	1	Imagenes Hiendelaencina: 25
+TITULOS	1	Torre de la Mina desde el Pozo Indiano
+TITULOS	1	Cuarzo ahumado con epidota
+TITULOS	1	ALCALDE, CONCEJALA Y DIRECTOR CASA LIS
+TITULOS	1	MODULOS DE ESPEJILLO
+TITULOS	1	ARENISCA PSEUD. DE CALCITA\n 
+TITULOS	1	Esfalerita. AL-258
+TITULOS	1	Panel Explicativo de la Mineralización y el Pozo Maestro
+TITULOS	1	Foto 1
+TITULOS	1	Calcopirita sobre Barita
+TITULOS	1	Hedembergita
+TITULOS	1	Imagenes Hiendelaencina: 7
+TITULOS	1	Turmalina Rubelita
+TITULOS	1	MANGANOVESUBIANITA
+TITULOS	1	ANGEL A LA ORILLA DEL RIO
+TITULOS	1	Yeso de neoformación
+TITULOS	1	PROYECCIÓN DE "EL MISTERIO DE LOS CRISTALES GIGANTES"
+TITULOS	1	CAOLINITA PSEUD. DE ORTOCLASA
+TITULOS	1	COBRE (Municipios donde se encuentra)
+TITULOS	1	JAMESONITA (Municipios donde se encuentra)
+TITULOS	1	uranio
+TITULOS	1	MARISA PICANDO
+TITULOS	1	ANTIGUA CASA MINERA 1
+TITULOS	1	Dravita
+TITULOS	1	OKENITA, GIROLITA Y PREHNITA
+TITULOS	1	AZUFRE (Municipios donde se encuentra)
+TITULOS	1	PIRITA (Municipios donde se encuentra)
+TITULOS	1	CABALLO COMIENDO HIERBA
+TITULOS	1	Galena, pirita, esfalerita. AL·272 
+TITULOS	1	RAMON Y CELSO BUSCANDO AGUA PARA BATEAR
+TITULOS	1	Casona de Minas 
+TITULOS	1	IDOCRASA (Municipios donde se encuentra)
+TITULOS	1	La Torre
+TITULOS	1	"BRASILIANITA s. ALBITA\n"
+TITULOS	1	Visita a Mediados de Septiembre 2009
+TITULOS	1	Cuarzo. AL·219
+TITULOS	1	Apatito y Boulangerita sobre Calcita
+TITULOS	1	Entrega de Diplomas CEPSA. 2009-2010
+TITULOS	1	Barita. AL·200
+TITULOS	1	Fluorapofilita con estilbita. AL·240
+TITULOS	1	PLAGIOCLASA ANORTITA (Municipios donde se encuentra)
+TITULOS	1	Calcita de Soria
+TITULOS	1	Grafito 01
+TITULOS	1	Rosa del desierto (Yeso)
+TITULOS	1	Imagenes Hiendelaencina: 20
+TITULOS	1	LEPIDOLITA-POLILITIONITA
+TITULOS	1	CUPRITA (Municipios donde se encuentra)
+TITULOS	1	MINA 9
+TITULOS	1	Aragonito. AL·149
+TITULOS	1	Berilo Aguamarina
+TITULOS	1	Fluorita. (China). AL·183
+TITULOS	1	Ponentes de las III Jornadas
+TITULOS	1	Calcocita
+TITULOS	1	Granito
+TITULOS	1	SCHEELITA (Municipios donde se encuentra)
+TITULOS	1	Imagenes Hiendelaencina: 35
+TITULOS	1	Cuarzo Calcedonia
+TITULOS	1	MALAQUITA (Municipios donde se encuentra)
+TITULOS	1	Moscovita. AL-260
+TITULOS	1	Arsenopirita(Mispiquel)
+TITULOS	1	ESTAUROLITA (Municipios donde se encuentra)
+TITULOS	1	Pentlandita
+TITULOS	1	BORAX
+TITULOS	1	foto prueba 2
+TITULOS	1	INICIO EXCAVACION POZO MINERO
+TITULOS	1	MARCASITA (Municipios donde se encuentra)
+TITULOS	1	Yeso. AL·213
+TITULOS	1	DOLOMITA (Municipios donde se encuentra)
+TITULOS	1	NITRO (Municipios donde se encuentra)
+TITULOS	1	EUDIALITA y LAMPROFILITA
+TITULOS	1	Buosironita con pirita
+TITULOS	1	Futuros Paleontólogos en las Antiguas Escuelas
+TITULOS	1	PUENTE MARRUECAS, DE IMPRONTA ROMANA
+TITULOS	1	TALCO NOBLE
+TITULOS	1	CORDIERITA (Municipios donde se encuentra)
+TITULOS	1	KOVDORSKITA\n
+TITULOS	1	VERMICULITA
+TITULOS	1	Cuarzo y hematites
+TITULOS	1	ANTOFILITA y BIOTITA
+TITULOS	1	ENARGITA (Municipios donde se encuentra)
+TITULOS	1	OPALO (Municipios donde se encuentra)
+TITULOS	1	Flora de Burguillos del Cerro 
+TITULOS	1	PIROXMANGITA
+TITULOS	1	Calcita AL·137
+TITULOS	1	GLAUBERITA (Municipios donde se encuentra)
+TITULOS	1	RODONITA EN DOLOMITA
+TITULOS	1	CELSO RAMOS Y VECINOS DE NAVASFRÍAS
+TITULOS	1	Imagenes Hiendelaencina: 16
+TITULOS	1	Tincalconita
+TITULOS	1	CROCOITA (Municipios donde se encuentra)
+TITULOS	1	LAZURITA (Municipios donde se encuentra)
+TITULOS	1	VIVIANITA (Municipios donde se encuentra)
+TITULOS	1	Cuarzo(amatista)
+TITULOS	1	MINA 4
+TITULOS	1	Aragonito Acicular
+TITULOS	1	Ortoclasa con moscovita. AL·259
+TITULOS	1	Bavenita con Clinozoicita, Mica Clorita y Ortosa
+TITULOS	1	Fluorita con baritina. AL·192
+TITULOS	1	Calcita. AL·154
+TITULOS	1	SALA MINA "LA CONDENADA"
+TITULOS	1	CIANITA (Municipios donde se encuentra)
+TITULOS	1	Imagenes Hiendelaencina: 30
+TITULOS	1	Trona
+TITULOS	1	Cuarzo amatista. AL·75
+TITULOS	1	Amatista con calcita
+TITULOS	1	Desde Galicia Visitaron La Salmantina
+TITULOS	1	Monacita
+TITULOS	1	Paraje de Burguillos del Cerro
+TITULOS	1	FOTO DE SENDERISMO 4
+TITULOS	1	Hematites con Pirtia. AL·241
+TITULOS	1	Navasfrias. Municipio minero.
+TITULOS	1	ATACAMITA (Municipios donde se encuentra)
+TITULOS	1	PICANDO PIEDRA
+TITULOS	1	BOURNONITA (Municipios donde se encuentra)
+TITULOS	1	PSILOMELANA (Municipios donde se encuentra)
+TITULOS	1	Cartel a la Entrada de las Antiguas Minas
+TITULOS	1	SODALITA (Municipios donde se encuentra)
+TITULOS	1	Con la Torre del Indiano a la vista
+TITULOS	1	Jóvenes Bateadores de Oro
+TITULOS	1	Vanadinita sobre barita. AL·223
+TITULOS	1	Cuarzo Rojo Variedad Jacinto
+TITULOS	1	MERCURIO (Municipios donde se encuentra)
+TITULOS	1	El Párroco en "La Salmantina"
+TITULOS	1	Azurita y Baritina
+TITULOS	1	PIROFILITA (Municipios donde se encuentra)
+TITULOS	1	CALCITA (Municipios donde se encuentra)
+TITULOS	1	Gigantolita
+TITULOS	1	Retablo
+TITULOS	1	CELESTINA (Municipios donde se encuentra)
+TITULOS	1	Imagenes Hiendelaencina: 11
+TITULOS	1	CRISOCOLA (Municipios donde se encuentra)
+TITULOS	1	ACCESOS A MINADOS DE LAPIS SPECULARIS
+TITULOS	1	Vista general del Río Rubios
+TITULOS	1	Cuarzo. AL·87
+TITULOS	1	MINA 10
+TITULOS	1	Apofilita. AL·268
+TITULOS	1	Epsomita
+TITULOS	1	ORO NATIVO SB. CUARZO
+TITULOS	1	FLUORITA (Municipios donde se encuentra)
+TITULOS	1	Plata en Yeso
+TITULOS	1	Calcita. AL·144
+TITULOS	1	Granate almandino. AL·244
+TITULOS	1	Chimenea Horno
+TITULOS	1	Imagenes Hiendelaencina: 26
+TITULOS	1	Torre del Indiano con el valle al fondo. 
+TITULOS	1	Cuarzo ahumado irradiado
+TITULOS	1	Altitud del Ayto. de Bustarviejo
+TITULOS	1	DESCENSO AL INTERIOR DEL POZO
+TITULOS	1	MODULOS DE LAPIS SPECULARIS
+TITULOS	1	Arenisca pseudomórfica de calcita AL·109
+TITULOS	1	Panel Explicativo Junto a la Antigua Fundición
+TITULOS	1	Foto 2
+TITULOS	1	PREPARADOS PARA COMENZA A BATEAR
+TITULOS	1	Calcopirita sobre Baritina
+TITULOS	1	Hedenbergita
+TITULOS	1	SERPENTINA (Municipios donde se encuentra)
+TITULOS	1	Clinominetesita
+TITULOS	1	Imagenes Hiendelaencina: 8
+TITULOS	1	TURMALINA-CHORLO
+TITULOS	1	Cuarzo con epidota
+TITULOS	1	Maquina trituradora de mandibulas II.
+TITULOS	1	ANGEL BATEANDO DESCALZO
+TITULOS	1	DIOPSIDO (Municipios donde se encuentra)
+TITULOS	1	Fotos históricas
+TITULOS	1	Prueba galeria
+TITULOS	1	HEMIMORFITA (Municipios donde se encuentra)
+TITULOS	1	skuterrudita
+TITULOS	1	Jaspe
+TITULOS	1	CUARZO PSEUD. DE ANHIDRITA
+TITULOS	1	Marmol
+TITULOS	1	ANTIGUA CASA MINERA 2
+TITULOS	1	EGIRINA
+TITULOS	1	OLIGOCLASA
+TITULOS	1	Pirita sobre magnetita. AL·238
+TITULOS	1	GATERA MINA "LA CONDENADA"
+TITULOS	1	Castillete
+TITULOS	1	LABRADORITA
+TITULOS	1	"FLUORAPATITO\n"
+TITULOS	1	Visita a principios de septiembre de 2009
+TITULOS	1	Cuarzo. AL·63
+TITULOS	1	Apofilita
+TITULOS	1	Oro (en alcohol de 96º)
+TITULOS	1	Barita. AL·206
+TITULOS	1	FLUORAPOFILITA ROSA
+TITULOS	1	GRAFITTI DE "LA CONDENADA"
+TITULOS	1	Imagenes Hiendelaencina: 21
+TITULOS	1	CUARZO (Municipios donde se encuentra)
+TITULOS	1	LEPTOCLORITA (Subg. de las Cloritas)
+TITULOS	1	D. Ángel Fidalgo Presentando el Proyecto Mineral 2.0
+TITULOS	1	MINA LA CONDENADA II
+TITULOS	1	Aragonito. AL·226
+TITULOS	1	Fluorita. AL·196
+TITULOS	1	POZO MINERO CON BROCAL CONTEMPORANEO
+TITULOS	1	Grunerita
+TITULOS	1	Imagenes Hiendelaencina: 36 - Mariano Escribano, alcalde de Hiendelaencina
+TITULOS	1	TURMALINA CHORLO (Municipios donde se encuentra)
+TITULOS	1	Cuarzo Calcedonia (Septaria)
+TITULOS	1	YESO (Municipios donde se encuentra)
+TITULOS	1	DIAMANTE (Municipios donde se encuentra)
+TITULOS	1	Muestra de arsenopiritas recogidas durante la jornada II.
+TITULOS	1	PEQUEÑO DESCANSO
+TITULOS	1	BORAX (Municipios donde se encuentra)
+TITULOS	1	Cobaltina
+TITULOS	1	INSCRIPCIÓN EN LAPIS
+TITULOS	1	ULEXITA (Municipios donde se encuentra)
+TITULOS	1	Cuarzo con Pirita y Blenda
+TITULOS	1	Marcasita. AL·265
+TITULOS	1	Yeso. AL·257
+TITULOS	1	Dolomita con Malaquita
+TITULOS	1	AUTUNITA (Municipios donde se encuentra)
+TITULOS	1	EXCAVACION EN LAS OBRADAS
+TITULOS	1	PIRARGIRITA (Municipios donde se encuentra)
+TITULOS	1	Buscando arsenopirita en Bustarviejo.
+TITULOS	1	Purpurita
+TITULOS	1	Taller de Bateo de Oro
+TITULOS	1	La Ermita 
+TITULOS	1	 Lapis Specularis
+TITULOS	1	VESUBIANITA
+TITULOS	1	Cuarzo y pirita AL·73
+TITULOS	1	Antracita
+TITULOS	1	Enmarcado por el instrumental.
+TITULOS	1	Barita. AL ·184 
+TITULOS	1	FLUORAPATITO\n
+TITULOS	1	Calcita con calcopirita. AL·157
+TITULOS	1	CELSO RAMOS, ALCALDE DE NAVASFRÍAS Y VECINOS
+TITULOS	1	Imagenes Hiendelaencina: 17
+TITULOS	1	Lecciones de Bateo (Foto de Montserrat García)
+TITULOS	1	Volframita
+TITULOS	1	Cuarzo(con turmalina)
+TITULOS	1	MINA 5
+TITULOS	1	Aragonito Coraloide
+TITULOS	1	Escenario Usos y Aplicaciones de los minerales
+TITULOS	1	berilio
+TITULOS	1	Calcita. AL·160
+TITULOS	1	GRANATE GROSULARIA (Municipios donde se encuentra)
+TITULOS	1	SALON DE ACTOS REPLETO DE PUBLICO
+TITULOS	1	Cianita. AL·273
+TITULOS	1	Imagenes Hiendelaencina: 31
+TITULOS	1	Trozos de marmol
+TITULOS	1	Cuarzo amatista. AL·82.
+TITULOS	1	MAGNESITA (Municipios donde se encuentra)
+TITULOS	1	Amazonita
+TITULOS	1	WULFENITA (Municipios donde se encuentra)
+TITULOS	1	Desde Zaragoza Visitan La Mina
+TITULOS	1	Arsenopirita ( Mispíquel )
+TITULOS	1	ESPODUMENA (Municipios donde se encuentra)
+TITULOS	1	Bocamina de la mina de Bustarviejo.
+TITULOS	1	FOTO DE SENDERISMO 5
+TITULOS	1	Presentacion de Osa de la Vega.
+TITULOS	1	SILLIMANITA (Municipios donde se encuentra)
+TITULOS	1	Yeso Sacaroide
+TITULOS	1	AUGITA (Municipios donde se encuentra)
+TITULOS	1	ESTILBITA (Municipios donde se encuentra)
+TITULOS	1	Pico Las Torres
+TITULOS	1	BRASILIANITA s. ALBITA\n
+TITULOS	1	Psilomelano
+TITULOS	1	Cartel de las III Jornadas
+TITULOS	1	Hierro
+TITULOS	1	SODALITA AZUL
+TITULOS	1	JUAN MANUEL GARCÍA RUIZ, CRISTALÓGRAFO
+TITULOS	1	vanadinita.
+TITULOS	1	El Tilero (2)
+TITULOS	1	OLMIITA
+TITULOS	1	Calcita AL·131
+TITULOS	1	GIGANTOLITA PSEUD. DE CORDIERITA
+TITULOS	1	roca volcanica
+TITULOS	1	Celestina. AL·229
+TITULOS	1	Imagenes Hiendelaencina: 12
+TITULOS	1	TETRAEDRITA Y RODOCROSITA
+TITULOS	1	Crisocola con malaquita. AL·239
+TITULOS	1	Acción 7, 4º cuarto
+TITULOS	1	Vista general del Valle Hermoso (Bustarviejo).
+TITULOS	1	Cuarzo. AL·89
+TITULOS	1	MINA 11
+TITULOS	1	APURANDO LOS ULTIMOS MOMENTOS
+TITULOS	1	EPSOMITA (Municipios donde se encuentra)
+TITULOS	1	Basalto
+TITULOS	1	Fluorita AL·179
+TITULOS	1	Calcita. AL·150
+TITULOS	1	RUTILO (Municipios donde se encuentra)
+TITULOS	1	Chorlo (Turmalina). AL·214
+TITULOS	1	Imagenes Hiendelaencina: 27 - Mina Santa Catalina
+TITULOS	1	Torre del Indiano con el valle y la sierra al fondo.
+TITULOS	1	Cuarzo ahumando irradiado. AL·45
+TITULOS	1	WOLFRAMITA (Municipios donde se encuentra) (Municipios donde se encuentra)
+TITULOS	1	Espadaña
+TITULOS	1	Panel informativo de la Torre del Indiano.
+TITULOS	1	BISMUTO (Municipios donde se encuentra)
+TITULOS	1	Foto Antigua de la Ermita
+TITULOS	1	Presentación de Bustarviejo en la ETSIM
+TITULOS	1	HEDENBERGITA (Municipios donde se encuentra)
+TITULOS	1	SHATTUCKITA y MALAQUITA
+TITULOS	1	Clinozoisita
+TITULOS	1	Imagenes Hiendelaencina: 9
+TITULOS	1	Cuarzo con esfalerita. AL·76. 
+TITULOS	1	Maquina trituradora de mandibulas.
+TITULOS	1	ANGEL BATEANDO SOLO
+TITULOS	1	Fotos Meteoritos 1
+TITULOS	1	prueba para borrar
+TITULOS	1	CARFOLITA
+TITULOS	1	HESSITA
+TITULOS	1	COBRE NATIVO Y CUPRITA
+TITULOS	1	Jasper (Una variedad de cuarzo)
+TITULOS	1	Uruvarita
+TITULOS	1	CUARZO PSEUD. DE BARITA
+TITULOS	1	MARMOL BLANCO
+TITULOS	1	ANTIGUA CASA MINERA 3
+TITULOS	1	ZINNWALDITA-POLILITIONITA
+TITULOS	1	El Ayuntamiento en las III Jornadas
+TITULOS	1	Azufre puro
+TITULOS	1	Ferbergita
+TITULOS	1	Pirita sobre siderita. AL·224
+TITULOS	1	REJALGAR (Municipios donde se encuentra)
+TITULOS	1	ILMENITA (Municipios donde se encuentra)
+TITULOS	1	TENNANTITA (Municipios donde se encuentra)
+TITULOS	1	LAMPROFILITA
+TITULOS	1	"KOVDORSKITA\n"
+TITULOS	1	Visita Puente del Pilar
+TITULOS	1	Cuarzo. AL·72
+TITULOS	1	APOFILITA (Municipios donde se encuentra)
+TITULOS	1	ENTREGA DE FICHAS
+TITULOS	1	ORO (Municipios donde se encuentra)
+TITULOS	1	Barita. AL·221
+TITULOS	1	FLUORAPOFILITA VERDE Y ESTILBITA
+TITULOS	1	Rosas del desierto
+TITULOS	1	CHABACITA (Municipios donde se encuentra)
+TITULOS	1	Imagenes Hiendelaencina: 22
+TITULOS	1	Cuarzo Agata
+TITULOS	1	ALBITA Y EPIDOTA
+TITULOS	1	WILUITA
+TITULOS	1	D. Luis Ángel Úbeda presenta el Parque Minero de Almadén
+TITULOS	1	Mina Santa Catalina y Castillete
+TITULOS	1	Aragonito. AL·227 
+TITULOS	1	ESFALERITA (Municipios donde se encuentra)
+TITULOS	1	OSUMILITA
+TITULOS	1	Fluorita. AL·254
+TITULOS	1	CALCOPIRITA (Municipios donde se encuentra)
+TITULOS	1	CIRCON (Municipios donde se encuentra)
+TITULOS	1	Imagenes Hiendelaencina: 4
+TITULOS	1	Cuarzo cavernoso
+TITULOS	1	MANGANITA (Municipios donde se encuentra)
+TITULOS	1	Yeso (rosa del desierto)
+TITULOS	1	Muestra de arsenopiritas recogidas durante la jornada.
+TITULOS	1	COBALTITA (Municipios donde se encuentra)
+TITULOS	1	Iodargirita
+TITULOS	1	ulitmo borrar es una prueba
+TITULOS	1	Cuarzo con rutilo
+TITULOS	1	MARIA LUISA Y RAMON LLENANDO SUS BATEAS
+TITULOS	1	ANHIDRITA (Municipios donde se encuentra)
+TITULOS	1	Yeso. Rosa del desierto. AL·22
+TITULOS	1	Dolomita y Esfalerita
+TITULOS	1	Axinita. AL·262 
+TITULOS	1	Excursionistas ascendiendo a la mina
+TITULOS	1	Buscando arsenopirita sobre la escombrera.
+TITULOS	1	GALENA (Municipios donde se encuentra)
+TITULOS	1	Quiroguita
+TITULOS	1	CASITERITA (Municipios donde se encuentra)
+TITULOS	1	HORNBLENDA (Municipios donde se encuentra)
+TITULOS	1	Taller de Paleontología
+TITULOS	1	CORINDON (Municipios donde se encuentra)
+TITULOS	1	La Iglesia
+TITULOS	1	"ARENISCA PSEUD. DE CALCITA\n "
+TITULOS	1	Villamaninita
+TITULOS	1	OPALO HIALITA
+TITULOS	1	Barita. AL ·274
+TITULOS	1	PIRROTINA (Municipios donde se encuentra)
+TITULOS	1	Calcita con esfalerita
+TITULOS	1	GOETHITA (Municipios donde se encuentra)
+TITULOS	1	CELSO, ANGEL Y MARISA LLENANDO BATEAS
+TITULOS	1	Imagenes Hiendelaencina: 18
+TITULOS	1	TODOS PICANDO
+TITULOS	1	LEPIDOCROCITA
+TITULOS	1	Ágata
+TITULOS	1	Voltaita
+TITULOS	1	Cummingotonita
+TITULOS	1	MINA 6
+TITULOS	1	ARAGONITO CORALOIDEO
+TITULOS	1	Ortosa "In Matrix"
+TITULOS	1	Fluorita dispersa. AL·208 
+TITULOS	1	Ponentes Bustarviejo
+TITULOS	1	Calcita. AL·174
+TITULOS	1	Granate Melanino
+TITULOS	1	Imagenes Hiendelaencina: 32
+TITULOS	1	Cuarzo amatista. AL·86
+TITULOS	1	Desvio hacia la Torre del Indiano (Bustarviejo)
+TITULOS	1	ARSENOPIRITA (Municipios donde se encuentra)
+TITULOS	1	Espodumena.
+TITULOS	1	PECTOLITA
+TITULOS	1	Boda en La Salmantina
+TITULOS	1	FOTO DE SENDERISMO 6
+TITULOS	1	Presentacion Osa de la Vega
+TITULOS	1	Caolín (Caolinita)
+TITULOS	1	Maquina trituradora.
+TITULOS	1	ÁNGEL FIDALGO Y PONENTES
+TITULOS	1	Yeso. AL·172 
+TITULOS	1	DIOPTASA (Municipios donde se encuentra)
+TITULOS	1	NEFELINA (Municipios donde se encuentra)
+TITULOS	1	ESTILBITA, FLUORAPOFILITA y HEULANDITA 
+TITULOS	1	Piedra pomez
+TITULOS	1	BRAUNITA
+TITULOS	1	FREISLEBENITA (Municipios donde se encuentra)
+TITULOS	1	PÚBLICO ASISTENTE A LA PROYECCIÓN DEL DOCUMENTAL
+TITULOS	1	CARTEL DE MINERIA DEL LAPIS
+TITULOS	1	HIERRO (Municipios donde se encuentra)
+TITULOS	1	Kersschenita
+TITULOS	1	Variedad Rosa del desierto (Yeso). AL·177 
+TITULOS	1	Antimonita AL·202
+TITULOS	1	Elementos Mineros
+TITULOS	1	onix
+TITULOS	1	Azurita. AL·216
+TITULOS	1	FLOGOPITA
+TITULOS	1	PIROLUSITA (Municipios donde se encuentra)
+TITULOS	1	Calcita AL·133
+TITULOS	1	Girolita con laumontita. AL·269
+TITULOS	1	CELSO ENSEÑANDO SU ADQUISICION
+TITULOS	1	Imagenes Hiendelaencina: 13
+TITULOS	1	TETRAFERRIFLOGOPITA
+TITULOS	1	Vista Navasfrías desde el Jálama
+TITULOS	1	Cuarzo. AL·90
+TITULOS	1	MINA 12
+TITULOS	1	OROPIMENTE (Municipios donde se encuentra)
+TITULOS	1	BATEANDO EN EL RIO
+TITULOS	1	Fluorita AL·180
+TITULOS	1	PLATA NATIVA s. DOLOMITA
+TITULOS	1	Calcita. AL·151
+TITULOS	1	GRANATE ANDRADITA (Municipios donde se encuentra)
+TITULOS	1	s
+TITULOS	1	Choza La Lapa
+TITULOS	1	Imagenes Hiendelaencina: 28
+TITULOS	1	Torre y Valle desde la Mina
+TITULOS	1	AMANECER EN NAVASFRIAS
+TITULOS	1	Wolframita y Ortosa
+TITULOS	1	MOLIBDENITA (Municipios donde se encuentra)
+TITULOS	1	Arsenico
+TITULOS	1	ESPEJILLO CON INSCRIPCION
+TITULOS	1	Panel informativo sobre la bocamina en el año 1701.
+TITULOS	1	FOTO DE SENDERISMO 1
+TITULOS	1	Presentación de las Jornadas en el Salón de Plenos
+TITULOS	1	CALCOSINA (Municipios donde se encuentra)
+TITULOS	1	HELVINA
+TITULOS	1	IMPRESIONANTE VISTA DEL RIO RUBIOS
+TITULOS	1	TURMALINA-UVITA
+TITULOS	1	Cuarzo con hedenbergita
+TOTAL	2901	NULL
+Analisis	Detalle	Registros
+FOTO	CON FOTO	2898
+FOTO	SIN FOTO	3
+Analisis	Detalle	Registros
+USUARIO	917	670
+USUARIO	1070	630
+USUARIO	1151	390
+USUARIO	2594	352
+USUARIO	1363	210
+USUARIO	2596	116
+USUARIO	916	53
+USUARIO	1068	23
+USUARIO	2312	10
+USUARIO	2878	7
+USUARIO	2637	6
+USUARIO	2740	5
+USUARIO	2660	5
+USUARIO	2790	4
+USUARIO	2667	4
+USUARIO	2941	4
+USUARIO	2649	3
+USUARIO	2747	3
+USUARIO	2737	3
+USUARIO	2615	3
+USUARIO	2926	3
+USUARIO	3036	3
+USUARIO	2794	3
+USUARIO	2736	2
+USUARIO	2834	2
+USUARIO	2684	2
+USUARIO	2610	2
+USUARIO	2851	2
+USUARIO	2890	2
+USUARIO	2697	2
+USUARIO	2871	2
+USUARIO	2715	2
+USUARIO	2670	2
+USUARIO	2804	2
+USUARIO	2891	2
+USUARIO	2906	2
+USUARIO	2646	2
+USUARIO	2662	2
+USUARIO	2779	2
+USUARIO	2837	2
+USUARIO	2652	2
+USUARIO	2856	2
+USUARIO	2703	2
+USUARIO	2782	2
+USUARIO	2748	2
+USUARIO	2663	2
+USUARIO	2614	2
+USUARIO	2806	2
+USUARIO	2761	2
+USUARIO	2800	2
+USUARIO	2836	2
+USUARIO	2869	2
+USUARIO	2986	2
+USUARIO	2705	2
+USUARIO	2785	2
+USUARIO	2624	2
+USUARIO	2616	2
+USUARIO	2924	2
+USUARIO	2988	2
+USUARIO	2664	2
+USUARIO	2835	2
+USUARIO	2653	2
+USUARIO	2639	2
+USUARIO	2862	2
+USUARIO	2650	2
+USUARIO	2622	2
+USUARIO	2876	2
+USUARIO	2636	2
+USUARIO	2877	2
+USUARIO	2734	2
+USUARIO	2728	2
+USUARIO	2826	2
+USUARIO	2852	2
+USUARIO	2647	2
+USUARIO	2809	2
+USUARIO	2864	2
+USUARIO	2677	2
+USUARIO	2921	2
+USUARIO	3021	2
+USUARIO	2716	2
+USUARIO	2612	2
+USUARIO	2641	2
+USUARIO	2681	2
+USUARIO	2699	2
+USUARIO	2620	2
+USUARIO	2897	2
+USUARIO	2908	2
+USUARIO	2632	2
+USUARIO	2799	2
+USUARIO	2741	2
+USUARIO	2686	1
+USUARIO	2781	1
+USUARIO	2861	1
+USUARIO	2625	1
+USUARIO	2807	1
+USUARIO	2933	1
+USUARIO	2735	1
+USUARIO	2619	1
+USUARIO	2710	1
+USUARIO	2801	1
+USUARIO	2773	1
+USUARIO	2883	1
+USUARIO	2936	1
+USUARIO	2928	1
+USUARIO	2990	1
+USUARIO	2714	1
+USUARIO	2668	1
+USUARIO	2655	1
+USUARIO	2613	1
+USUARIO	2896	1
+USUARIO	2889	1
+USUARIO	2984	1
+USUARIO	2611	1
+USUARIO	2793	1
+USUARIO	2744	1
+USUARIO	2821	1
+USUARIO	2867	1
+USUARIO	2724	1
+USUARIO	2944	1
+USUARIO	2910	1
+USUARIO	2946	1
+USUARIO	2648	1
+USUARIO	2713	1
+USUARIO	2752	1
+USUARIO	2812	1
+USUARIO	2701	1
+USUARIO	2937	1
+USUARIO	2970	1
+USUARIO	2992	1
+USUARIO	2658	1
+USUARIO	2765	1
+USUARIO	2832	1
+USUARIO	2764	1
+USUARIO	2985	1
+USUARIO	2726	1
+USUARIO	2796	1
+USUARIO	2964	1
+USUARIO	2974	1
+USUARIO	2987	1
+USUARIO	2717	1
+USUARIO	2797	1
+USUARIO	2707	1
+USUARIO	2975	1
+USUARIO	2940	1
+USUARIO	2635	1
+USUARIO	2983	1
+USUARIO	2718	1
+USUARIO	2771	1
+USUARIO	2955	1
+USUARIO	2854	1
+USUARIO	2901	1
+USUARIO	2899	1
+USUARIO	2914	1
+USUARIO	2609	1
+USUARIO	2666	1
+USUARIO	2617	1
+USUARIO	2695	1
+USUARIO	2712	1
+USUARIO	3004	1
+USUARIO	2706	1
+USUARIO	2643	1
+USUARIO	2690	1
+USUARIO	2813	1
+USUARIO	2884	1
+USUARIO	2917	1
+USUARIO	2939	1
+USUARIO	2943	1
+USUARIO	2645	1
+USUARIO	2775	1
+USUARIO	2758	1
+USUARIO	2798	1
+USUARIO	2857	1
+USUARIO	2902	1
+USUARIO	2900	1
+USUARIO	2654	1
+USUARIO	2762	1
+USUARIO	2685	1
+USUARIO	2683	1
+USUARIO	2696	1
+USUARIO	2844	1
+USUARIO	2870	1
+USUARIO	2820	1
+USUARIO	2927	1
+USUARIO	2819	1
+USUARIO	2879	1
+USUARIO	2711	1
+USUARIO	2787	1
+USUARIO	2725	1
+USUARIO	2751	1
+USUARIO	2825	1
+USUARIO	2916	1
+USUARIO	2882	1
+USUARIO	2919	1
+USUARIO	3005	1
+USUARIO	2778	1
+USUARIO	2814	1
+USUARIO	2904	1
+USUARIO	2886	1
+USUARIO	2997	1
+USUARIO	2606	1
+USUARIO	2723	1
+USUARIO	2789	1
+USUARIO	2774	1
+USUARIO	2893	1
+USUARIO	2929	1
+USUARIO	2738	1
+USUARIO	3006	1
+USUARIO	2957	1
+USUARIO	2729	1
+USUARIO	2693	1
+USUARIO	2675	1
+USUARIO	2827	1
+USUARIO	2848	1
+USUARIO	2881	1
+USUARIO	2968	1
+USUARIO	2766	1
+USUARIO	2849	1
+USUARIO	2727	1
+USUARIO	2671	1
+USUARIO	2763	1
+USUARIO	2822	1
+USUARIO	2868	1
+USUARIO	2656	1
+USUARIO	2894	1
+USUARIO	2853	1
+USUARIO	2999	1
+USUARIO	2638	1
+USUARIO	2673	1
+USUARIO	2702	1
+USUARIO	2784	1
+USUARIO	2850	1
+USUARIO	2895	1
+USUARIO	2930	1
+USUARIO	2629	1
+USUARIO	2783	1
+USUARIO	2733	1
+USUARIO	2805	1
+USUARIO	2756	1
+USUARIO	2863	1
+USUARIO	2920	1
+USUARIO	2969	1
+USUARIO	2962	1
+USUARIO	2995	1
+USUARIO	2618	1
+USUARIO	2786	1
+USUARIO	2745	1
+USUARIO	2866	1
+USUARIO	2905	1
+USUARIO	2915	1
+USUARIO	2923	1
+USUARIO	3017	1
+USUARIO	2605	1
+USUARIO	2769	1
+USUARIO	2698	1
+USUARIO	2732	1
+USUARIO	2788	1
+USUARIO	2874	1
+USUARIO	2607	1
+USUARIO	2932	1
+USUARIO	2722	1
+USUARIO	2989	1
+USUARIO	2742	1
+USUARIO	2757	1
+USUARIO	2833	1
+USUARIO	2865	1
+USUARIO	2947	1
+USUARIO	2885	1
+USUARIO	2996	1
+USUARIO	2687	1
+USUARIO	2746	1
+USUARIO	2770	1
+USUARIO	2828	1
+USUARIO	2823	1
+USUARIO	2903	1
+USUARIO	2911	1
+USUARIO	2679	1
+USUARIO	2700	1
+USUARIO	2691	1
+USUARIO	2858	1
+USUARIO	2875	1
+USUARIO	2935	1
+USUARIO	2956	1
+USUARIO	2811	1
+USUARIO	2657	1
+USUARIO	2678	1
+USUARIO	2750	1
+USUARIO	2755	1
+USUARIO	2817	1
+USUARIO	2892	1
+USUARIO	2918	1
+USUARIO	2978	1
+USUARIO	2976	1
+USUARIO	3003	1
+USUARIO	2731	1
+USUARIO	2608	1
+USUARIO	2630	1
+USUARIO	2772	1
+USUARIO	2830	1
+USUARIO	2721	1
+USUARIO	2907	1
+USUARIO	2808	1
+USUARIO	2931	1
+USUARIO	2958	1
+USUARIO	2682	1
+USUARIO	2776	1
+USUARIO	2739	1
+USUARIO	2759	1
+USUARIO	2802	1
+USUARIO	2880	1
+USUARIO	2912	1
+USUARIO	2816	1
+USUARIO	2966	1
+USUARIO	2959	1
+USUARIO	2674	1
+USUARIO	2749	1
+USUARIO	2754	1
+USUARIO	2846	1
+USUARIO	2855	1
+USUARIO	2980	1
+USUARIO	2730	1
+USUARIO	2642	1
+USUARIO	2791	1
+USUARIO	2704	1
+USUARIO	2831	1
+USUARIO	2842	1
+USUARIO	2859	1
+USUARIO	2925	1
+USUARIO	2922	1
+USUARIO	2651	1
+USUARIO	2689	1
+USUARIO	2777	1
+USUARIO	2694	1
+USUARIO	2810	1
+USUARIO	2692	1
+USUARIO	2909	1
+USUARIO	2708	1
+USUARIO	2792	1
+USUARIO	3008	1
+USUARIO	2680	1
+USUARIO	2743	1
+USUARIO	2760	1
+USUARIO	2818	1
+USUARIO	2621	1
+USUARIO	2898	1
+USUARIO	2977	1
+USUARIO	2981	1
+USUARIO	2665	1
+Analisis	Detalle	Registros
+REGISTRO_USUARIO_ELEMENTO_29	SI	1590
+REGISTRO_USUARIO_ELEMENTO_29	NO	1311

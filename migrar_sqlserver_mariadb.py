@@ -1,15 +1,19 @@
-import pyodbc
-import pymysql
+import os
+import re
 import sys
 import time
 from decimal import Decimal
 from datetime import datetime, date, time as dtime
 
+import pyodbc
+import pymysql
+
+
 SQLSERVER = {
     "server": "127.0.0.1,14333",
     "database": "minerales_original",
     "user": "sa",
-    "password": "MineralesSQL2026!Aa9",
+    "password": os.environ["Migracion_Minerales_Maria_SA_Pwd"],
 }
 
 MARIADB = {
@@ -17,7 +21,7 @@ MARIADB = {
     "port": 33306,
     "database": "minerales_migracion",
     "user": "root",
-    "password": "MineralesMariaDB2026!Aa9",
+    "password": os.environ["Migracion_Minerales_MariaDB_Root_Pwd"],
 }
 
 BATCH_SIZE = 500
@@ -140,6 +144,136 @@ def convertir_valor(valor):
     return valor
 
 
+def sanitizar_mineralpar_descripcion(texto):
+    """
+    Sanitización universal de contenido HTML heredado en MineralPar.
+
+    No depende de IdMineralPar. Las reglas se aplican exclusivamente
+    cuando el contenido contiene alguno de los patrones heredados
+    identificados durante la limpieza del sistema antiguo.
+
+    La función trabaja sobre el contenido de Descripcion antes de
+    insertarlo en MariaDB.
+    """
+
+    if texto is None or not isinstance(texto, str):
+        return texto
+
+    original = texto
+
+    # ------------------------------------------------------------------
+    # 1. Imágenes/referencias locales del antiguo editor
+    # ------------------------------------------------------------------
+
+    # Referencias file:///C:/... o similares.
+    texto = re.sub(
+        r'<img\b[^>]*\bsrc\s*=\s*["\']file:///[^"\']*["\'][^>]*>',
+        '',
+        texto,
+        flags=re.IGNORECASE,
+    )
+
+    # Recursos del antiguo TinyMCE.
+    texto = re.sub(
+        r'<img\b[^>]*\bsrc\s*=\s*["\'][^"\']*jscript/tiny_mce/[^"\']*["\'][^>]*>',
+        '',
+        texto,
+        flags=re.IGNORECASE,
+    )
+
+    # Imágenes antiguas alojadas en Google/GGPHT.
+    texto = re.sub(
+        r'<img\b[^>]*\bsrc\s*=\s*["\'][^"\']*lh6\.ggpht\.com[^"\']*["\'][^>]*>',
+        '',
+        texto,
+        flags=re.IGNORECASE,
+    )
+
+    # Referencia de imagen histórica blendajpg.
+    texto = re.sub(
+        r'<img\b[^>]*\bsrc\s*=\s*["\'][^"\']*blendajpg[^"\']*["\'][^>]*>',
+        '',
+        texto,
+        flags=re.IGNORECASE,
+    )
+
+    # ------------------------------------------------------------------
+    # 2. Enlaces de la antigua Wiki
+    #
+    # Se elimina solamente el atributo href, conservando el texto y
+    # la etiqueta <a>, para no destruir contenido editorial.
+    # ------------------------------------------------------------------
+
+    texto = re.sub(
+        r'\s+href\s*=\s*["\'](?:/wiki/|\.\./\.\./wiki/)[^"\']*["\']',
+        '',
+        texto,
+        flags=re.IGNORECASE,
+    )
+
+    # ------------------------------------------------------------------
+    # 3. Enlaces al antiguo servidor IP
+    # ------------------------------------------------------------------
+
+    texto = re.sub(
+        r'\s+href\s*=\s*["\']http://82\.223\.210\.121/[^"\']*["\']',
+        '',
+        texto,
+        flags=re.IGNORECASE,
+    )
+
+    # ------------------------------------------------------------------
+    # 4. Enlaces de mineral-s.com
+    # ------------------------------------------------------------------
+
+    texto = re.sub(
+        r'\s+href\s*=\s*["\']https?://(?:www\.)?mineral-s\.com/[^"\']*["\']',
+        '',
+        texto,
+        flags=re.IGNORECASE,
+    )
+
+    # ------------------------------------------------------------------
+    # 5. Contenedor editorial heredado
+    # ------------------------------------------------------------------
+
+    texto = re.sub(
+        r'<div\s+class\s*=\s*["\']ed_verContenido["\']\s*>',
+        '',
+        texto,
+        flags=re.IGNORECASE,
+    )
+
+    # No modificar texto si no ha coincidido ninguna regla.
+    return texto if texto != original else original
+
+
+def sanitizar_fila(tabla, nombres_origen, fila):
+    """
+    Aplica las sanitizaciones específicas de contenido a una fila.
+
+    Actualmente MineralPar.Descripcion es el único campo sometido
+    a sanitización.
+    """
+
+    if tabla != "MineralPar":
+        return fila
+
+    datos = list(fila)
+
+    try:
+        indice = next(
+            i for i, nombre in enumerate(nombres_origen)
+            if nombre.strip().lower() == "descripcion"
+        )
+    except StopIteration:
+        return fila
+
+    datos[indice] = sanitizar_mineralpar_descripcion(datos[indice])
+
+    return tuple(datos)
+
+
 def obtener_tablas_destino(cur):
     cur.execute("""
         SELECT TABLE_NAME
@@ -187,6 +321,7 @@ def migrar_tabla(cur_sql, cur_maria, tabla):
     cur_sql.execute(consulta)
 
     total = 0
+    sanitizados = 0
 
     while True:
         filas = cur_sql.fetchmany(BATCH_SIZE)
@@ -197,15 +332,26 @@ def migrar_tabla(cur_sql, cur_maria, tabla):
         datos = []
 
         for fila in filas:
-            datos.append(
-                tuple(convertir_valor(v) for v in fila)
+            fila_convertida = tuple(
+                convertir_valor(v) for v in fila
             )
+
+            fila_sanitizada = sanitizar_fila(
+                tabla,
+                nombres_origen,
+                fila_convertida,
+            )
+
+            if fila_sanitizada != fila_convertida:
+                sanitizados += 1
+
+            datos.append(fila_sanitizada)
 
         cur_maria.executemany(sentencia, datos)
 
         total += len(datos)
 
-    return total
+    return total, sanitizados
 
 
 def contar_sqlserver(cur, tabla):
@@ -269,12 +415,12 @@ def main():
                 flush=True
             )
 
-            # Limpiar destino para permitir repetir la migración
+            # Limpiar destino para permitir repetir la migración.
             cur_maria.execute(
                 f"DELETE FROM {quote_mysql(tabla)}"
             )
 
-            total = migrar_tabla(
+            total, sanitizados = migrar_tabla(
                 cur_sql,
                 cur_maria,
                 tabla
@@ -305,10 +451,16 @@ def main():
                 )
 
             resultados.append(
-                (tabla, origen_count, destino_count)
+                (tabla, origen_count, destino_count, sanitizados)
             )
 
-            print(f"OK ({destino_count})")
+            if sanitizados:
+                print(
+                    f"OK ({destino_count}) "
+                    f"[sanitizados: {sanitizados}]"
+                )
+            else:
+                print(f"OK ({destino_count})")
 
         print()
         print("Activando comprobación de FK...")
@@ -321,8 +473,11 @@ def main():
         print("=" * 70)
 
         errores = 0
+        total_sanitizados = 0
 
-        for tabla, origen, destino_count in resultados:
+        for tabla, origen, destino_count, sanitizados in resultados:
+
+            total_sanitizados += sanitizados
 
             if origen != destino_count:
                 print(
@@ -334,6 +489,7 @@ def main():
         print()
         print(f"Tablas comprobadas: {len(resultados)}")
         print(f"Errores de registros: {errores}")
+        print(f"Registros sanitizados: {total_sanitizados}")
 
         if errores:
             raise RuntimeError(
@@ -347,6 +503,7 @@ def main():
         print("MIGRACIÓN COMPLETADA")
         print("=" * 70)
         print(f"Tablas migradas: {len(resultados)}")
+        print(f"Registros sanitizados: {total_sanitizados}")
         print(f"Tiempo: {duracion:.1f} segundos")
         print()
         print("RESULTADO: OK")

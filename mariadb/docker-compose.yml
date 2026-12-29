@@ -5,10 +5,10 @@ services:
     restart: unless-stopped
 
     environment:
-      MARIADB_ROOT_PASSWORD: 'MineralesMariaDB2026!Aa9'
+      MARIADB_ROOT_PASSWORD: ${Migracion_Minerales_MariaDB_Root_Pwd:?Falta Migracion_Minerales_MariaDB_Root_Pwd}
       MARIADB_DATABASE: 'minerales_migracion'
       MARIADB_USER: 'minerales'
-      MARIADB_PASSWORD: 'MineralesMariaDB2026!Aa9'
+      MARIADB_PASSWORD: ${Migracion_Minerales_MariaDB_Root_Pwd:?Falta Migracion_Minerales_MariaDB_Root_Pwd}
 
     ports:
       - "33306:3306"

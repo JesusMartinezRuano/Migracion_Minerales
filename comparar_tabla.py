@@ -1,3 +1,4 @@
+import os
 import pyodbc
 import pymysql
 import sys
@@ -8,7 +9,7 @@ SQLSERVER = {
     "server": "127.0.0.1,14333",
     "database": "minerales_original",
     "user": "sa",
-    "password": "MineralesSQL2026!Aa9",
+    "password": os.environ["Migracion_Minerales_Maria_SA_Pwd"],
 }
 
 MARIADB = {
@@ -16,7 +17,7 @@ MARIADB = {
     "port": 33306,
     "database": "minerales_migracion",
     "user": "root",
-    "password": "MineralesMariaDB2026!Aa9",
+    "password": os.environ["Migracion_Minerales_MariaDB_Root_Pwd"],
 }
 
 

@@ -1,0 +1,17 @@
+{
+  "fase": 3,
+  "estado": "cerrada",
+  "titulo": "Reconstrucción funcional del SIC 2.0",
+  "documentos": [
+    "README.md",
+    "01_arquitectura_sic20.md",
+    "02_modelo_datos.md",
+    "03_navegacion.md",
+    "04_filtros.md",
+    "05_multimedia.md",
+    "06_entidades_funcionales.md",
+    "07_procedimiento_nueva_migracion.md",
+    "08_criterios_wordpress.md",
+    "09_validacion_fase3.md"
+  ]
+}

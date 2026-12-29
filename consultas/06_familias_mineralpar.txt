@@ -1,0 +1,149 @@
+Familia	Registros	Usuarios	Lugares
+PROCEDENCIA: [VACIA]	1333	173	140
+PROCEDENCIA: Museo	664	1	65
+PROCEDENCIA: ETSIM - Colección Alajarín	184	1	111
+PROCEDENCIA: Particular	66	51	47
+PROCEDENCIA: Se encuentra en la SALA CENTRAL vitrina nº 17	49	1	45
+PROCEDENCIA: Se encuentra en la SALA CENTRAL vitrina nº 13	44	1	35
+PROCEDENCIA: Se encuentra en la SALA CENTRAL vitrina nº 18	43	1	38
+PROCEDENCIA: Se encuentra en la SALA CENTRAL vitrina nº 08	41	1	37
+PROCEDENCIA: Se encuentra en la SALA CENTRAL vitrina nº 11	41	1	37
+PROCEDENCIA: Se encuentra en la SALA CENTRAL vitrina nº 07	40	1	35
+PROCEDENCIA: Se encuentra en la SALA CENTRAL vitrina nº 09	40	1	29
+PROCEDENCIA: Se encuentra en la SALA CENTRAL vitrina nº 14	39	1	20
+PROCEDENCIA: Se encuentra en la SALA CENTRAL vitrina nº 10	36	1	26
+PROCEDENCIA: Se encuentra en la SALA CENTRAL vitrina nº 12	36	1	34
+PROCEDENCIA: Se encuentra en la SALA CENTRAL vitrina nº 15	33	1	30
+PROCEDENCIA: Se encuentra en la SALA CENTRAL vitrina nº 16	27	1	15
+PROCEDENCIA: Personal	16	9	14
+PROCEDENCIA: Coleccion propia	9	5	6
+PROCEDENCIA: Colección privada	8	5	5
+PROCEDENCIA: Colección particular	7	6	7
+PROCEDENCIA: Propietario de la foto	5	1	2
+PROCEDENCIA: Jacobo Couceiro Molina	4	3	3
+PROCEDENCIA: yo	3	3	3
+PROCEDENCIA: Propio	3	2	3
+PROCEDENCIA: Colección Susana de Andrés	3	1	3
+PROCEDENCIA: internet	3	3	3
+PROCEDENCIA: Privada	3	2	3
+PROCEDENCIA: E.T.S.I. Minas	3	3	3
+PROCEDENCIA: Propia	3	3	3
+PROCEDENCIA: Google	3	2	1
+PROCEDENCIA: privado	2	1	2
+PROCEDENCIA: Wikipedia	2	2	2
+PROCEDENCIA: Elena García Ramos	2	1	1
+PROCEDENCIA: ETSI Minas	2	2	2
+PROCEDENCIA: Colección personal	2	2	2
+PROCEDENCIA: Tomás Rubio	2	1	1
+PROCEDENCIA: Yo mismo	2	1	2
+PROCEDENCIA: región de murcia digital(pagina web)	2	1	1
+PROCEDENCIA: Colección de minerales	2	2	2
+PROCEDENCIA: foto  personal	2	1	1
+PROCEDENCIA: Museo Geominero	2	2	2
+PROCEDENCIA: Cristina Matilla	2	1	2
+PROCEDENCIA: David González González	2	1	1
+PROCEDENCIA: Tienda Arte Mineral	1	1	1
+PROCEDENCIA: http://www.mineral-s.com/olivino.html	1	1	1
+PROCEDENCIA: Diego Esteban S.A.	1	1	1
+PROCEDENCIA: Toledo, España	1	1	1
+PROCEDENCIA: Particulr	1	1	1
+PROCEDENCIA: Internet - Wikipedia	1	1	1
+PROCEDENCIA: E.T.S.I MINAS	1	1	1
+PROCEDENCIA: Tomás Rubio Jurado	1	1	1
+PROCEDENCIA: Pertenece a la colección Iberdrola, Museo D. Felipe de Borbon y Grecia	1	1	1
+PROCEDENCIA: E.T.S.I. de MONTES - U.P.M.	1	1	1
+PROCEDENCIA: """"	1	1	1
+PROCEDENCIA: Universidad Politecnica de Minas	1	1	1
+PROCEDENCIA: Jorge Garcia Recio	1	1	1
+PROCEDENCIA: el mineral procede de Mieres(Asturias)	1	1	1
+PROCEDENCIA: Álvaro Martín Jiménez	1	1	1
+PROCEDENCIA: Propiedad particular.	1	1	1
+PROCEDENCIA: Jorge Lobera Martínez	1	1	1
+PROCEDENCIA: Andrea Martinez Rodriguez	1	1	1
+PROCEDENCIA: L.I.T.I.	1	1	1
+PROCEDENCIA: ESCUELA DE MINAS	1	1	1
+PROCEDENCIA: Cámara digital	1	1	1
+PROCEDENCIA: Yo mismo.	1	1	1
+PROCEDENCIA: Rocío Orueta	1	1	1
+PROCEDENCIA: Laura del Valle Vallejo	1	1	1
+PROCEDENCIA: Esificio M1 ETSI Minas	1	1	1
+PROCEDENCIA: Colección Alajarín	1	1	1
+PROCEDENCIA: Santiago Fernández Valero	1	1	1
+PROCEDENCIA: Manuel Díaz González	1	1	1
+PROCEDENCIA: Colección Paco Mayor	1	1	1
+PROCEDENCIA: maria sanchez	1	1	1
+PROCEDENCIA: ETSIM - Alejandro Fariza	1	1	1
+PROCEDENCIA: Se encuentra en la SALA CENTRAL vitrina nº 09\n	1	1	1
+PROCEDENCIA: Mi casa	1	1	1
+PROCEDENCIA: Fernando Jesús Martínez Redondo	1	1	1
+PROCEDENCIA: Colección personal de Graciano Tornero Mínguez	1	1	1
+PROCEDENCIA: Fotografía realizada a partir de una muestra obtenida en el laboratorio de Quimica I	1	1	1
+PROCEDENCIA: Museo Don Felipe de Borbón y Grecia	1	1	1
+PROCEDENCIA: Fuente propia.	1	1	1
+PROCEDENCIA: Colección privada de Diego Toledano	1	1	1
+PROCEDENCIA: Museo Facultad de minas (madrid)	1	1	1
+PROCEDENCIA: Gabriel Pedroche Sánchez	1	1	1
+PROCEDENCIA: museo geominero de madrid	1	1	1
+PROCEDENCIA: Google Imágenes	1	1	1
+PROCEDENCIA: DANIEL DURAN PEREZ	1	1	1
+PROCEDENCIA: Musero geominero	1	1	1
+PROCEDENCIA: Hector S.A	1	1	1
+PROCEDENCIA: Diego Encinas Arnanz	1	1	1
+PROCEDENCIA: Toledo	1	1	1
+PROCEDENCIA: Particular.	1	1	1
+PROCEDENCIA: Diego Tomás Vacas García	1	1	1
+PROCEDENCIA: Internet Wikipedia	1	1	1
+PROCEDENCIA: E.T.S.I. de Minas de la Universidad Politécnica de Madrid	1	1	1
+PROCEDENCIA: Una explanada	1	1	1
+PROCEDENCIA: Jacobo Lansac Nieto	1	1	1
+PROCEDENCIA: Usuario	1	1	1
+PROCEDENCIA: Jorge Lobera	1	1	1
+PROCEDENCIA: El ordenador.	1	1	1
+PROCEDENCIA: Ana Carmen Galán Arquiaga	1	1	1
+PROCEDENCIA: www.diorita.es/img/secciones/piedras/jaspe2.jpg	1	1	1
+PROCEDENCIA: Jose Manuel Frias Mateo	1	1	1
+PROCEDENCIA: Escuela de guerra del ejercito de tierra en España	1	1	1
+PROCEDENCIA: Camara	1	1	1
+PROCEDENCIA: La foto se realizo en mi casa.	1	1	1
+PROCEDENCIA: Escuela Técnica Superior de Ingenieros de Minas	1	1	1
+PROCEDENCIA: Christian Losada Molina	1	1	1
+PROCEDENCIA: Samuel Madrigal Caballo	1	1	1
+PROCEDENCIA: LITI (Laboratorio de Innovación en Tecnologías de la Información)	1	1	1
+PROCEDENCIA: Estudiante E.T.S.I Minas UPM	1	1	1
+PROCEDENCIA: Santos Alonso Guzmán	1	1	1
+PROCEDENCIA: Manuel Ramírez Resino	1	1	1
+PROCEDENCIA: ETSI Minas (Madrid)	1	1	1
+PROCEDENCIA: Marta Ruiz Zapatero	1	1	1
+PROCEDENCIA: colección personal de Diego Sanz Martín	1	1	1
+PROCEDENCIA: Miguel Cabrerizo González	1	1	1
+PROCEDENCIA: Coleccion prevada	1	1	1
+PROCEDENCIA: Museo de Minas de Madrid	1	1	1
+PROCEDENCIA: Fuente propia	1	1	1
+PROCEDENCIA: Colección Privada Andreotti	1	1	1
+PROCEDENCIA: Museo Escuela de Ingenieros de Minas (madrid)	1	1	1
+PROCEDENCIA: Gabriel Hurtado González	1	1	1
+PROCEDENCIA: Museo Minas Madrid	1	1	1
+PROCEDENCIA: Granada, España	1	1	1
+PROCEDENCIA: Sierra de Madrid. Localidad: Bustarviejo	1	1	1
+PROCEDENCIA: Pablo Gnirss Martínez (Particular)	1	1	1
+PROCEDENCIA: http://amplacionbg443.blogspot.com/2009/11/trabajo-sobre-el-azufre.html	1	1	1
+PROCEDENCIA: Diego Esteban de Ramón S.A.	1	1	1
+Familia	Registros
+CON SICRESUMEN	1482
+SIN SICRESUMEN	1419
+Familia	Registros
+CON LUGAR	1694
+SIN LUGAR	1207
+Familia	Registros
+SIN AUTOR	2258
+CON AUTOR	643
+Familia	Registros
+ELEMENTO 29 - FOTO MINERALES	1590
+SIN ELEMENTO 29	1311
+Familia	Registros
+OTROS	2473
+MUNICIPIOS DONDE SE ENCUENTRA	152
+ACTIVIDAD/EVENTO	129
+COLECCION ALAJARIN	101
+MINA	41
+PRUEBA/BORRADO	5

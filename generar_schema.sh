@@ -23,7 +23,7 @@ echo "Generando 02_create_tables.sql..."
 docker exec sqlserver-minerales /opt/mssql-tools18/bin/sqlcmd \
 -S localhost \
 -U sa \
--P 'MineralesSQL2026!Aa9' \
+-P "${Migracion_Minerales_Maria_SA_Pwd:?Falta Migracion_Minerales_Maria_SA_Pwd}" \
 -C \
 -d minerales_original \
 -Q "
