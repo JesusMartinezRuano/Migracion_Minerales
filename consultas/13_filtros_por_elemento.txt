@@ -1,0 +1,14 @@
+1	Usuarios	1181	5	599	916	2318
+3	Recursos didácticos	116	14	63	999	1072
+13	Foro	4	3	4	88	616
+15	Avisos	3	2	3	531	534
+24	Tareas	8	6	5	16	21
+26	Contenido Web	2696	331	1195	36	1390
+27	Eventos	71	8	58	5	91
+28	Minerales	3857	693	152	2	153
+29	Foto minerales	13477	821	1432	1	2947
+30	Crónica	16	11	4	9	12
+33	Foto de la crónica	4	3	2	3	4
+34	Enlaces	341	183	341	1	355
+35	Escenarios	11	11	2	5	6
+37	Zonas	12	11	12	26	37

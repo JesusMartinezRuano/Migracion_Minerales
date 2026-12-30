@@ -1,0 +1,1144 @@
+585	TIPO DE USUARIO	6321	0	NULL	[NODO]	NULL	477	Socio	1	4	2	26:Contenido Web | 30:Crónica
+585	TIPO DE USUARIO	6322	0	NULL	[NODO]	NULL	478	Simpatizante	2	5	2	26:Contenido Web | 30:Crónica
+586	TIPO DE ORGANIZACIÓN	6650	0	NULL	[NODO]	NULL	536	Municipios	1	16	2	26:Contenido Web | 29:Foto minerales
+586	TIPO DE ORGANIZACIÓN	6727	0	NULL	[NODO]	NULL	561	Eventos	2	7	1	26:Contenido Web
+586	TIPO DE ORGANIZACIÓN	6728	0	NULL	[NODO]	NULL	562	Asociaciones	3	14	2	26:Contenido Web | 30:Crónica
+586	TIPO DE ORGANIZACIÓN	6732	0	NULL	[NODO]	NULL	566	Colegios Profesionales	4	0	0	NULL
+586	TIPO DE ORGANIZACIÓN	6733	0	NULL	[NODO]	NULL	567	Centros Educativos	5	1	1	26:Contenido Web
+586	TIPO DE ORGANIZACIÓN	8239	0	NULL	[NODO]	NULL	1583	Museos y Colecciones	6	6	1	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6326	0	NULL	[NODO]	NULL	482	Cronicas	1	43	2	26:Contenido Web | 30:Crónica
+588	TIPO DE INFORMACIÓN	6468	0	NULL	[NODO]	NULL	492	Entrevistas	3	0	0	NULL
+588	TIPO DE INFORMACIÓN	6469	0	NULL	[NODO]	NULL	493	Homenajes	4	0	0	NULL
+588	TIPO DE INFORMACIÓN	6470	0	NULL	[NODO]	NULL	494	Enlaces de Interés	5	7	1	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6577	0	NULL	[NODO]	NULL	524	Revistas	6	3	1	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6578	0	NULL	[NODO]	NULL	525	Artículos	7	0	0	NULL
+588	TIPO DE INFORMACIÓN	6672	0	NULL	[NODO]	NULL	540	Artículos	8	1	1	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6683	0	NULL	[NODO]	NULL	543	Usos de los minerales	9	2	1	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6700	0	NULL	[NODO]	NULL	546	Historia	10	19	1	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6701	0	NULL	[NODO]	NULL	547	Mapas	11	5	1	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6735	0	NULL	[NODO]	NULL	568	Boletín	12	0	0	NULL
+588	TIPO DE INFORMACIÓN	6736	0	NULL	[NODO]	NULL	569	Croquis	13	3	1	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6737	0	NULL	[NODO]	NULL	570	Reportaje	14	12	2	26:Contenido Web | 29:Foto minerales
+588	TIPO DE INFORMACIÓN	6738	0	NULL	[NODO]	NULL	571	Vídeos	15	2	1	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6739	0	NULL	[NODO]	NULL	572	Manuales	16	0	0	NULL
+588	TIPO DE INFORMACIÓN	6740	0	NULL	[NODO]	NULL	573	Galerías Fotográficas	17	78	2	26:Contenido Web | 29:Foto minerales
+588	TIPO DE INFORMACIÓN	6751	0	NULL	[NODO]	NULL	580	Minas	18	13	1	26:Contenido Web
+588	TIPO DE INFORMACIÓN	7248	0	NULL	[NODO]	NULL	714	Servicios	19	6	1	26:Contenido Web
+588	TIPO DE INFORMACIÓN	8417	0	NULL	[NODO]	NULL	1690	Estudio	20	1	1	26:Contenido Web
+589	SECCIONES ANTIGUAS	6330	0	NULL	[NODO]	NULL	484	Principal	1	15	2	26:Contenido Web | 27:Eventos
+589	SECCIONES ANTIGUAS	6516	0	NULL	[NODO]	NULL	503	Portada	2	5	1	26:Contenido Web
+589	SECCIONES ANTIGUAS	6517	0	NULL	[NODO]	NULL	504	Programa	3	18	2	3:Recursos didácticos | 26:Contenido Web
+589	SECCIONES ANTIGUAS	6652	0	NULL	[NODO]	NULL	537	Galería de fotos	4	17	2	26:Contenido Web | 29:Foto minerales
+589	SECCIONES ANTIGUAS	6894	0	NULL	[NODO]	NULL	594	sección principal	5	19	2	3:Recursos didácticos | 26:Contenido Web
+589	SECCIONES ANTIGUAS	6895	0	NULL	[NODO]	NULL	595	Sección segundo nivel	6	23	2	3:Recursos didácticos | 26:Contenido Web
+589	SECCIONES ANTIGUAS	6896	0	NULL	[NODO]	NULL	596	Sección tercer nivel	7	15	2	3:Recursos didácticos | 26:Contenido Web
+589	SECCIONES ANTIGUAS	6994	0	NULL	[NODO]	NULL	695	Turismo Activo	8	6	1	26:Contenido Web
+589	SECCIONES ANTIGUAS	7281	0	NULL	[NODO]	NULL	717	Próximas actividades	9	4	2	3:Recursos didácticos | 26:Contenido Web
+589	SECCIONES ANTIGUAS	7284	0	NULL	[NODO]	NULL	718	Colecciones Mineras	10	6	1	26:Contenido Web
+589	SECCIONES ANTIGUAS	7286	0	NULL	[NODO]	NULL	720	Noticias Hiendelaencina	11	6	1	26:Contenido Web
+589	SECCIONES ANTIGUAS	7287	0	NULL	[NODO]	NULL	721	Noticias Navasfrias	12	16	1	26:Contenido Web
+589	SECCIONES ANTIGUAS	7291	0	NULL	[NODO]	NULL	722	Portada INICIO	13	0	0	NULL
+589	SECCIONES ANTIGUAS	7292	0	NULL	[NODO]	NULL	723	Sección Segundo Nivel INICIO	14	2	1	26:Contenido Web
+589	SECCIONES ANTIGUAS	7293	0	NULL	[NODO]	NULL	724	Sección tercer nivel INICIO	15	2	1	26:Contenido Web
+589	SECCIONES ANTIGUAS	7550	0	NULL	[NODO]	NULL	967	Noticias Bustarviejo	16	2	2	26:Contenido Web | 29:Foto minerales
+589	SECCIONES ANTIGUAS	7582	0	NULL	[NODO]	NULL	1030	Noticias INICIO	17	3	1	26:Contenido Web
+589	SECCIONES ANTIGUAS	8382	0	NULL	[NODO]	NULL	1604	Últimas Aportaciones	18	6	2	26:Contenido Web | 30:Crónica
+590	EVENTOS	6332	0	NULL	[NODO]	NULL	486	Jornadas	1	8	1	26:Contenido Web
+590	EVENTOS	6471	0	NULL	[NODO]	NULL	495	Conferencias	2	8	1	26:Contenido Web
+590	EVENTOS	6472	0	NULL	[NODO]	NULL	496	Visitas	3	5	2	26:Contenido Web | 27:Eventos
+590	EVENTOS	6473	0	NULL	[NODO]	NULL	497	Excursiones	4	16	2	26:Contenido Web | 30:Crónica
+590	EVENTOS	6474	0	NULL	[NODO]	NULL	498	Homenajes	5	0	0	NULL
+590	EVENTOS	6533	0	NULL	[NODO]	NULL	506	Talleres	6	65	3	3:Recursos didácticos | 26:Contenido Web | 27:Eventos
+590	EVENTOS	6534	0	NULL	[NODO]	NULL	507	Homenajes	7	0	0	NULL
+590	EVENTOS	6536	0	NULL	[NODO]	NULL	508	Concurso	8	1	1	26:Contenido Web
+590	EVENTOS	6574	0	NULL	[NODO]	NULL	521	Talleres	9	3	1	27:Eventos
+590	EVENTOS	6575	0	NULL	[NODO]	NULL	522	Excursiones	10	21	2	26:Contenido Web | 27:Eventos
+590	EVENTOS	6576	0	NULL	[NODO]	NULL	523	Visitas	11	5	2	26:Contenido Web | 27:Eventos
+590	EVENTOS	6608	0	NULL	[NODO]	NULL	528	Próximas Excursiones	12	1	1	26:Contenido Web
+590	EVENTOS	6741	0	NULL	[NODO]	NULL	574	Ferias	13	1	1	3:Recursos didácticos
+590	EVENTOS	6742	0	NULL	[NODO]	NULL	575	Exposiciones	14	1	1	26:Contenido Web
+590	EVENTOS	6818	0	NULL	[NODO]	NULL	584	Exposiciones	15	4	1	26:Contenido Web
+590	EVENTOS	6820	0	NULL	[NODO]	NULL	585	Actividades	16	1	1	26:Contenido Web
+590	EVENTOS	6863	0	NULL	[NODO]	NULL	592	Eventos de Evenweb	17	18	2	3:Recursos didácticos | 26:Contenido Web
+590	EVENTOS	8842	0	NULL	[NODO]	NULL	1720	Visitas de Colegios	18	0	0	NULL
+590	EVENTOS	8860	0	NULL	[NODO]	NULL	1736	Presentación Municipios	19	4	1	26:Contenido Web
+591	ENTIDADES	6457	0	NULL	[NODO]	NULL	488	Asociaciones	1	25	3	3:Recursos didácticos | 26:Contenido Web | 30:Crónica
+591	ENTIDADES	6463	0	NULL	[NODO]	NULL	489	Museos	2	32	2	3:Recursos didácticos | 29:Foto minerales
+591	ENTIDADES	6466	0	NULL	[NODO]	NULL	491	Institutos	3	3	2	3:Recursos didácticos | 26:Contenido Web
+591	ENTIDADES	6478	0	NULL	[NODO]	NULL	502	Vendedores marzo 2009	4	24	1	26:Contenido Web
+591	ENTIDADES	6686	0	NULL	[NODO]	NULL	544	Expositores	5	44	1	26:Contenido Web
+591	ENTIDADES	8843	0	NULL	[NODO]	NULL	1721	Mineral 2.0	6	9	1	26:Contenido Web
+591	ENTIDADES	8844	0	NULL	[NODO]	NULL	1722	Cristales Virtuales 3.0	7	7	1	26:Contenido Web
+591	ENTIDADES	8845	0	NULL	[NODO]	NULL	1723	Museo de Minas	8	10	1	26:Contenido Web
+597	menu expominerales	9088	6826	26	Contenido Web	93	1779	Exposición de Meteoritos	1	1	1	29:Foto minerales
+597	menu expominerales	8909	8897	26	Contenido Web	1081	1750	EL MISTERIO DE LOS CRISTALES GIGANTES	1	7	1	29:Foto minerales
+599	menú asociaciones	6654	0	NULL	[NODO]	NULL	523	Visitas	3	5	2	26:Contenido Web | 27:Eventos
+599	menú asociaciones	6653	0	NULL	[NODO]	NULL	537	Galería de fotos	5	17	2	26:Contenido Web | 29:Foto minerales
+599	menú asociaciones	6597	6586	26	Contenido Web	224	482	Cronicas	2	43	2	26:Contenido Web | 30:Crónica
+599	menú asociaciones	6603	6586	26	Contenido Web	224	525	Artículos	3	0	0	NULL
+599	menú asociaciones	6664	6603	2	Filtros	525	539	Los Minerales en la naturaleza	1	1	1	26:Contenido Web
+599	menú asociaciones	8421	8419	0	[NODO]	0	522	Excursiones	1	21	2	26:Contenido Web | 27:Eventos
+600	Repercusión en los medios	6559	0	NULL	[NODO]	NULL	511	Repercusión	1	55	1	26:Contenido Web
+600	Repercusión en los medios	8846	0	NULL	[NODO]	NULL	1724	Prensa Escrita	2	0	0	NULL
+600	Repercusión en los medios	8847	0	NULL	[NODO]	NULL	1725	Radio	3	0	0	NULL
+600	Repercusión en los medios	8848	0	NULL	[NODO]	NULL	1726	TV	4	0	0	NULL
+600	Repercusión en los medios	8849	0	NULL	[NODO]	NULL	1727	Medios Digitales	5	0	0	NULL
+601	PARTICIPANTES	6567	0	NULL	[NODO]	NULL	517	Colegios	4	0	0	NULL
+602	REVISTAS	6599	0	NULL	[NODO]	NULL	526	Azogue	1	3	1	26:Contenido Web
+602	REVISTAS	6600	0	NULL	[NODO]	NULL	527	Bocamina	2	0	0	NULL
+602	REVISTAS	6663	0	NULL	[NODO]	NULL	539	Los Minerales en la naturaleza	3	1	1	26:Contenido Web
+604	ACCIÓN	6640	0	NULL	[NODO]	NULL	535	Error	1	2	1	26:Contenido Web
+604	ACCIÓN	6641	0	NULL	[NODO]	NULL	529	Tareas	2	6	2	24:Tareas | 26:Contenido Web
+605	ESTADO	6642	0	NULL	[NODO]	NULL	533	Pendiente	1	12	1	26:Contenido Web
+605	ESTADO	6643	0	NULL	[NODO]	NULL	534	Finalizado	2	11	1	26:Contenido Web
+606	Documenos Internos	6655	0	NULL	[NODO]	NULL	538	Protocolo	1	10	1	26:Contenido Web
+608	menú	6689	0	NULL	[NODO]	NULL	544	Expositores	1	44	1	26:Contenido Web
+609	MUNICIPIOS ASOCIADOS	7242	0	NULL	[NODO]	NULL	712	Burguillos del Cerro	1	35	2	26:Contenido Web | 29:Foto minerales
+609	MUNICIPIOS ASOCIADOS	6725	0	NULL	[NODO]	NULL	559	Bustarviejo	2	149	2	26:Contenido Web | 29:Foto minerales
+609	MUNICIPIOS ASOCIADOS	7241	0	NULL	[NODO]	NULL	713	El Cabaco	3	0	0	NULL
+609	MUNICIPIOS ASOCIADOS	6699	0	NULL	[NODO]	NULL	545	Hiendelaencina	4	73	2	26:Contenido Web | 29:Foto minerales
+609	MUNICIPIOS ASOCIADOS	7244	0	NULL	[NODO]	NULL	710	La Nava de Jadraque	5	0	0	NULL
+609	MUNICIPIOS ASOCIADOS	6726	0	NULL	[NODO]	NULL	560	Navasfrías	6	147	2	26:Contenido Web | 29:Foto minerales
+609	MUNICIPIOS ASOCIADOS	7243	0	NULL	[NODO]	NULL	711	Minglanilla	7	1	1	26:Contenido Web
+609	MUNICIPIOS ASOCIADOS	7257	0	NULL	[NODO]	NULL	716	Inicio	8	15	1	26:Contenido Web
+609	MUNICIPIOS ASOCIADOS	8925	0	NULL	[NODO]	NULL	1760	Osa de la Vega	9	41	2	26:Contenido Web | 29:Foto minerales
+611	COMISIONES	6706	0	NULL	[NODO]	NULL	551	Vocalía Excursiones	1	15	4	13:Foro | 15:Avisos | 24:Tareas | 26:Contenido Web
+611	COMISIONES	6713	0	NULL	[NODO]	NULL	555	Mineral 2.0	2	1	1	13:Foro
+611	COMISIONES	6714	0	NULL	[NODO]	NULL	556	Vocalía Económica	3	1	1	13:Foro
+611	COMISIONES	8287	0	NULL	[NODO]	NULL	1586	Vocalía de Socios	4	1	1	26:Contenido Web
+611	COMISIONES	8288	0	NULL	[NODO]	NULL	1588	Vocalía Captación	5	1	1	26:Contenido Web
+611	COMISIONES	8289	0	NULL	[NODO]	NULL	1589	Vocalía Comunicación	6	1	1	26:Contenido Web
+611	COMISIONES	8290	0	NULL	[NODO]	NULL	1590	Vocalía Organización y Relaciones Institucionales	7	1	1	26:Contenido Web
+614	ESTADO	6708	0	NULL	[NODO]	NULL	552	Propuesta	1	2	2	15:Avisos | 26:Contenido Web
+614	ESTADO	6710	0	NULL	[NODO]	NULL	553	Aprobado Comisión	2	0	0	NULL
+614	ESTADO	6709	0	NULL	[NODO]	NULL	554	Aprobado Junta	3	3	2	24:Tareas | 26:Contenido Web
+617	JUNTA DIRECTIVA	8301	8300	0	[NODO]	0	581	Acta	1	4	2	24:Tareas | 26:Contenido Web
+619	ASOCIACIONES PARTICIPANTES	6721	0	NULL	[NODO]	NULL	479	GMM	1	27	2	26:Contenido Web | 27:Eventos
+620	EVENTOS ASOCIADOS	6723	0	NULL	[NODO]	NULL	557	Expominerales	1	9	1	26:Contenido Web
+620	EVENTOS ASOCIADOS	6724	0	NULL	[NODO]	NULL	558	Exponatura	2	0	0	NULL
+621	REFERENCIA HISTÓRICA	6730	0	NULL	[NODO]	NULL	564	Minera	2	11	1	26:Contenido Web
+623	TIPO DE DOCUMENTO	6773	0	NULL	[NODO]	NULL	581	Acta	1	4	2	24:Tareas | 26:Contenido Web
+623	TIPO DE DOCUMENTO	6776	0	NULL	[NODO]	NULL	582	fotografía	2	1	1	26:Contenido Web
+623	TIPO DE DOCUMENTO	8306	0	NULL	[NODO]	NULL	1596	Comunicados	3	1	1	26:Contenido Web
+625	EXPOMINERALES MARZO 2009	6834	0	NULL	[NODO]	NULL	586	Programa	1	1	1	26:Contenido Web
+625	EXPOMINERALES MARZO 2009	6835	0	NULL	[NODO]	NULL	587	Total de Actividades	2	10	1	26:Contenido Web
+625	EXPOMINERALES MARZO 2009	6836	0	NULL	[NODO]	NULL	588	Talleres Marzo 2009	3	6	1	26:Contenido Web
+625	EXPOMINERALES MARZO 2009	6837	0	NULL	[NODO]	NULL	589	Visitas Marzo 2009	4	4	1	26:Contenido Web
+625	EXPOMINERALES MARZO 2009	6838	0	NULL	[NODO]	NULL	590	Conferencias Marzo 2009	5	0	0	NULL
+625	EXPOMINERALES MARZO 2009	6841	0	NULL	[NODO]	NULL	591	Aviso Inscrpciones 2009	6	1	1	26:Contenido Web
+626	Nombre del mineral	7294	0	NULL	[NODO]	NULL	726	ACANTITA	1	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7295	0	NULL	[NODO]	NULL	727	ACTINOLITA	2	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7296	0	NULL	[NODO]	NULL	728	ANATASA	3	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7297	0	NULL	[NODO]	NULL	729	ANDALUCITA	4	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7298	0	NULL	[NODO]	NULL	730	ANGLESITA	5	7	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7299	0	NULL	[NODO]	NULL	731	ANHIDRITA	6	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7300	0	NULL	[NODO]	NULL	732	ANKERITA	7	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7302	0	NULL	[NODO]	NULL	734	ANTIMONITA o ESTIBINA	9	4	3	26:Contenido Web | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7303	0	NULL	[NODO]	NULL	735	APATITO	10	12	5	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7304	0	NULL	[NODO]	NULL	736	APOFILITA	11	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7305	0	NULL	[NODO]	NULL	737	ARAGONITO	12	26	5	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7306	0	NULL	[NODO]	NULL	738	ARSÉNICO	13	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7307	0	NULL	[NODO]	NULL	739	ARSENOPIRITA	14	9	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7308	0	NULL	[NODO]	NULL	740	ATACAMITA	15	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7309	0	NULL	[NODO]	NULL	741	AUGITA	16	3	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7310	0	NULL	[NODO]	NULL	742	AURICALCITA	17	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7311	0	NULL	[NODO]	NULL	743	AUTUNITA	18	5	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7312	0	NULL	[NODO]	NULL	744	AZUFRE	19	14	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7313	0	NULL	[NODO]	NULL	745	AZURITA	20	19	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7314	0	NULL	[NODO]	NULL	746	BARITA o BARITINA	21	17	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7315	0	NULL	[NODO]	NULL	747	MALAQUITA	22	20	5	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7317	0	NULL	[NODO]	NULL	749	BERILO	24	11	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7318	0	NULL	[NODO]	NULL	750	BIOTITA	25	10	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7319	0	NULL	[NODO]	NULL	751	BISMUTO	26	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7320	0	NULL	[NODO]	NULL	752	BLENDA o ESFARELITA	27	28	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7324	0	NULL	[NODO]	NULL	756	BÓRAX	29	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7325	0	NULL	[NODO]	NULL	757	BORNITA	30	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7326	0	NULL	[NODO]	NULL	758	BOURNONITA	31	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7327	0	NULL	[NODO]	NULL	759	CALCANTITA	32	8	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7328	0	NULL	[NODO]	NULL	760	CALCITA	33	53	5	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7330	0	NULL	[NODO]	NULL	762	CALCOPIRITA	35	14	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7331	0	NULL	[NODO]	NULL	763	CALCOSINA o CALCOCITA	36	8	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7332	0	NULL	[NODO]	NULL	764	CAOLINITA	37	7	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7333	0	NULL	[NODO]	NULL	765	CARNALITA	38	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7334	0	NULL	[NODO]	NULL	766	CASITERITA	39	15	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7335	0	NULL	[NODO]	NULL	767	CELESTINA	40	10	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7336	0	NULL	[NODO]	NULL	768	CERUSITA	41	12	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7337	0	NULL	[NODO]	NULL	769	CERVANTITA	42	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7338	0	NULL	[NODO]	NULL	770	CHABACITA	43	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7339	0	NULL	[NODO]	NULL	771	CHAROITA	44	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7340	0	NULL	[NODO]	NULL	772	CIANITA o DISTENA	45	7	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7341	0	NULL	[NODO]	NULL	773	CINABRIO	46	15	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7342	0	NULL	[NODO]	NULL	774	CIRCÓN	47	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7343	0	NULL	[NODO]	NULL	775	CLINOCLORO	48	4	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7345	0	NULL	[NODO]	NULL	777	CLORITA	50	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7346	0	NULL	[NODO]	NULL	778	COBALTITA	51	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7347	0	NULL	[NODO]	NULL	779	COBRE	52	20	5	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7348	0	NULL	[NODO]	NULL	780	COLEMANITA	53	4	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7350	0	NULL	[NODO]	NULL	782	CORDIERITA	55	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7351	0	NULL	[NODO]	NULL	783	CORINDÓN	56	9	4	28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7352	0	NULL	[NODO]	NULL	784	COVELLINA	57	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7353	0	NULL	[NODO]	NULL	785	CRISOBERILO	58	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7354	0	NULL	[NODO]	NULL	786	CRISOCOLA	59	7	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7355	0	NULL	[NODO]	NULL	787	CROCOITA	60	8	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7356	0	NULL	[NODO]	NULL	788	CROMITA	61	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7357	0	NULL	[NODO]	NULL	789	CUARZO	62	87	6	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios | 37:Zonas
+626	Nombre del mineral	7358	0	NULL	[NODO]	NULL	790	CUMMINGTONITA	63	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7359	0	NULL	[NODO]	NULL	791	CUPRITA	64	6	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7360	0	NULL	[NODO]	NULL	792	DANBURITA	65	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7361	0	NULL	[NODO]	NULL	793	DATOLITA	66	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7362	0	NULL	[NODO]	NULL	794	DIAMANTE	67	6	4	28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7363	0	NULL	[NODO]	NULL	795	DIOPSIDO	68	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7364	0	NULL	[NODO]	NULL	796	DIOPTASA	69	10	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7366	0	NULL	[NODO]	NULL	798	DOLOMITA	71	10	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7367	0	NULL	[NODO]	NULL	799	DRAVITA	72	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7369	0	NULL	[NODO]	NULL	801	ENARGITA	74	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7370	0	NULL	[NODO]	NULL	802	ENSTATITA	75	4	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7371	0	NULL	[NODO]	NULL	803	EPIDOTA	76	7	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7372	0	NULL	[NODO]	NULL	804	EPSOMITA	77	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7373	0	NULL	[NODO]	NULL	805	ERITRINA	78	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7375	0	NULL	[NODO]	NULL	807	ESFEROCOBALTITA	79	5	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7376	0	NULL	[NODO]	NULL	808	ESPINELA	80	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7377	0	NULL	[NODO]	NULL	809	ESPODUMENA	81	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7378	0	NULL	[NODO]	NULL	810	ESTAUROLITA	82	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7380	0	NULL	[NODO]	NULL	812	ESTILBITA	84	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7381	0	NULL	[NODO]	NULL	813	FENAQUITA	85	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7382	0	NULL	[NODO]	NULL	814	FERBERITA	86	4	2	26:Contenido Web | 29:Foto minerales
+626	Nombre del mineral	7383	0	NULL	[NODO]	NULL	815	FLOGOPITA	87	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7384	0	NULL	[NODO]	NULL	816	FLUORITA	88	45	6	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios | 37:Zonas
+626	Nombre del mineral	7385	0	NULL	[NODO]	NULL	817	FRANKLINITA	89	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7386	0	NULL	[NODO]	NULL	818	FREIESLEBENITA	90	12	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7387	0	NULL	[NODO]	NULL	819	GALENA	91	30	5	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7388	0	NULL	[NODO]	NULL	820	GIGANTOLITA	92	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7389	0	NULL	[NODO]	NULL	821	GLAUBERITA	93	6	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7390	0	NULL	[NODO]	NULL	822	GOETHITA	94	15	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7391	0	NULL	[NODO]	NULL	823	GRAFITO	95	24	5	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7392	0	NULL	[NODO]	NULL	824	GRANATE	96	20	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7393	0	NULL	[NODO]	NULL	825	GRUNERITA	97	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7394	0	NULL	[NODO]	NULL	826	HALITA	98	11	4	28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7395	0	NULL	[NODO]	NULL	827	HEDENBERGITA	99	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7396	0	NULL	[NODO]	NULL	828	HEMATITES	100	11	5	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7397	0	NULL	[NODO]	NULL	829	HEMIMORFITA	101	9	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7398	0	NULL	[NODO]	NULL	830	HEULANDITA	102	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7399	0	NULL	[NODO]	NULL	831	HIERRO	103	7	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7400	0	NULL	[NODO]	NULL	832	HORNBLENDA	104	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7401	0	NULL	[NODO]	NULL	833	HÜBNERITA	105	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7402	0	NULL	[NODO]	NULL	834	VESUBIANA O IDOCRASA	106	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7403	0	NULL	[NODO]	NULL	835	ILMENITA	107	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7408	0	NULL	[NODO]	NULL	837	INESITA	108	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7409	0	NULL	[NODO]	NULL	838	IODARGIRITA	109	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7410	0	NULL	[NODO]	NULL	839	JADEITA	110	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7411	0	NULL	[NODO]	NULL	840	JAMESONITA	111	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7413	0	NULL	[NODO]	NULL	842	KONSBERGITA	113	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7414	0	NULL	[NODO]	NULL	843	LAPISLÁZULI	114	4	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7415	0	NULL	[NODO]	NULL	844	LAUMONITA	115	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7416	0	NULL	[NODO]	NULL	845	LAZURITA	116	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7417	0	NULL	[NODO]	NULL	846	LEPIDOLITA	117	7	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7418	0	NULL	[NODO]	NULL	847	LEUCITA	118	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7419	0	NULL	[NODO]	NULL	848	LINARITA	119	6	3	26:Contenido Web | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7420	0	NULL	[NODO]	NULL	849	MAGNESITA	120	6	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7421	0	NULL	[NODO]	NULL	850	MAGNETITA	121	19	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7422	0	NULL	[NODO]	NULL	851	MANGANITA	122	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7423	0	NULL	[NODO]	NULL	852	MARCASITA	123	8	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7424	0	NULL	[NODO]	NULL	853	MERCURIO	124	9	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7425	0	NULL	[NODO]	NULL	854	MICROCLINA	125	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7426	0	NULL	[NODO]	NULL	855	MILERITA	126	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7427	0	NULL	[NODO]	NULL	856	MIMETITA	127	8	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7428	0	NULL	[NODO]	NULL	858	MOLIBDENITA	128	8	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7429	0	NULL	[NODO]	NULL	859	MONACITA	129	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7430	0	NULL	[NODO]	NULL	860	MOSCOVITA	130	10	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7431	0	NULL	[NODO]	NULL	861	NATROLITA	131	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7432	0	NULL	[NODO]	NULL	862	NEFELINA	132	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7433	0	NULL	[NODO]	NULL	863	NIQUELINA	133	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7435	0	NULL	[NODO]	NULL	865	OBSIDIANA	135	4	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7436	0	NULL	[NODO]	NULL	866	OKENITA	136	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7437	0	NULL	[NODO]	NULL	867	OLIVINO	137	12	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7438	0	NULL	[NODO]	NULL	868	ÓPALO	138	19	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7439	0	NULL	[NODO]	NULL	869	ORO	139	20	5	26:Contenido Web | 28:Minerales | 29:Foto minerales | 30:Crónica | 34:Enlaces
+626	Nombre del mineral	7440	0	NULL	[NODO]	NULL	870	OROPIMENTE	140	7	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7441	0	NULL	[NODO]	NULL	871	ORTOSA	141	15	4	28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7442	0	NULL	[NODO]	NULL	872	PENTLANDITA	142	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7443	0	NULL	[NODO]	NULL	873	PIRARGIRITA	143	13	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7444	0	NULL	[NODO]	NULL	874	PIRITA	144	53	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7445	0	NULL	[NODO]	NULL	875	PIROFILITA	145	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7446	0	NULL	[NODO]	NULL	876	PIROLUSITA	146	8	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7447	0	NULL	[NODO]	NULL	877	PIROMORFITA	147	17	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7448	0	NULL	[NODO]	NULL	878	PIRROTINA	148	7	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7449	0	NULL	[NODO]	NULL	879	ALBITA	149	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7450	0	NULL	[NODO]	NULL	880	ANORTITA	150	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7451	0	NULL	[NODO]	NULL	881	PLATA	151	19	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7452	0	NULL	[NODO]	NULL	882	PLATINO	152	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7453	0	NULL	[NODO]	NULL	883	PREHNITA	153	8	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7454	0	NULL	[NODO]	NULL	884	PROUSTITA	154	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7455	0	NULL	[NODO]	NULL	885	PSILOMELANO	155	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7457	0	NULL	[NODO]	NULL	887	REJALGAR	157	7	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7458	0	NULL	[NODO]	NULL	888	RODOCROSITA	158	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7459	0	NULL	[NODO]	NULL	889	RODONITA	159	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7460	0	NULL	[NODO]	NULL	890	RUTILO	160	7	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7461	0	NULL	[NODO]	NULL	891	SCHEELITA	161	9	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7462	0	NULL	[NODO]	NULL	892	SEPIOLITA	162	8	5	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7463	0	NULL	[NODO]	NULL	893	SERPENTINA	163	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7464	0	NULL	[NODO]	NULL	894	SIDERITA	164	10	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7465	0	NULL	[NODO]	NULL	895	SILLIMANITA	165	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7466	0	NULL	[NODO]	NULL	896	SILVINA	166	8	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7467	0	NULL	[NODO]	NULL	897	SKUTTERUDITA	167	4	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7468	0	NULL	[NODO]	NULL	898	SMITHSONITA	168	9	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7469	0	NULL	[NODO]	NULL	899	SODALITA	169	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7470	0	NULL	[NODO]	NULL	900	TALCO	170	9	5	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7471	0	NULL	[NODO]	NULL	901	TANTALITA	171	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7472	0	NULL	[NODO]	NULL	902	TENNANTITA	172	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7473	0	NULL	[NODO]	NULL	903	TETRAEDRITA	173	9	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7474	0	NULL	[NODO]	NULL	904	THENARDITA	174	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7475	0	NULL	[NODO]	NULL	905	TOPACIO	175	9	4	28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7476	0	NULL	[NODO]	NULL	906	TORBERNITA	176	7	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7477	0	NULL	[NODO]	NULL	907	TREMOLITA	177	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7478	0	NULL	[NODO]	NULL	908	TRONA	178	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7479	0	NULL	[NODO]	NULL	909	TURMALINA	179	8	3	26:Contenido Web | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7480	0	NULL	[NODO]	NULL	910	CHORLO	180	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7481	0	NULL	[NODO]	NULL	911	ELBAITA	181	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7482	0	NULL	[NODO]	NULL	912	RUBELITA	182	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7483	0	NULL	[NODO]	NULL	913	TURQUESA	183	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7484	0	NULL	[NODO]	NULL	914	ULEXITA	184	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7485	0	NULL	[NODO]	NULL	915	URANINITA	185	9	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7486	0	NULL	[NODO]	NULL	916	VANADINITA	186	10	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7487	0	NULL	[NODO]	NULL	918	VIVIANITA	187	6	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7488	0	NULL	[NODO]	NULL	919	WOLFRAMITA	188	8	5	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7489	0	NULL	[NODO]	NULL	920	VOLTAITA	189	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7490	0	NULL	[NODO]	NULL	921	WAVELLITA	190	4	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7491	0	NULL	[NODO]	NULL	922	WERNERITA	191	4	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7492	0	NULL	[NODO]	NULL	923	WOLLASTONITA	192	5	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7493	0	NULL	[NODO]	NULL	924	WULFENITA	193	7	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7494	0	NULL	[NODO]	NULL	925	XILÓPALO	194	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7495	0	NULL	[NODO]	NULL	926	YESO	195	55	6	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios | 37:Zonas
+626	Nombre del mineral	7496	0	NULL	[NODO]	NULL	927	ZOISITA	196	3	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	8376	0	NULL	[NODO]	NULL	1600	ADAMITA	197	1	1	29:Foto minerales
+626	Nombre del mineral	8377	0	NULL	[NODO]	NULL	1601	LIMONITA	198	1	1	29:Foto minerales
+626	Nombre del mineral	8378	0	NULL	[NODO]	NULL	1602	AESCHYNITA	199	1	1	29:Foto minerales
+626	Nombre del mineral	8379	0	NULL	[NODO]	NULL	1603	ALUNÓGENO	200	1	1	29:Foto minerales
+626	Nombre del mineral	9100	0	NULL	[NODO]	NULL	1781	VARISCITA	201	2	2	26:Contenido Web | 29:Foto minerales
+626	Nombre del mineral	9111	0	NULL	[NODO]	NULL	1782	BAVENITA	202	1	1	29:Foto minerales
+626	Nombre del mineral	9113	0	NULL	[NODO]	NULL	1784	VONSENITA	204	1	1	29:Foto minerales
+626	Nombre del mineral	9114	0	NULL	[NODO]	NULL	1785	LÖLLINGITA	205	1	1	29:Foto minerales
+626	Nombre del mineral	9135	0	NULL	[NODO]	NULL	1788	GERMANIO	208	1	1	26:Contenido Web
+626	Nombre del mineral	9136	0	NULL	[NODO]	NULL	1789	STOLZITA	209	1	1	26:Contenido Web
+626	Nombre del mineral	9155	0	NULL	[NODO]	NULL	1801	VILLAMANINITA	210	1	1	29:Foto minerales
+627	Color	6955	0	NULL	[NODO]	NULL	627	Azul	1	130	2	28:Minerales | 29:Foto minerales
+627	Color	6956	0	NULL	[NODO]	NULL	624	Naranja	2	44	2	28:Minerales | 29:Foto minerales
+627	Color	6957	0	NULL	[NODO]	NULL	626	Verde	3	191	2	28:Minerales | 29:Foto minerales
+627	Color	6958	0	NULL	[NODO]	NULL	659	Negro	4	170	2	28:Minerales | 29:Foto minerales
+627	Color	6959	0	NULL	[NODO]	NULL	660	Gris	5	197	2	28:Minerales | 29:Foto minerales
+627	Color	6960	0	NULL	[NODO]	NULL	661	Blanco	6	248	2	28:Minerales | 29:Foto minerales
+627	Color	6961	0	NULL	[NODO]	NULL	662	Amarillo	7	191	2	28:Minerales | 29:Foto minerales
+627	Color	6962	0	NULL	[NODO]	NULL	663	Pardo	8	129	2	28:Minerales | 29:Foto minerales
+627	Color	6964	0	NULL	[NODO]	NULL	665	Rojo	9	142	2	28:Minerales | 29:Foto minerales
+627	Color	6965	0	NULL	[NODO]	NULL	666	Rosa	10	88	2	28:Minerales | 29:Foto minerales
+627	Color	6970	0	NULL	[NODO]	NULL	671	Incoloro	11	85	2	28:Minerales | 29:Foto minerales
+627	Color	6981	0	NULL	[NODO]	NULL	682	Castaño	12	51	2	28:Minerales | 29:Foto minerales
+627	Color	8926	0	NULL	[NODO]	NULL	1761	Blanco	13	31	1	29:Foto minerales
+628	Brillo	6906	0	NULL	[NODO]	NULL	608	Vitreo	1	495	2	28:Minerales | 29:Foto minerales
+628	Brillo	6905	0	NULL	[NODO]	NULL	607	Sub-adamantino	2	1	1	29:Foto minerales
+628	Brillo	6904	0	NULL	[NODO]	NULL	606	Adamantino	3	145	2	28:Minerales | 29:Foto minerales
+628	Brillo	6907	0	NULL	[NODO]	NULL	609	Sub-vitreo	4	24	1	29:Foto minerales
+628	Brillo	6908	0	NULL	[NODO]	NULL	610	resinoso	5	68	2	28:Minerales | 29:Foto minerales
+628	Brillo	6909	0	NULL	[NODO]	NULL	611	Ceroso	6	24	2	28:Minerales | 29:Foto minerales
+628	Brillo	6910	0	NULL	[NODO]	NULL	612	Graso	7	28	2	28:Minerales | 29:Foto minerales
+628	Brillo	6911	0	NULL	[NODO]	NULL	613	Sedoso	8	39	2	28:Minerales | 29:Foto minerales
+628	Brillo	6912	0	NULL	[NODO]	NULL	614	Perlado	9	84	2	28:Minerales | 29:Foto minerales
+628	Brillo	6913	0	NULL	[NODO]	NULL	615	Metalico	10	226	2	28:Minerales | 29:Foto minerales
+628	Brillo	6914	0	NULL	[NODO]	NULL	616	Sub-metalico	11	56	2	28:Minerales | 29:Foto minerales
+628	Brillo	6915	0	NULL	[NODO]	NULL	621	Sin brillo	12	14	2	28:Minerales | 29:Foto minerales
+628	Brillo	6916	0	NULL	[NODO]	NULL	617	Terroso	13	32	2	28:Minerales | 29:Foto minerales
+628	Brillo	6977	0	NULL	[NODO]	NULL	678	Resplandeciente	14	10	2	28:Minerales | 29:Foto minerales
+628	Brillo	6979	0	NULL	[NODO]	NULL	680	Grasiento	15	3	2	28:Minerales | 29:Foto minerales
+628	Brillo	6982	0	NULL	[NODO]	NULL	683	Reluciente	16	10	2	28:Minerales | 29:Foto minerales
+628	Brillo	6986	0	NULL	[NODO]	NULL	687	Arcilloso	17	9	2	28:Minerales | 29:Foto minerales
+628	Brillo	6989	0	NULL	[NODO]	NULL	690	Mate	18	23	2	28:Minerales | 29:Foto minerales
+629	Transparencia	6917	0	NULL	[NODO]	NULL	618	Transparente	1	384	2	28:Minerales | 29:Foto minerales
+629	Transparencia	6918	0	NULL	[NODO]	NULL	619	Translucido	2	604	2	28:Minerales | 29:Foto minerales
+629	Transparencia	6919	0	NULL	[NODO]	NULL	620	Opaco	3	330	2	28:Minerales | 29:Foto minerales
+629	Transparencia	6980	0	NULL	[NODO]	NULL	681	Subtransparente	4	12	2	28:Minerales | 29:Foto minerales
+629	Transparencia	6984	0	NULL	[NODO]	NULL	685	Subtranslucido	5	21	2	28:Minerales | 29:Foto minerales
+630	Raya	6920	0	NULL	[NODO]	NULL	622	Raya Blanca	1	272	2	28:Minerales | 29:Foto minerales
+630	Raya	6921	0	NULL	[NODO]	NULL	623	Raya Amarilla	2	38	2	28:Minerales | 29:Foto minerales
+630	Raya	6922	0	NULL	[NODO]	NULL	625	Raya Parda	3	33	2	28:Minerales | 29:Foto minerales
+630	Raya	6924	0	NULL	[NODO]	NULL	628	Raya Roja	4	64	2	28:Minerales | 29:Foto minerales
+630	Raya	6927	0	NULL	[NODO]	NULL	630	Raya Negra	5	167	2	28:Minerales | 29:Foto minerales
+630	Raya	6928	0	NULL	[NODO]	NULL	631	Raya Gris	6	64	2	28:Minerales | 29:Foto minerales
+630	Raya	6966	0	NULL	[NODO]	NULL	667	Raya Incolora	7	344	2	28:Minerales | 29:Foto minerales
+630	Raya	6985	0	NULL	[NODO]	NULL	686	Raya Castaña	8	31	2	28:Minerales | 29:Foto minerales
+630	Raya	8125	0	NULL	[NODO]	NULL	1552	Raya Azul	9	5	1	29:Foto minerales
+630	Raya	8126	0	NULL	[NODO]	NULL	1553	Raya verde	10	7	1	29:Foto minerales
+630	Raya	8127	0	NULL	[NODO]	NULL	1554	Raya naranja	11	1	1	29:Foto minerales
+631	Sistema cristalino	6929	0	NULL	[NODO]	NULL	633	Cúbico	1	214	2	28:Minerales | 29:Foto minerales
+631	Sistema cristalino	6930	0	NULL	[NODO]	NULL	634	Ortorrombico	2	161	2	28:Minerales | 29:Foto minerales
+631	Sistema cristalino	6931	0	NULL	[NODO]	NULL	635	Hexagonal	3	221	2	28:Minerales | 29:Foto minerales
+631	Sistema cristalino	6932	0	NULL	[NODO]	NULL	636	Trigonal	4	41	1	29:Foto minerales
+631	Sistema cristalino	6933	0	NULL	[NODO]	NULL	637	Tetragonal	5	55	2	28:Minerales | 29:Foto minerales
+631	Sistema cristalino	6934	0	NULL	[NODO]	NULL	638	Monoclinico	6	178	2	28:Minerales | 29:Foto minerales
+631	Sistema cristalino	6935	0	NULL	[NODO]	NULL	639	Triclinico	7	33	2	28:Minerales | 29:Foto minerales
+631	Sistema cristalino	6936	0	NULL	[NODO]	NULL	640	Amorfo	8	26	2	28:Minerales | 29:Foto minerales
+631	Sistema cristalino	8375	0	NULL	[NODO]	NULL	1599	Rómbico	9	16	1	29:Foto minerales
+632	Hábito	6937	0	NULL	[NODO]	NULL	641	Fibroso	1	70	2	28:Minerales | 29:Foto minerales
+632	Hábito	6938	0	NULL	[NODO]	NULL	642	Acicular	2	27	2	28:Minerales | 29:Foto minerales
+632	Hábito	6939	0	NULL	[NODO]	NULL	643	Tabular	3	153	2	28:Minerales | 29:Foto minerales
+632	Hábito	6940	0	NULL	[NODO]	NULL	644	Hojoso	4	64	2	28:Minerales | 29:Foto minerales
+632	Hábito	6941	0	NULL	[NODO]	NULL	645	Prismatico	5	256	2	28:Minerales | 29:Foto minerales
+632	Hábito	6942	0	NULL	[NODO]	NULL	646	Coraloide	6	2	2	28:Minerales | 29:Foto minerales
+632	Hábito	6943	0	NULL	[NODO]	NULL	647	Arborescente	7	24	2	28:Minerales | 29:Foto minerales
+632	Hábito	6944	0	NULL	[NODO]	NULL	648	Dendritico	8	18	2	28:Minerales | 29:Foto minerales
+632	Hábito	6945	0	NULL	[NODO]	NULL	649	Reticulado	9	7	2	28:Minerales | 29:Foto minerales
+632	Hábito	6946	0	NULL	[NODO]	NULL	650	Foliado	10	9	2	28:Minerales | 29:Foto minerales
+632	Hábito	6947	0	NULL	[NODO]	NULL	651	Geoda	11	25	2	28:Minerales | 29:Foto minerales
+632	Hábito	6948	0	NULL	[NODO]	NULL	652	Drusa	12	13	2	28:Minerales | 29:Foto minerales
+632	Hábito	6949	0	NULL	[NODO]	NULL	653	Radiado	13	46	2	28:Minerales | 29:Foto minerales
+632	Hábito	6950	0	NULL	[NODO]	NULL	654	Masivo	14	119	2	28:Minerales | 29:Foto minerales
+632	Hábito	6951	0	NULL	[NODO]	NULL	655	Globular	15	45	2	28:Minerales | 29:Foto minerales
+632	Hábito	6952	0	NULL	[NODO]	NULL	656	Botroidal	16	43	2	28:Minerales | 29:Foto minerales
+632	Hábito	6953	0	NULL	[NODO]	NULL	657	Bandeado	17	3	1	29:Foto minerales
+632	Hábito	6954	0	NULL	[NODO]	NULL	658	Rosa	18	9	2	28:Minerales | 29:Foto minerales
+632	Hábito	6963	0	NULL	[NODO]	NULL	664	Terroso	19	55	2	28:Minerales | 29:Foto minerales
+632	Hábito	6967	0	NULL	[NODO]	NULL	668	Reniforme	20	37	2	28:Minerales | 29:Foto minerales
+632	Hábito	6968	0	NULL	[NODO]	NULL	669	Columnar	21	57	2	28:Minerales | 29:Foto minerales
+632	Hábito	6969	0	NULL	[NODO]	NULL	670	Estalactítico	22	38	2	28:Minerales | 29:Foto minerales
+632	Hábito	6971	0	NULL	[NODO]	NULL	672	Macizo	23	89	2	28:Minerales | 29:Foto minerales
+632	Hábito	6972	0	NULL	[NODO]	NULL	673	Granular	24	204	2	28:Minerales | 29:Foto minerales
+632	Hábito	6973	0	NULL	[NODO]	NULL	674	Escamoso	25	37	2	28:Minerales | 29:Foto minerales
+632	Hábito	6974	0	NULL	[NODO]	NULL	675	Cristalizado	26	538	2	28:Minerales | 29:Foto minerales
+632	Hábito	6975	0	NULL	[NODO]	NULL	676	Maclado	27	79	2	28:Minerales | 29:Foto minerales
+632	Hábito	6976	0	NULL	[NODO]	NULL	677	Criptocristalino	28	19	2	28:Minerales | 29:Foto minerales
+632	Hábito	6978	0	NULL	[NODO]	NULL	679	Compacto	29	69	2	28:Minerales | 29:Foto minerales
+632	Hábito	6983	0	NULL	[NODO]	NULL	684	Pepitas	30	7	2	28:Minerales | 29:Foto minerales
+632	Hábito	6987	0	NULL	[NODO]	NULL	688	Laminar	31	30	2	28:Minerales | 29:Foto minerales
+632	Hábito	6988	0	NULL	[NODO]	NULL	689	Oseo	32	4	2	28:Minerales | 29:Foto minerales
+632	Hábito	6990	0	NULL	[NODO]	NULL	691	Esferolitico	33	7	2	28:Minerales | 29:Foto minerales
+632	Hábito	6991	0	NULL	[NODO]	NULL	692	Capilar	34	5	2	28:Minerales | 29:Foto minerales
+632	Hábito	6992	0	NULL	[NODO]	NULL	693	Mamilar	35	4	2	28:Minerales | 29:Foto minerales
+632	Hábito	6993	0	NULL	[NODO]	NULL	694	Amorfo	36	16	2	28:Minerales | 29:Foto minerales
+633	Colección	7002	0	NULL	[NODO]	NULL	697	COLECCIÓN ELDUAYEN	1	93	1	29:Foto minerales
+633	Colección	7008	0	NULL	[NODO]	NULL	698	EL Museo Don Felipe de Borbon y Grecia	2	202	1	29:Foto minerales
+633	Colección	7038	0	NULL	[NODO]	NULL	699	COLECCIÓN MANUEL DE TORRES	3	69	1	29:Foto minerales
+634	Indice	8150	7652	0	[NODO]	0	1551	Documentación	1	7	1	26:Contenido Web
+634	Indice	8124	7652	0	[NODO]	0	702	Jornadas	2	6	1	26:Contenido Web
+634	Indice	7655	7652	0	[NODO]	0	700	Museo	3	275	2	26:Contenido Web | 29:Foto minerales
+634	Indice	8122	7652	0	[NODO]	0	719	Monumento	4	2	1	26:Contenido Web
+634	Indice	8153	7652	0	[NODO]	0	1570	Seguridad	5	1	1	26:Contenido Web
+634	Indice	8157	7652	0	[NODO]	0	1572	Musealización Interior	6	0	0	NULL
+634	Indice	8158	7652	0	[NODO]	0	1571	Musealización Exterior	7	2	1	26:Contenido Web
+636	Menu Bustarviejo	8171	0	NULL	[NODO]	NULL	1569	INVESTIGACIÓN Y RELACIONES UNIVERSITARIAS	4	0	0	NULL
+638	SOSTENIBILIDAD	7231	0	NULL	[NODO]	NULL	700	Museo	1	275	2	26:Contenido Web | 29:Foto minerales
+638	SOSTENIBILIDAD	7232	0	NULL	[NODO]	NULL	701	Oficina de turismo	2	1	1	26:Contenido Web
+638	SOSTENIBILIDAD	7233	0	NULL	[NODO]	NULL	702	Jornadas	3	6	1	26:Contenido Web
+638	SOSTENIBILIDAD	7234	0	NULL	[NODO]	NULL	703	Centro de interpretación	4	0	0	NULL
+638	SOSTENIBILIDAD	7235	0	NULL	[NODO]	NULL	704	Albergue	5	0	0	NULL
+638	SOSTENIBILIDAD	7236	0	NULL	[NODO]	NULL	705	Accesos	6	0	0	NULL
+638	SOSTENIBILIDAD	7237	0	NULL	[NODO]	NULL	706	Galerias	7	0	0	NULL
+638	SOSTENIBILIDAD	7238	0	NULL	[NODO]	NULL	707	Visitas guiadas	8	1	1	26:Contenido Web
+638	SOSTENIBILIDAD	7239	0	NULL	[NODO]	NULL	708	Divulgación	9	1	1	26:Contenido Web
+638	SOSTENIBILIDAD	7240	0	NULL	[NODO]	NULL	709	Colecciones	10	69	2	26:Contenido Web | 29:Foto minerales
+638	SOSTENIBILIDAD	7285	0	NULL	[NODO]	NULL	719	Monumento	11	2	1	26:Contenido Web
+638	SOSTENIBILIDAD	7405	0	NULL	[NODO]	NULL	836	Grupo de Accion Local	12	0	0	NULL
+638	SOSTENIBILIDAD	8120	0	NULL	[NODO]	NULL	1551	Documentación	13	7	1	26:Contenido Web
+638	SOSTENIBILIDAD	8151	0	NULL	[NODO]	NULL	1551	Documentación	14	7	1	26:Contenido Web
+638	SOSTENIBILIDAD	8152	0	NULL	[NODO]	NULL	1570	Seguridad	15	1	1	26:Contenido Web
+638	SOSTENIBILIDAD	8154	0	NULL	[NODO]	NULL	1571	Musealización Exterior	16	2	1	26:Contenido Web
+638	SOSTENIBILIDAD	8155	0	NULL	[NODO]	NULL	1572	Musealización Interior	17	0	0	NULL
+640	Población	7497	0	NULL	[NODO]	NULL	928	Andalucía	1	235	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7500	0	NULL	[NODO]	NULL	931	Aragón	2	57	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7501	0	NULL	[NODO]	NULL	932	Asturias	3	66	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7502	0	NULL	[NODO]	NULL	933	Illes Baleares	4	11	2	28:Minerales | 29:Foto minerales
+640	Población	7503	0	NULL	[NODO]	NULL	934	Canarias	5	18	2	28:Minerales | 29:Foto minerales
+640	Población	7504	0	NULL	[NODO]	NULL	935	Cantabria	6	39	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7505	0	NULL	[NODO]	NULL	936	Castilla - La Mancha	7	143	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7506	0	NULL	[NODO]	NULL	937	Castilla y León	8	131	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7507	0	NULL	[NODO]	NULL	938	Cataluña	9	114	2	28:Minerales | 29:Foto minerales
+640	Población	7508	0	NULL	[NODO]	NULL	939	Comunidad Valenciana	10	32	2	28:Minerales | 29:Foto minerales
+640	Población	7509	0	NULL	[NODO]	NULL	940	Extremadura	11	98	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 30:Crónica
+640	Población	7510	0	NULL	[NODO]	NULL	941	Galicia	12	84	2	28:Minerales | 29:Foto minerales
+640	Población	7511	0	NULL	[NODO]	NULL	942	La Rioja	13	44	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7512	0	NULL	[NODO]	NULL	943	Comunidad de Madrid	14	129	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7513	0	NULL	[NODO]	NULL	944	Región de Murcia	15	73	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7514	0	NULL	[NODO]	NULL	945	Navarra	16	20	2	28:Minerales | 29:Foto minerales
+640	Población	7515	0	NULL	[NODO]	NULL	946	País Vasco	17	34	2	28:Minerales | 29:Foto minerales
+640	Población	7516	0	NULL	[NODO]	NULL	947	Melilla	18	6	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7517	0	NULL	[NODO]	NULL	948	Ceuta	19	4	2	28:Minerales | 29:Foto minerales
+640	Población	7521	7497	2	Filtros	928	952	Sevilla	1	78	2	28:Minerales | 29:Foto minerales
+640	Población	7520	7497	2	Filtros	928	951	Málaga	2	94	2	28:Minerales | 29:Foto minerales
+640	Población	7519	7497	2	Filtros	928	950	Cádiz	3	21	2	28:Minerales | 29:Foto minerales
+640	Población	7518	7497	2	Filtros	928	949	Almería	4	119	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7522	7497	2	Filtros	928	953	Cordoba	5	92	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7525	7497	2	Filtros	928	956	Jaén	6	90	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7523	7497	2	Filtros	928	954	Granada	7	90	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7524	7497	2	Filtros	928	955	Huelva	8	101	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7528	7500	2	Filtros	931	959	Zaragoza	1	51	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7527	7500	2	Filtros	931	958	Teruel	2	42	2	28:Minerales | 29:Foto minerales
+640	Población	7526	7500	2	Filtros	931	957	Huesca	3	50	2	28:Minerales | 29:Foto minerales
+640	Población	7672	7501	2	Filtros	932	1124	Aller	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7673	7501	2	Filtros	932	1155	Berbes	2	6	2	28:Minerales | 29:Foto minerales
+640	Población	7674	7501	2	Filtros	932	1161	Boal	3	6	2	28:Minerales | 29:Foto minerales
+640	Población	7675	7501	2	Filtros	932	1173	Cabo de Peñas	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	7676	7501	2	Filtros	932	1175	Cabrales	5	4	2	28:Minerales | 29:Foto minerales
+640	Población	7677	7501	2	Filtros	932	1190	Carreña de Cabrales	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7678	7501	2	Filtros	932	1195	Castropol	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7679	7501	2	Filtros	932	1271	Infesto	8	4	2	28:Minerales | 29:Foto minerales
+640	Población	7680	7501	2	Filtros	932	1272	Infiesto	9	6	2	28:Minerales | 29:Foto minerales
+640	Población	7681	7501	2	Filtros	932	1281	La Collada	10	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7682	7501	2	Filtros	932	1310	Luarca	11	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7683	7501	2	Filtros	932	1320	Meredo	12	2	2	28:Minerales | 29:Foto minerales
+640	Población	7684	7501	2	Filtros	932	1322	Mieres	13	5	2	28:Minerales | 29:Foto minerales
+640	Población	7685	7501	2	Filtros	932	1371	Peñamellera	14	0	0	NULL
+640	Población	7686	7501	2	Filtros	932	1378	Pola de Lena	15	8	2	28:Minerales | 29:Foto minerales
+640	Población	7687	7501	2	Filtros	932	1393	Ribadesella	16	5	2	28:Minerales | 29:Foto minerales
+640	Población	7688	7501	2	Filtros	932	1406	Salave	17	4	2	28:Minerales | 29:Foto minerales
+640	Población	7689	7501	2	Filtros	932	1446	Tapia	18	2	2	28:Minerales | 29:Foto minerales
+640	Población	7690	7501	2	Filtros	932	1447	Tarna	19	2	2	28:Minerales | 29:Foto minerales
+640	Población	7691	7502	2	Filtros	933	1138	Arta	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7692	7502	2	Filtros	933	1140	Aubarca (MENORCA)	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7693	7502	2	Filtros	933	1166	Burguillos del Cerro	3	18	2	28:Minerales | 29:Foto minerales
+640	Población	7694	7502	2	Filtros	933	1284	La Haba	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	7695	7502	2	Filtros	933	1441	Soller	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	7606	7503	2	Filtros	934	1060	Santa C. de Tenerife	1	11	2	28:Minerales | 29:Foto minerales
+640	Población	7605	7503	2	Filtros	934	1059	Las Palmas	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7696	7504	2	Filtros	935	1123	Aliva	1	6	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7697	7504	2	Filtros	935	1136	Arnuero	2	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7698	7504	2	Filtros	935	1170	Cabezón de la Sal	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7699	7504	2	Filtros	935	1214	Comillas	4	4	2	28:Minerales | 29:Foto minerales
+640	Población	7700	7504	2	Filtros	935	1390	Reinosa	5	6	2	28:Minerales | 29:Foto minerales
+640	Población	7701	7504	2	Filtros	935	1392	Reocín	6	14	2	28:Minerales | 29:Foto minerales
+640	Población	7607	7505	2	Filtros	936	1061	Toledo	1	23	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7608	7505	2	Filtros	936	1062	Guadalajara	2	46	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7609	7505	2	Filtros	936	1063	Cuenca 	3	22	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7610	7505	2	Filtros	936	1064	Ciudad Real	4	48	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7611	7505	2	Filtros	936	1065	Albacete	5	10	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7620	7506	2	Filtros	937	1074	Zamora	1	26	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7619	7506	2	Filtros	937	1073	Valladolid	2	0	0	NULL
+640	Población	7618	7506	2	Filtros	937	1072	Soria 	3	1	1	26:Contenido Web
+640	Población	7614	7506	2	Filtros	937	1068	Segovia	4	16	2	28:Minerales | 29:Foto minerales
+640	Población	7613	7506	2	Filtros	937	1067	Burgos	5	18	2	28:Minerales | 29:Foto minerales
+640	Población	7612	7506	2	Filtros	937	1066	Ávila	6	9	2	28:Minerales | 29:Foto minerales
+640	Población	7615	7506	2	Filtros	937	1069	León 	7	24	2	28:Minerales | 29:Foto minerales
+640	Población	7616	7506	2	Filtros	937	1070	Palencia	8	6	2	28:Minerales | 29:Foto minerales
+640	Población	7617	7506	2	Filtros	937	1071	Salamanca	9	45	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7621	7507	2	Filtros	938	1075	Tarragona	1	18	2	28:Minerales | 29:Foto minerales
+640	Población	7622	7507	2	Filtros	938	1076	Lleida 	2	8	2	28:Minerales | 29:Foto minerales
+640	Población	7623	7507	2	Filtros	938	1077	Girona	3	45	2	28:Minerales | 29:Foto minerales
+640	Población	7624	7507	2	Filtros	938	1078	Barcelona 	4	46	2	28:Minerales | 29:Foto minerales
+640	Población	7625	7508	2	Filtros	939	1079	Valencia 	1	6	2	28:Minerales | 29:Foto minerales
+640	Población	7626	7508	2	Filtros	939	1080	Castellón 	2	9	2	28:Minerales | 29:Foto minerales
+640	Población	7627	7508	2	Filtros	939	1081	Alicante 	3	13	2	28:Minerales | 29:Foto minerales
+640	Población	7628	7509	2	Filtros	940	1082	Cáceres	1	48	4	26:Contenido Web | 28:Minerales | 29:Foto minerales | 30:Crónica
+640	Población	7629	7509	2	Filtros	940	1083	Badajoz	2	54	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7632	7510	2	Filtros	941	1086	A Coruña	1	40	2	28:Minerales | 29:Foto minerales
+640	Población	7631	7510	2	Filtros	941	1085	Lugo	2	19	2	28:Minerales | 29:Foto minerales
+640	Población	7630	7510	2	Filtros	941	1084	Pontevedra	3	17	2	28:Minerales | 29:Foto minerales
+640	Población	7633	7510	2	Filtros	941	1087	Ourense	4	23	2	28:Minerales | 29:Foto minerales
+640	Población	7702	7511	2	Filtros	942	1118	Alcanadre	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7703	7511	2	Filtros	942	1122	Alfaro	2	3	2	28:Minerales | 29:Foto minerales
+640	Población	7704	7511	2	Filtros	942	1130	Ambasaguas	3	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7705	7511	2	Filtros	942	1237	Ezcaray	4	4	2	28:Minerales | 29:Foto minerales
+640	Población	7706	7511	2	Filtros	942	1269	Igea de Cornago	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	7707	7511	2	Filtros	942	1340	Navajún	6	11	2	28:Minerales | 29:Foto minerales
+640	Población	7708	7511	2	Filtros	942	1381	Pradejón	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7709	7512	2	Filtros	943	1117	Alcalá de Henares	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7710	7512	2	Filtros	943	1134	Aranjuez	2	6	2	28:Minerales | 29:Foto minerales
+640	Población	7711	7512	2	Filtros	943	1167	Bustarviejo	3	18	2	28:Minerales | 29:Foto minerales
+640	Población	7712	7512	2	Filtros	943	1202	Cerro de San Pedro	4	4	2	28:Minerales | 29:Foto minerales
+640	Población	7713	7512	2	Filtros	943	1211	Ciempozuelos	5	5	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7714	7512	2	Filtros	943	1212	Colmenar del Arroyo	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7715	7512	2	Filtros	943	1213	Colmenar Viejo	7	5	2	28:Minerales | 29:Foto minerales
+640	Población	7716	7512	2	Filtros	943	1222	El Cardoso	8	7	2	28:Minerales | 29:Foto minerales
+640	Población	7717	7512	2	Filtros	943	1223	El Escorial	9	11	2	28:Minerales | 29:Foto minerales
+640	Población	7718	7512	2	Filtros	943	1265	Horcajo de la Sierra	10	5	2	28:Minerales | 29:Foto minerales
+640	Población	7719	7512	2	Filtros	943	1266	Horcajuelo	11	4	2	28:Minerales | 29:Foto minerales
+640	Población	7720	7512	2	Filtros	943	1268	Hoyo de Manzanares	12	2	2	28:Minerales | 29:Foto minerales
+640	Población	7721	7512	2	Filtros	943	1278	La Acebeda	13	4	2	28:Minerales | 29:Foto minerales
+640	Población	7722	7512	2	Filtros	943	1279	La Cabrera	14	5	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7723	7512	2	Filtros	943	1324	Miraflores	15	4	2	28:Minerales | 29:Foto minerales
+640	Población	7724	7512	2	Filtros	943	1331	Montejo de la Sierra	16	2	2	28:Minerales | 29:Foto minerales
+640	Población	7725	7512	2	Filtros	943	1364	Paracuellos de Jarama	17	2	2	28:Minerales | 29:Foto minerales
+640	Población	7726	7512	2	Filtros	943	1365	Paracuellos del Jarama	18	2	2	28:Minerales | 29:Foto minerales
+640	Población	7727	7512	2	Filtros	943	1367	Paredes de Buitrago	19	3	2	28:Minerales | 29:Foto minerales
+640	Población	7728	7512	2	Filtros	943	1382	Prádena	20	2	2	28:Minerales | 29:Foto minerales
+640	Población	7729	7512	2	Filtros	943	1385	Puerto de la Cruz Verde	21	4	2	28:Minerales | 29:Foto minerales
+640	Población	7730	7512	2	Filtros	943	1424	Serrada de la Fuente	22	3	2	28:Minerales | 29:Foto minerales
+640	Población	7731	7512	2	Filtros	943	1433	Sierra de Guadarrama	23	7	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7732	7512	2	Filtros	943	1443	Somosierra	24	9	2	28:Minerales | 29:Foto minerales
+640	Población	7733	7512	2	Filtros	943	1456	Torrejón de Ardoz	25	2	2	28:Minerales | 29:Foto minerales
+640	Población	7734	7512	2	Filtros	943	1457	Torrelaguna	26	2	2	28:Minerales | 29:Foto minerales
+640	Población	7735	7512	2	Filtros	943	1472	Vallecas	27	4	2	28:Minerales | 29:Foto minerales
+640	Población	7736	7512	2	Filtros	943	1497	Zarzalejo	28	2	2	28:Minerales | 29:Foto minerales
+640	Población	7737	7513	2	Filtros	944	1183	Caravaca	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7738	7513	2	Filtros	944	1191	Cartagena	2	14	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7739	7513	2	Filtros	944	1198	Cehegín	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7740	7513	2	Filtros	944	1204	Cerro Minado	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	7741	7513	2	Filtros	944	1241	Fortuna	5	5	2	28:Minerales | 29:Foto minerales
+640	Población	7742	7513	2	Filtros	944	1247	Garbanzal	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7743	7513	2	Filtros	944	1276	Jumilla	7	6	2	28:Minerales | 29:Foto minerales
+640	Población	7744	7513	2	Filtros	944	1287	La Unión	8	14	2	28:Minerales | 29:Foto minerales
+640	Población	7745	7513	2	Filtros	944	1301	Lomo de Bas	9	2	2	28:Minerales | 29:Foto minerales
+640	Población	7746	7513	2	Filtros	944	1302	Lorca	10	3	2	28:Minerales | 29:Foto minerales
+640	Población	7747	7513	2	Filtros	944	1319	Mazarrón	11	18	2	28:Minerales | 29:Foto minerales
+640	Población	7748	7514	2	Filtros	945	1135	Ardaiz	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7749	7514	2	Filtros	945	1206	Changoa	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7750	7514	2	Filtros	945	1229	El Perdón	3	4	2	28:Minerales | 29:Foto minerales
+640	Población	7751	7514	2	Filtros	945	1236	Eugui	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	7752	7514	2	Filtros	945	1250	Garralda	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	7753	7514	2	Filtros	945	1336	Montuosa Baja	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7754	7514	2	Filtros	945	1353	Orbaiceta	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7635	7515	2	Filtros	946	1089	Guizpuzcoa 	1	14	2	28:Minerales | 29:Foto minerales
+640	Población	7637	7515	2	Filtros	946	1090	Alava	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7638	7515	2	Filtros	946	1088	Vizcaya	3	17	2	28:Minerales | 29:Foto minerales
+640	Población	7755	7518	2	Filtros	949	1113	Adra	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7756	7518	2	Filtros	949	1148	Bayarque	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7757	7518	2	Filtros	949	1172	Cabo de Gata	3	32	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7758	7518	2	Filtros	949	1226	El Hoyazo	4	4	2	28:Minerales | 29:Foto minerales
+640	Población	7759	7518	2	Filtros	949	1251	Garrucha	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	7760	7518	2	Filtros	949	1262	Herrerías	6	4	2	28:Minerales | 29:Foto minerales
+640	Población	7761	7518	2	Filtros	949	1313	Macael	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7762	7518	2	Filtros	949	1332	Montenegró	8	2	2	28:Minerales | 29:Foto minerales
+640	Población	7763	7518	2	Filtros	949	1401	Rodalquilar	9	2	2	28:Minerales | 29:Foto minerales
+640	Población	7764	7518	2	Filtros	949	1428	Sierra Almagrera	10	7	2	28:Minerales | 29:Foto minerales
+640	Población	7765	7518	2	Filtros	949	1429	Sierra Cabrera	11	2	2	28:Minerales | 29:Foto minerales
+640	Población	7766	7518	2	Filtros	949	1435	Sierra de los Filabres	12	0	0	NULL
+640	Población	7767	7518	2	Filtros	949	1438	Sierra Gador	13	2	2	28:Minerales | 29:Foto minerales
+640	Población	7768	7518	2	Filtros	949	1444	Somotín	14	2	2	28:Minerales | 29:Foto minerales
+640	Población	7769	7518	2	Filtros	949	1475	Vera	15	2	2	28:Minerales | 29:Foto minerales
+640	Población	7770	7519	2	Filtros	950	1215	Conil	1	5	2	28:Minerales | 29:Foto minerales
+640	Población	7771	7520	2	Filtros	951	1129	Alora	1	4	2	28:Minerales | 29:Foto minerales
+640	Población	7772	7520	2	Filtros	951	1133	Antequera	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7773	7520	2	Filtros	951	1189	Carratraca	3	8	2	28:Minerales | 29:Foto minerales
+640	Población	7774	7520	2	Filtros	951	1235	Estepona	4	4	2	28:Minerales | 29:Foto minerales
+640	Población	7775	7520	2	Filtros	951	1316	Marbella	5	6	2	28:Minerales | 29:Foto minerales
+640	Población	7776	7520	2	Filtros	951	1317	Maro	6	6	2	28:Minerales | 29:Foto minerales
+640	Población	7777	7520	2	Filtros	951	1346	Ojen	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7778	7520	2	Filtros	951	1347	Ojén	8	2	2	28:Minerales | 29:Foto minerales
+640	Población	7779	7520	2	Filtros	951	1425	Serranía de Ronda	9	16	2	28:Minerales | 29:Foto minerales
+640	Población	7780	7520	2	Filtros	951	1490	Viñuela	10	2	2	28:Minerales | 29:Foto minerales
+640	Población	7781	7521	2	Filtros	952	1141	Aznalcollar	1	4	2	28:Minerales | 29:Foto minerales
+640	Población	7782	7521	2	Filtros	952	1193	Castillo de los Guardas	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7783	7521	2	Filtros	952	1228	El Pedroso	3	6	2	28:Minerales | 29:Foto minerales
+640	Población	7784	7521	2	Filtros	952	1255	Guadalcanal	4	14	2	28:Minerales | 29:Foto minerales
+640	Población	7785	7521	2	Filtros	952	1337	Morón	5	6	2	28:Minerales | 29:Foto minerales
+640	Población	7786	7521	2	Filtros	952	1370	Peñaflor	6	6	2	28:Minerales | 29:Foto minerales
+640	Población	7787	7522	2	Filtros	953	1186	Cardeña	1	4	2	28:Minerales | 29:Foto minerales
+640	Población	7788	7522	2	Filtros	953	1216	Conquista	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7789	7522	2	Filtros	953	1244	Fuenteovejuna	3	6	2	28:Minerales | 29:Foto minerales
+640	Población	7790	7522	2	Filtros	953	1264	Hinojosa del Duque	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	7791	7522	2	Filtros	953	1267	Hornachuelos	5	4	2	28:Minerales | 29:Foto minerales
+640	Población	7792	7522	2	Filtros	953	1282	La Granjuela	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7793	7522	2	Filtros	953	1304	Los Blázquez	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7794	7522	2	Filtros	953	1419	Santa Eufemia	8	5	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7795	7522	2	Filtros	953	1427	Sierra Albarrana	9	6	2	28:Minerales | 29:Foto minerales
+640	Población	7796	7522	2	Filtros	953	1431	Sierra de Albarrana	10	2	2	28:Minerales | 29:Foto minerales
+640	Población	7797	7522	2	Filtros	953	1436	Sierra de los Santos	11	2	2	28:Minerales | 29:Foto minerales
+640	Población	7798	7522	2	Filtros	953	1466	Vácar	12	2	2	28:Minerales | 29:Foto minerales
+640	Población	7799	7522	2	Filtros	953	1474	Venta de Azuel	13	2	2	28:Minerales | 29:Foto minerales
+640	Población	7800	7522	2	Filtros	953	1481	Villanueva de Córdoba	14	4	2	28:Minerales | 29:Foto minerales
+640	Población	9017	7523	2	Filtros	954	1773	Albuñuelas	1	1	1	26:Contenido Web
+640	Población	7801	7523	2	Filtros	954	1146	Barranco de San Juan	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7802	7523	2	Filtros	954	1149	Baza	3	4	2	28:Minerales | 29:Foto minerales
+640	Población	7803	7523	2	Filtros	954	1257	Guadix	4	3	2	28:Minerales | 29:Foto minerales
+640	Población	7804	7523	2	Filtros	954	1274	Itrabo	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	7805	7523	2	Filtros	954	1291	Las Alpujarras	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7806	7523	2	Filtros	954	1327	Molvizar	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7807	7523	2	Filtros	954	1338	Motril	8	6	2	28:Minerales | 29:Foto minerales
+640	Población	7808	7523	2	Filtros	954	1359	Padul	9	2	2	28:Minerales | 29:Foto minerales
+640	Población	7809	7523	2	Filtros	954	1386	Quéntar	10	2	2	28:Minerales | 29:Foto minerales
+640	Población	7810	7523	2	Filtros	954	1395	Rio Darro	11	2	2	28:Minerales | 29:Foto minerales
+640	Población	7811	7524	2	Filtros	955	1127	Almonaster	1	4	2	28:Minerales | 29:Foto minerales
+640	Población	7812	7524	2	Filtros	955	1177	Cala	2	15	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7813	7524	2	Filtros	955	1254	Granada de Riotinto	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7814	7524	2	Filtros	955	1399	Riotinto	4	31	2	28:Minerales | 29:Foto minerales
+640	Población	7815	7524	2	Filtros	955	1451	Tharsis	5	10	2	28:Minerales | 29:Foto minerales
+640	Población	7816	7524	2	Filtros	955	1473	Valverde del Camino	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7817	7524	2	Filtros	955	1494	Zalamea la Real	7	4	2	28:Minerales | 29:Foto minerales
+640	Población	7818	7525	2	Filtros	956	1132	Andújar	1	8	2	28:Minerales | 29:Foto minerales
+640	Población	7819	7525	2	Filtros	956	1280	La Carolina	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7820	7525	2	Filtros	956	1296	Linares	3	21	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7821	7525	2	Filtros	956	1437	Sierra de Segura	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	7822	7526	2	Filtros	957	1159	Bisarri	1	0	0	NULL
+640	Población	7823	7526	2	Filtros	957	1252	Gistain	2	12	2	28:Minerales | 29:Foto minerales
+640	Población	7824	7526	2	Filtros	957	1285	La Maladeta	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7825	7526	2	Filtros	957	1407	Sallent	4	10	2	28:Minerales | 29:Foto minerales
+640	Población	7826	7526	2	Filtros	957	1451	Tharsis	5	10	2	28:Minerales | 29:Foto minerales
+640	Población	7827	7527	2	Filtros	958	1119	Alcañiz	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7828	7527	2	Filtros	958	1181	Camañas	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7829	7527	2	Filtros	958	1295	Libros	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7830	7527	2	Filtros	958	1348	Ojos Negros	4	8	2	28:Minerales | 29:Foto minerales
+640	Población	7831	7527	2	Filtros	958	1397	Riodeva	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	7832	7527	2	Filtros	958	1430	Sierra de Albarracín	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7833	7528	2	Filtros	959	1139	Ateca	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7834	7528	2	Filtros	959	1158	Biel	2	4	2	28:Minerales | 29:Foto minerales
+640	Población	7835	7528	2	Filtros	959	1178	Calatayud	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7836	7528	2	Filtros	959	1391	Remolinos	4	4	2	28:Minerales | 29:Foto minerales
+640	Población	7837	7528	2	Filtros	959	1455	Tobed	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	7838	7528	2	Filtros	959	1478	Villafeliche	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7839	7605	2	Filtros	1059	1156	Betancuria (FUERTEVENTURA)	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7840	7606	2	Filtros	1060	1305	Los Chupaderos	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7841	7606	2	Filtros	1060	1448	Teide	2	3	2	28:Minerales | 29:Foto minerales
+640	Población	7842	7606	2	Filtros	1060	1450	Tenerife	3	4	2	28:Minerales | 29:Foto minerales
+640	Población	7843	7606	2	Filtros	1060	1454	Tinguaro	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	7844	7607	2	Filtros	1061	1234	Esquivias	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7845	7607	2	Filtros	1061	1256	Guadamur	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7846	7607	2	Filtros	1061	1293	Layos	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7847	7607	2	Filtros	1061	1329	Montalbán	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	7848	7607	2	Filtros	1061	1343	Navas de Ricomalillo	5	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7849	7607	2	Filtros	1061	1412	San Pablo de los Montes	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7850	7607	2	Filtros	1061	1485	Villarrubia de Santiago	7	4	2	28:Minerales | 29:Foto minerales
+640	Población	7851	7608	2	Filtros	1062	1120	Alcorlo	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7852	7608	2	Filtros	1062	1222	El Cardoso	2	7	2	28:Minerales | 29:Foto minerales
+640	Población	7853	7608	2	Filtros	1062	1246	Gajanejos	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7854	7608	2	Filtros	1062	1263	Hiendelaencina	4	26	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7855	7608	2	Filtros	1062	1270	Imón	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	7856	7608	2	Filtros	1062	1326	Molina de Aragón	6	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7857	7608	2	Filtros	1062	1342	Navas de Jadraque	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7858	7608	2	Filtros	1062	1366	Pardos	8	7	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7859	7608	2	Filtros	1062	1426	Setiles	9	2	2	28:Minerales | 29:Foto minerales
+640	Población	7860	7608	2	Filtros	1062	1460	Tortuera	10	2	2	28:Minerales | 29:Foto minerales
+640	Población	7861	7609	2	Filtros	1063	1157	Beteta	1	4	2	28:Minerales | 29:Foto minerales
+640	Población	7862	7609	2	Filtros	1063	1323	Minglanilla	2	8	2	28:Minerales | 29:Foto minerales
+640	Población	7863	7610	2	Filtros	1064	1121	Alcudia	1	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7864	7610	2	Filtros	1064	1125	Almadén	2	14	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7865	7610	2	Filtros	1064	1126	Almodóvar del Campo	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7866	7610	2	Filtros	1064	1128	Almuradiel	4	7	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7867	7610	2	Filtros	1064	1168	Cabeza del Palo	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	7868	7610	2	Filtros	1064	1169	Cabezo de Segura	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7869	7610	2	Filtros	1064	1209	Chillón	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7870	7610	2	Filtros	1064	1224	El Horacajo	8	2	2	28:Minerales | 29:Foto minerales
+640	Población	7871	7610	2	Filtros	1064	1225	El Horcajo	9	8	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7872	7610	2	Filtros	1064	1288	La Veredilla	10	2	2	28:Minerales | 29:Foto minerales
+640	Población	7873	7610	2	Filtros	1064	1341	Navalmedio	11	2	2	28:Minerales | 29:Foto minerales
+640	Población	7874	7610	2	Filtros	1064	1387	Quero	12	2	2	28:Minerales | 29:Foto minerales
+640	Población	7875	7610	2	Filtros	1064	1418	Santa Cruz de Mudela	13	4	2	28:Minerales | 29:Foto minerales
+640	Población	7876	7610	2	Filtros	1064	1486	Villarta de San Juan	14	2	2	28:Minerales | 29:Foto minerales
+640	Población	7877	7611	2	Filtros	1065	1231	Elche de la Sierra	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7878	7611	2	Filtros	1065	1260	Hellín	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7879	7611	2	Filtros	1065	1398	Riopar	3	4	2	28:Minerales | 29:Foto minerales
+640	Población	7880	7612	2	Filtros	1066	1218	Diegoálvaro	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7881	7612	2	Filtros	1066	1368	Peguerinos	2	6	2	28:Minerales | 29:Foto minerales
+640	Población	7882	7613	2	Filtros	1067	1153	Belorado	1	4	2	28:Minerales | 29:Foto minerales
+640	Población	7883	7613	2	Filtros	1067	1182	Campolara	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7884	7613	2	Filtros	1067	1194	Castrillo de la Sierra	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7885	7613	2	Filtros	1067	1200	Cerezo del Rio Tirón	4	6	2	28:Minerales | 29:Foto minerales
+640	Población	7886	7613	2	Filtros	1067	1243	Fuentenebro	5	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7887	7613	2	Filtros	1067	1334	Monterrubio	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7888	7613	2	Filtros	1067	1362	Pancorbo	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7889	7613	2	Filtros	1067	1404	Rupelo	8	2	2	28:Minerales | 29:Foto minerales
+640	Población	7890	7614	2	Filtros	1068	1199	Cerezo de Arriba	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7891	7614	2	Filtros	1068	1227	El Muyo	2	8	2	28:Minerales | 29:Foto minerales
+640	Población	7892	7614	2	Filtros	1068	1356	Otero de Herreros	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7893	7614	2	Filtros	1068	1414	San Rafael	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	7894	7615	2	Filtros	1069	1188	Cármenes	1	0	0	NULL
+640	Población	7895	7615	2	Filtros	1069	1217	Coto Wagner	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7896	7615	2	Filtros	1069	1292	Las Médulas	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7897	7615	2	Filtros	1069	1379	Ponferrada	4	3	2	28:Minerales | 29:Foto minerales
+640	Población	7898	7615	2	Filtros	1069	1384	Puebla de Lillo	5	6	2	28:Minerales | 29:Foto minerales
+640	Población	7899	7615	2	Filtros	1069	1479	Villamanín	6	11	2	28:Minerales | 29:Foto minerales
+640	Población	7900	7616	2	Filtros	1070	1163	Brañosera	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7901	7616	2	Filtros	1070	1203	Cerro del Cristo del Otero	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7902	7616	2	Filtros	1070	1245	Fuentes de Nava	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7903	7617	2	Filtros	1071	1147	Barruecopardo	1	12	2	28:Minerales | 29:Foto minerales
+640	Población	7904	7617	2	Filtros	1071	1248	Garcirrey	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7905	7617	2	Filtros	1071	1253	Golpejas	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7906	7617	2	Filtros	1071	1312	Lumbrales	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	7907	7617	2	Filtros	1071	1328	Monsagro	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	8876	7617	2	Filtros	1071	1737	Navasfrías	6	4	2	26:Contenido Web | 29:Foto minerales
+640	Población	7908	7617	2	Filtros	1071	1373	Pereña	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7909	7617	2	Filtros	1071	1405	Saelices el Chico	8	6	2	28:Minerales | 29:Foto minerales
+640	Población	7910	7617	2	Filtros	1071	1413	San Pedro de Rozados	9	2	2	28:Minerales | 29:Foto minerales
+640	Población	7911	7617	2	Filtros	1071	1432	Sierra de Béjar	10	3	2	28:Minerales | 29:Foto minerales
+640	Población	7912	7617	2	Filtros	1071	1461	Trampal	11	3	2	28:Minerales | 29:Foto minerales
+640	Población	7913	7617	2	Filtros	1071	1468	Valdemierque	12	5	2	28:Minerales | 29:Foto minerales
+640	Población	7914	7617	2	Filtros	1071	1487	Villasbuenas	13	2	2	28:Minerales | 29:Foto minerales
+640	Población	7915	7617	2	Filtros	1071	1491	Vitigudino	14	2	2	28:Minerales | 29:Foto minerales
+640	Población	7916	7620	2	Filtros	1074	1184	Carbajales	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7917	7620	2	Filtros	1074	1308	Losacio	2	8	2	28:Minerales | 29:Foto minerales
+640	Población	7918	7620	2	Filtros	1074	1315	Manzanal	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7919	7620	2	Filtros	1074	1361	Palazuelos de las Cuevas	4	3	2	28:Minerales | 29:Foto minerales
+640	Población	7920	7620	2	Filtros	1074	1411	San Martín del Pedroso	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	7921	7620	2	Filtros	1074	1415	San Román	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7922	7620	2	Filtros	1074	1477	Villadeciervos	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7923	7620	2	Filtros	1074	1484	Villarín de Campos	8	2	2	28:Minerales | 29:Foto minerales
+640	Población	7924	7621	2	Filtros	1075	1152	Bellmunt	1	10	2	28:Minerales | 29:Foto minerales
+640	Población	7925	7621	2	Filtros	1075	1238	Falset	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7926	7621	2	Filtros	1075	1458	Torrellola	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7927	7621	2	Filtros	1075	1463	Ulldemolins	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	7928	7621	2	Filtros	1075	1488	Vimbodí	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	7929	7622	2	Filtros	1076	1143	Balaguer	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7930	7622	2	Filtros	1076	1372	Peramea	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7931	7622	2	Filtros	1076	1423	Senet	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7932	7622	2	Filtros	1076	1470	Valle de Arán	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	7933	7623	2	Filtros	1077	1145	Bañolas	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7934	7623	2	Filtros	1077	1160	Blanes	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7935	7623	2	Filtros	1077	1171	Cabo de Creus	3	4	2	28:Minerales | 29:Foto minerales
+640	Población	7936	7623	2	Filtros	1077	1176	Cadaqués	4	7	2	28:Minerales | 29:Foto minerales
+640	Población	7937	7623	2	Filtros	1077	1180	Camallera	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	7938	7623	2	Filtros	1077	1233	Espinavell	6	4	2	28:Minerales | 29:Foto minerales
+640	Población	7939	7623	2	Filtros	1077	1297	Llagostera	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7940	7623	2	Filtros	1077	1318	Massanet de Cabrenys	8	2	2	28:Minerales | 29:Foto minerales
+640	Población	7941	7623	2	Filtros	1077	1345	Nuria	9	2	2	28:Minerales | 29:Foto minerales
+640	Población	7942	7623	2	Filtros	1077	1352	Olot	10	10	2	28:Minerales | 29:Foto minerales
+640	Población	7943	7623	2	Filtros	1077	1360	Palamós	11	2	2	28:Minerales | 29:Foto minerales
+640	Población	7944	7623	2	Filtros	1077	1380	Port Lligat	12	3	2	28:Minerales | 29:Foto minerales
+640	Población	7945	7623	2	Filtros	1077	1394	Ribes de Freser	13	4	2	28:Minerales | 29:Foto minerales
+640	Población	7946	7623	2	Filtros	1077	1400	Ripoll	14	2	2	28:Minerales | 29:Foto minerales
+640	Población	7947	7623	2	Filtros	1077	1409	San Feliú de Buixalleu	15	2	2	28:Minerales | 29:Foto minerales
+640	Población	7948	7624	2	Filtros	1078	1144	Balsareny	1	4	2	28:Minerales | 29:Foto minerales
+640	Población	7949	7624	2	Filtros	1078	1187	Cardona	2	9	2	28:Minerales | 29:Foto minerales
+640	Población	7950	7624	2	Filtros	1078	1258	Gualba	3	4	2	28:Minerales | 29:Foto minerales
+640	Población	7951	7624	2	Filtros	1078	1335	Montseny	4	3	2	28:Minerales | 29:Foto minerales
+640	Población	7952	7624	2	Filtros	1078	1355	Orsavinya	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	7953	7624	2	Filtros	1078	1363	Papiol	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7954	7624	2	Filtros	1078	1376	Pineda	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7955	7624	2	Filtros	1078	1407	Sallent	8	10	2	28:Minerales | 29:Foto minerales
+640	Población	7956	7624	2	Filtros	1078	1408	San Cugat del Vallès	9	2	2	28:Minerales | 29:Foto minerales
+640	Población	7957	7624	2	Filtros	1078	1416	Sant Pere Martir	10	2	2	28:Minerales | 29:Foto minerales
+640	Población	7958	7624	2	Filtros	1078	1445	Suria	11	8	2	28:Minerales | 29:Foto minerales
+640	Población	7959	7624	2	Filtros	1078	1453	Tibidabo	12	18	2	28:Minerales | 29:Foto minerales
+640	Población	7960	7625	2	Filtros	1079	1164	Buñol	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7961	7625	2	Filtros	1079	1208	Chelva	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7962	7625	2	Filtros	1079	1388	Quesa	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7963	7626	2	Filtros	1080	1210	Chovar	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7964	7626	2	Filtros	1080	1273	Islas Columbretes	2	4	2	28:Minerales | 29:Foto minerales
+640	Población	7965	7626	2	Filtros	1080	1311	Lucena	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7966	7627	2	Filtros	1081	1354	Orihuela	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7967	7627	2	Filtros	1081	1375	Petrel	2	6	2	28:Minerales | 29:Foto minerales
+640	Población	7968	7627	2	Filtros	1081	1452	Tibi	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7969	7627	2	Filtros	1081	1459	Torrevieja	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	7970	7628	2	Filtros	1082	1115	Albalá	1	7	2	28:Minerales | 29:Foto minerales
+640	Población	7971	7628	2	Filtros	1082	1137	Arroyo del Puerco	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	7972	7628	2	Filtros	1082	1192	Casas de Don Antonio	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7973	7628	2	Filtros	1082	1201	Cerro de San Blas	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	7974	7628	2	Filtros	1082	1221	El Calerizo	5	4	2	28:Minerales | 29:Foto minerales
+640	Población	7975	7628	2	Filtros	1082	1230	El Trasquilón	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7976	7628	2	Filtros	1082	1277	La Abundancia	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	7977	7628	2	Filtros	1082	1286	La Matilla	8	2	2	28:Minerales | 29:Foto minerales
+640	Población	7978	7628	2	Filtros	1082	1298	Logrosan	9	2	2	28:Minerales | 29:Foto minerales
+640	Población	7979	7628	2	Filtros	1082	1299	Logrosán	10	7	2	28:Minerales | 29:Foto minerales
+640	Población	7980	7628	2	Filtros	1082	1330	Montánchez	11	2	2	28:Minerales | 29:Foto minerales
+640	Población	7981	7628	2	Filtros	1082	1350	Oliva de Plasencia	12	3	2	28:Minerales | 29:Foto minerales
+640	Población	7982	7628	2	Filtros	1082	1377	Plasenzuela	13	4	2	28:Minerales | 29:Foto minerales
+640	Población	7983	7628	2	Filtros	1082	1383	Puebla de Alcocer	14	2	2	28:Minerales | 29:Foto minerales
+640	Población	7984	7628	2	Filtros	1082	1439	Sierra Nevada	15	2	2	28:Minerales | 29:Foto minerales
+640	Población	7985	7628	2	Filtros	1082	1467	Valdeflorez	16	2	2	28:Minerales | 29:Foto minerales
+640	Población	7986	7628	2	Filtros	1082	1469	Valencia de Alcántara	17	4	2	28:Minerales | 29:Foto minerales
+640	Población	7987	7628	2	Filtros	1082	1480	Villamiel	18	2	2	28:Minerales | 29:Foto minerales
+640	Población	7988	7629	2	Filtros	1083	1114	Alange	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	7989	7629	2	Filtros	1083	1116	Alburquerque	2	6	2	28:Minerales | 29:Foto minerales
+640	Población	7990	7629	2	Filtros	1083	1142	Azuaga	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	7992	7629	2	Filtros	1083	1166	Burguillos del Cerro	4	18	2	28:Minerales | 29:Foto minerales
+640	Población	7993	7629	2	Filtros	1083	1179	Calera de León	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	7994	7629	2	Filtros	1083	1196	Castuera	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	7995	7629	2	Filtros	1083	1220	El Berrocal	7	4	2	28:Minerales | 29:Foto minerales
+640	Población	7996	7629	2	Filtros	1083	1242	Fregenal de la Sierra	8	2	2	28:Minerales | 29:Foto minerales
+640	Población	7997	7629	2	Filtros	1083	1249	Garlitos	9	2	2	28:Minerales | 29:Foto minerales
+640	Población	7998	7629	2	Filtros	1083	1275	Jerez de los Caballeros	10	2	2	28:Minerales | 29:Foto minerales
+640	Población	7999	7629	2	Filtros	1083	1307	Los Santos de Maimona	11	2	2	28:Minerales | 29:Foto minerales
+640	Población	8000	7629	2	Filtros	1083	1314	Magacela	12	2	2	28:Minerales | 29:Foto minerales
+640	Población	8001	7629	2	Filtros	1083	1321	Mérida	13	2	2	28:Minerales | 29:Foto minerales
+640	Población	8002	7629	2	Filtros	1083	1349	Oliva	14	2	2	28:Minerales | 29:Foto minerales
+640	Población	8003	7629	2	Filtros	1083	1351	Olivenza	15	2	2	28:Minerales | 29:Foto minerales
+640	Población	8004	7629	2	Filtros	1083	1420	Santa Marta	16	2	2	28:Minerales | 29:Foto minerales
+640	Población	8005	7629	2	Filtros	1083	1465	Usagre	17	2	2	28:Minerales | 29:Foto minerales
+640	Población	8006	7629	2	Filtros	1083	1471	Valle de la Serena	18	2	2	28:Minerales | 29:Foto minerales
+640	Población	8007	7629	2	Filtros	1083	1493	Zafra	19	2	2	28:Minerales | 29:Foto minerales
+640	Población	8008	7629	2	Filtros	1083	1496	Zarza de Alange	20	2	2	28:Minerales | 29:Foto minerales
+640	Población	8009	7630	2	Filtros	1084	1232	Encantada	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	8010	7630	2	Filtros	1084	1283	La Guardia	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	8011	7630	2	Filtros	1084	1290	Lalín	3	4	2	28:Minerales | 29:Foto minerales
+640	Población	8012	7630	2	Filtros	1084	1294	Lázaro	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	8013	7630	2	Filtros	1084	1389	Ramallosa	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	8014	7630	2	Filtros	1084	1396	Rio Sil	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	8015	7630	2	Filtros	1084	1440	Silleda	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	8016	7630	2	Filtros	1084	1462	Tuy	8	2	2	28:Minerales | 29:Foto minerales
+640	Población	8017	7631	2	Filtros	1085	1205	Cervantes	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	8018	7631	2	Filtros	1085	1207	Chantada	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	8019	7631	2	Filtros	1085	1259	Guitiriz	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	8020	7631	2	Filtros	1085	1300	Loiriz	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	8021	7631	2	Filtros	1085	1306	Los Nogales	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	8022	7631	2	Filtros	1085	1402	Rubiales	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	8023	7631	2	Filtros	1085	1403	Rubián	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	8024	7631	2	Filtros	1085	1483	Villarín	8	2	2	28:Minerales | 29:Foto minerales
+640	Población	8025	7631	2	Filtros	1085	1492	Vivero	9	2	2	28:Minerales | 29:Foto minerales
+640	Población	8026	7632	2	Filtros	1086	1174	Cabo Ortegal	1	6	2	28:Minerales | 29:Foto minerales
+640	Población	8027	7632	2	Filtros	1086	1197	Cedeira	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	8028	7632	2	Filtros	1086	1240	Fornás	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	8029	7632	2	Filtros	1086	1289	Lage	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	8030	7632	2	Filtros	1086	1309	Lousame	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	8031	7632	2	Filtros	1086	1325	Moeche	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	8032	7632	2	Filtros	1086	1344	Noya	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	8033	7632	2	Filtros	1086	1410	San Finx	8	2	2	28:Minerales | 29:Foto minerales
+640	Población	8034	7632	2	Filtros	1086	1417	Santa Comba	9	4	2	28:Minerales | 29:Foto minerales
+640	Población	8035	7632	2	Filtros	1086	1421	Santa Marta de Ortigueira	10	2	2	28:Minerales | 29:Foto minerales
+640	Población	8036	7632	2	Filtros	1086	1422	Santiago de Compostela	11	5	2	28:Minerales | 29:Foto minerales
+640	Población	8037	7632	2	Filtros	1086	1434	Sierra de la Capelada	12	8	2	28:Minerales | 29:Foto minerales
+640	Población	8038	7632	2	Filtros	1086	1489	Vimianzo	13	4	2	28:Minerales | 29:Foto minerales
+640	Población	8039	7633	2	Filtros	1087	1150	Beariz	1	4	2	28:Minerales | 29:Foto minerales
+640	Población	8040	7633	2	Filtros	1087	1162	Bolaños	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	8041	7633	2	Filtros	1087	1185	Carballino	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	8042	7633	2	Filtros	1087	1239	Fontao	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	8043	7633	2	Filtros	1087	1303	Lornis	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	8044	7633	2	Filtros	1087	1333	Monterrey	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	8045	7633	2	Filtros	1087	1358	Padrenda	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	8046	7633	2	Filtros	1087	1369	Penouta	8	2	2	28:Minerales | 29:Foto minerales
+640	Población	8047	7633	2	Filtros	1087	1374	Pesqueira	9	2	2	28:Minerales | 29:Foto minerales
+640	Población	8048	7633	2	Filtros	1087	1449	Teijeira	10	2	2	28:Minerales | 29:Foto minerales
+640	Población	8049	7635	2	Filtros	1089	1131	Amezqueta	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	8050	7635	2	Filtros	1089	1151	Beasaín	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	8051	7635	2	Filtros	1089	1154	Berastegui	3	2	2	28:Minerales | 29:Foto minerales
+640	Población	8052	7635	2	Filtros	1089	1339	Mutiloa	4	2	2	28:Minerales | 29:Foto minerales
+640	Población	8053	7635	2	Filtros	1089	1357	Oyarzun	5	2	2	28:Minerales | 29:Foto minerales
+640	Población	8054	7635	2	Filtros	1089	1464	Urnieta	6	2	2	28:Minerales | 29:Foto minerales
+640	Población	8055	7635	2	Filtros	1089	1476	Vergara	7	2	2	28:Minerales | 29:Foto minerales
+640	Población	8056	7637	2	Filtros	1090	1482	Villareal	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	8057	7638	2	Filtros	1088	1219	Dima	1	2	2	28:Minerales | 29:Foto minerales
+640	Población	8058	7638	2	Filtros	1088	1261	Herrería	2	2	2	28:Minerales | 29:Foto minerales
+640	Población	8059	7638	2	Filtros	1088	1442	Somorrostro	3	10	2	28:Minerales | 29:Foto minerales
+640	Población	8060	7638	2	Filtros	1088	1495	Zaldúa	4	2	2	28:Minerales | 29:Foto minerales
+641	Origen de la foto	7498	0	NULL	[NODO]	NULL	929	Museo	1	311	1	29:Foto minerales
+641	Origen de la foto	7499	0	NULL	[NODO]	NULL	930	Particular	2	288	1	29:Foto minerales
+645	Clasificación	7558	0	NULL	[NODO]	NULL	975	Arseniato	1	6	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7559	0	NULL	[NODO]	NULL	977	Arseniuro	2	3	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7560	0	NULL	[NODO]	NULL	978	Borato	3	5	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7561	0	NULL	[NODO]	NULL	979	Carbonato	4	69	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7562	0	NULL	[NODO]	NULL	983	Ciclosilicato	5	16	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7563	0	NULL	[NODO]	NULL	985	Cromato	6	3	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7564	0	NULL	[NODO]	NULL	988	Elemento Nativo	7	42	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7565	0	NULL	[NODO]	NULL	989	Filosilicato	8	39	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7566	0	NULL	[NODO]	NULL	995	Fosfato	9	26	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7567	0	NULL	[NODO]	NULL	999	Haluro	10	23	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7568	0	NULL	[NODO]	NULL	1000	Hidróxido	11	10	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7569	0	NULL	[NODO]	NULL	1004	Inosilicato	12	18	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7570	0	NULL	[NODO]	NULL	1005	Molibdato	13	3	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7571	0	NULL	[NODO]	NULL	1006	Nesosilicato	14	30	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7572	0	NULL	[NODO]	NULL	1011	Nitrato	15	3	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7573	0	NULL	[NODO]	NULL	1012	Oxido	16	24	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7574	0	NULL	[NODO]	NULL	1016	Silicato	17	46	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7575	0	NULL	[NODO]	NULL	1017	Sorosilicato	18	7	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7576	0	NULL	[NODO]	NULL	1019	Sulfato	19	59	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7577	0	NULL	[NODO]	NULL	1021	Sulfosal	20	22	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7578	0	NULL	[NODO]	NULL	1022	Sulfuro	21	86	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7579	0	NULL	[NODO]	NULL	1027	Tectosilicato	22	57	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7580	0	NULL	[NODO]	NULL	1028	Vanadato	23	3	2	28:Minerales | 29:Foto minerales
+645	Clasificación	7581	0	NULL	[NODO]	NULL	1029	Wolframato	24	4	2	28:Minerales | 29:Foto minerales
+647	SECCIONES NAVASFRÍAS	7586	0	NULL	[NODO]	NULL	1031	Sección Principal (N)	1	1	1	26:Contenido Web
+647	SECCIONES NAVASFRÍAS	7587	0	NULL	[NODO]	NULL	1032	Sección Secundaria (N)	2	4	1	26:Contenido Web
+647	SECCIONES NAVASFRÍAS	7588	0	NULL	[NODO]	NULL	1033	Sección Terciaria (N)	3	4	1	26:Contenido Web
+647	SECCIONES NAVASFRÍAS	7583	0	NULL	[NODO]	NULL	1055	Alto Águeda (N)	4	0	0	NULL
+647	SECCIONES NAVASFRÍAS	7584	0	NULL	[NODO]	NULL	1054	Destacados (N)	5	1	1	26:Contenido Web
+647	SECCIONES NAVASFRÍAS	7585	0	NULL	[NODO]	NULL	1034	Noticias (N)	6	9	1	26:Contenido Web
+647	SECCIONES NAVASFRÍAS	7639	0	NULL	[NODO]	NULL	1056	Turismo activo (N)	7	5	1	26:Contenido Web
+648	SECCIONES HIENDELAENCINA	7590	0	NULL	[NODO]	NULL	1035	Sección Principal (H)	1	1	1	26:Contenido Web
+648	SECCIONES HIENDELAENCINA	7591	0	NULL	[NODO]	NULL	1036	Sección Secundaria (H)	2	8	1	26:Contenido Web
+648	SECCIONES HIENDELAENCINA	7592	0	NULL	[NODO]	NULL	1037	Sección Terciaria (H)	3	4	1	26:Contenido Web
+648	SECCIONES HIENDELAENCINA	7593	0	NULL	[NODO]	NULL	1057	Turismo activo (H)	4	1	1	26:Contenido Web
+648	SECCIONES HIENDELAENCINA	7589	0	NULL	[NODO]	NULL	1038	Noticias (H)	5	3	1	26:Contenido Web
+648	SECCIONES HIENDELAENCINA	7598	0	NULL	[NODO]	NULL	1058	Destacados (H)	6	5	1	26:Contenido Web
+648	SECCIONES HIENDELAENCINA	7642	0	NULL	[NODO]	NULL	1091	Colecciones mineras (H)	7	6	1	26:Contenido Web
+649	SECCIONES BUSTARVIEJO	7595	0	NULL	[NODO]	NULL	1039	Sección Principal (B)	1	2	1	26:Contenido Web
+649	SECCIONES BUSTARVIEJO	7596	0	NULL	[NODO]	NULL	1040	Sección Secundaria (B)	2	2	1	26:Contenido Web
+649	SECCIONES BUSTARVIEJO	7597	0	NULL	[NODO]	NULL	1041	Sección Terciaria (B)	3	5	1	26:Contenido Web
+649	SECCIONES BUSTARVIEJO	7594	0	NULL	[NODO]	NULL	1042	AGENDA 2011 (B)	4	1	1	29:Foto minerales
+649	SECCIONES BUSTARVIEJO	8147	0	NULL	[NODO]	NULL	1569	INVESTIGACIÓN Y RELACIONES UNIVERSITARIAS	5	0	0	NULL
+649	SECCIONES BUSTARVIEJO	8180	0	NULL	[NODO]	NULL	1576	ACTE (B)	6	2	1	26:Contenido Web
+649	SECCIONES BUSTARVIEJO	8181	0	NULL	[NODO]	NULL	1577	Minerales de Bustarviejo (B)	7	3	2	26:Contenido Web | 29:Foto minerales
+650	SECCIONES PORTADA MUNICIPIOS	7601	0	NULL	[NODO]	NULL	1047	Sección Principal (P)	1	3	1	26:Contenido Web
+650	SECCIONES PORTADA MUNICIPIOS	7602	0	NULL	[NODO]	NULL	1048	Sección Secundaria (P)	2	4	1	26:Contenido Web
+650	SECCIONES PORTADA MUNICIPIOS	7603	0	NULL	[NODO]	NULL	1049	Sección Terciaria (P)	3	8	1	26:Contenido Web
+650	SECCIONES PORTADA MUNICIPIOS	7599	0	NULL	[NODO]	NULL	1051	Destacados (P)	4	0	0	NULL
+650	SECCIONES PORTADA MUNICIPIOS	7600	0	NULL	[NODO]	NULL	1050	Noticias (P)	5	12	1	26:Contenido Web
+650	SECCIONES PORTADA MUNICIPIOS	7604	0	NULL	[NODO]	NULL	1053	Turismo activo (P)	6	1	1	26:Contenido Web
+650	SECCIONES PORTADA MUNICIPIOS	7640	0	NULL	[NODO]	NULL	1052	Próximas actividades (P)	7	5	1	26:Contenido Web
+650	SECCIONES PORTADA MUNICIPIOS	8891	0	NULL	[NODO]	NULL	1749	Galerias Fotográficas (Navasfrías)	8	5	1	26:Contenido Web
+650	SECCIONES PORTADA MUNICIPIOS	8923	0	NULL	[NODO]	NULL	1759	Galerías Fotográficas (Osa de la Vega)	9	1	1	26:Contenido Web
+651	SECCIONES MINGLANILLA	7643	0	NULL	[NODO]	NULL	1043	Sección Principal (M)	1	0	0	NULL
+651	SECCIONES MINGLANILLA	7644	0	NULL	[NODO]	NULL	1044	Sección Secundaria (M)	2	0	0	NULL
+651	SECCIONES MINGLANILLA	7645	0	NULL	[NODO]	NULL	1045	Sección Terciaria (M)	3	0	0	NULL
+651	SECCIONES MINGLANILLA	7650	0	NULL	[NODO]	NULL	1096	Noticias (M)	4	0	0	NULL
+652	SECCIONES BURGUILLOS DEL CERRO	7646	0	NULL	[NODO]	NULL	1092	Sección Principal (BC)	1	3	1	26:Contenido Web
+652	SECCIONES BURGUILLOS DEL CERRO	7647	0	NULL	[NODO]	NULL	1093	Sección Secundaria (BC)	2	2	1	26:Contenido Web
+652	SECCIONES BURGUILLOS DEL CERRO	7648	0	NULL	[NODO]	NULL	1094	Sección Terciaria (BC)	3	0	0	NULL
+652	SECCIONES BURGUILLOS DEL CERRO	7649	0	NULL	[NODO]	NULL	1095	Noticias (BC)	4	1	1	26:Contenido Web
+652	SECCIONES BURGUILLOS DEL CERRO	8762	0	NULL	[NODO]	NULL	1707	Turismo Activo	5	0	0	NULL
+652	SECCIONES BURGUILLOS DEL CERRO	8763	0	NULL	[NODO]	NULL	1708	Minerales de Burguillos	6	1	1	26:Contenido Web
+653	Menu Inicio	8211	0	NULL	[NODO]	NULL	698	EL Museo Don Felipe de Borbon y Grecia	1	202	1	29:Foto minerales
+654	Inicio	7658	0	NULL	[NODO]	NULL	1098	Sección Principal(I)	1	2	1	26:Contenido Web
+654	Inicio	7659	0	NULL	[NODO]	NULL	1099	Sección Secundaria(I)	2	3	2	26:Contenido Web | 29:Foto minerales
+654	Inicio	7660	0	NULL	[NODO]	NULL	1100	Sección Terciaria(I)	3	1	1	26:Contenido Web
+654	Inicio	7661	0	NULL	[NODO]	NULL	1102	Noticias	4	1	1	26:Contenido Web
+654	Inicio	7662	0	NULL	[NODO]	NULL	1103	Destacados	5	1	1	26:Contenido Web
+655	Menu Museos	8213	0	NULL	[NODO]	NULL	697	COLECCIÓN ELDUAYEN	1	93	1	29:Foto minerales
+656	SIC Museo 	7664	0	NULL	[NODO]	NULL	1107	Sección Principal Museos	1	0	0	NULL
+656	SIC Museo 	7665	0	NULL	[NODO]	NULL	1108	Sección Secundaria Museos	2	2	2	26:Contenido Web | 29:Foto minerales
+656	SIC Museo 	7666	0	NULL	[NODO]	NULL	1109	Sección Terciaria Museos	3	0	0	NULL
+656	SIC Museo 	7667	0	NULL	[NODO]	NULL	1110	Visible Museos	4	6	2	26:Contenido Web | 29:Foto minerales
+656	SIC Museo 	7668	0	NULL	[NODO]	NULL	1111	Destacados Museos	5	0	0	NULL
+656	SIC Museo 	7669	0	NULL	[NODO]	NULL	1112	Noticias Museos	6	1	1	26:Contenido Web
+656	SIC Museo 	8236	0	NULL	[NODO]	NULL	1580	Mineral de la semana	7	1	1	26:Contenido Web
+656	SIC Museo 	8237	0	NULL	[NODO]	NULL	1581	Colección del mes	8	1	1	26:Contenido Web
+656	SIC Museo 	8238	0	NULL	[NODO]	NULL	1582	Sabías que:	9	1	1	26:Contenido Web
+657	Museos y colecciones	8117	0	NULL	[NODO]	NULL	698	EL Museo Don Felipe de Borbon y Grecia	1	202	1	29:Foto minerales
+657	Museos y colecciones	8118	0	NULL	[NODO]	NULL	697	COLECCIÓN ELDUAYEN	2	93	1	29:Foto minerales
+657	Museos y colecciones	8061	0	NULL	[NODO]	NULL	1498	MUSEO HISTORICO-MINERO D.FELIPE DE BORBON Y GRECIA	3	28	1	29:Foto minerales
+657	Museos y colecciones	8062	0	NULL	[NODO]	NULL	1499	MUSEO NACIONAL DE CIENCIAS NATURALES	4	1	1	29:Foto minerales
+657	Museos y colecciones	8063	0	NULL	[NODO]	NULL	1500	MUSEO GEOMINERO	5	29	1	29:Foto minerales
+657	Museos y colecciones	8064	0	NULL	[NODO]	NULL	1501	MUSEO MUNICIPAL DE GEOLOGIA. (MUSEO MARTORELL)	6	1	1	29:Foto minerales
+657	Museos y colecciones	8065	0	NULL	[NODO]	NULL	1502	MUSEO MOLLFULLEDA DE MINERALOGIA	7	1	1	29:Foto minerales
+657	Museos y colecciones	8066	0	NULL	[NODO]	NULL	1503	MUSEO DE GEOLOGIA DE SANT CELONI	8	0	0	NULL
+657	Museos y colecciones	8067	0	NULL	[NODO]	NULL	1504	MUSEO DE GEOLOGIA DE VILOBI	9	0	0	NULL
+657	Museos y colecciones	8068	0	NULL	[NODO]	NULL	1505	MUSEO DE CIENCIAS NATURALES DE LA UNIVERSIDAD DE SEVILLA	10	0	0	NULL
+657	Museos y colecciones	8069	0	NULL	[NODO]	NULL	1506	LABORATORIO DE HISTORIA NATURAL DEL COLEGIO "EL SALVADOR"	11	0	0	NULL
+657	Museos y colecciones	8119	0	NULL	[NODO]	NULL	699	COLECCIÓN MANUEL DE TORRES	12	69	1	29:Foto minerales
+657	Museos y colecciones	8070	0	NULL	[NODO]	NULL	1507	COLECCION MINERALOGICA DE LA FACULTAD DE CIENCIAS DE GRANADA	13	1	1	29:Foto minerales
+657	Museos y colecciones	8071	0	NULL	[NODO]	NULL	1508	MUSEO MINERO DE LA UNION	14	1	1	29:Foto minerales
+657	Museos y colecciones	8072	0	NULL	[NODO]	NULL	1509	MUSEO DE MINERALOGIA DE LA FACULTAD DE CIENCIAS DE MURCIA	15	0	0	NULL
+657	Museos y colecciones	8073	0	NULL	[NODO]	NULL	1510	MUSEO DE CIENCIAS NATURALES DE LA SALLE-SON RAPINYA	16	0	0	NULL
+657	Museos y colecciones	8074	0	NULL	[NODO]	NULL	1511	MUSEO DE CIENCIAS NATURALES LA SALLE-HERMANO LEON	17	0	0	NULL
+657	Museos y colecciones	8075	0	NULL	[NODO]	NULL	1512	MUSEO DE CIENCIAS NATURALES DE LA SALLE-TERUEL	18	0	0	NULL
+657	Museos y colecciones	8076	0	NULL	[NODO]	NULL	1513	MUSEO HISTORICO-MINERO FRANCISCO PABLO HOLGADO	19	0	0	NULL
+657	Museos y colecciones	8077	0	NULL	[NODO]	NULL	1514	MUSEO DE LA GRUTA DE LAS MARAVILLAS	20	0	0	NULL
+657	Museos y colecciones	8078	0	NULL	[NODO]	NULL	1515	MUSEO DE HISTORIA NATURAL DEL COLEGIO "LICEO CASTILLA"	21	0	0	NULL
+657	Museos y colecciones	8079	0	NULL	[NODO]	NULL	1516	MUSEO DE CIENCIAS NATURALES "EL CARMEN"	22	0	0	NULL
+657	Museos y colecciones	8080	0	NULL	[NODO]	NULL	1517	MUSEO DE LA NATURALEZA Y EL HOMBRE	23	0	0	NULL
+657	Museos y colecciones	8081	0	NULL	[NODO]	NULL	1518	MUSEO VICENTE SOS BAYNAT	24	0	0	NULL
+657	Museos y colecciones	8082	0	NULL	[NODO]	NULL	1519	MUSEO DE HISTORIA NATURAL "LUIS IGLESIAS"	25	0	0	NULL
+657	Museos y colecciones	8083	0	NULL	[NODO]	NULL	1520	MUSEO DE CIENCIAS NATURALES DE ALAVA	26	0	0	NULL
+657	Museos y colecciones	8084	0	NULL	[NODO]	NULL	1521	MUSEO MINERALOGICO DE VALVERDE DEL CAMINO	27	0	0	NULL
+657	Museos y colecciones	8085	0	NULL	[NODO]	NULL	1522	MUSEO DE CIENCIAS NATURALES DEL REAL COLEGIO "ALFONSO XII"	28	0	0	NULL
+657	Museos y colecciones	8086	0	NULL	[NODO]	NULL	1523	MUSEO DE GEOLOGIA VALENTI MASACHS	29	0	0	NULL
+657	Museos y colecciones	8087	0	NULL	[NODO]	NULL	1524	MUSEO DE MINERALOGIA DE LA UNIVERSIDAD AUTONOMA DE MADRID	30	1	1	29:Foto minerales
+657	Museos y colecciones	8088	0	NULL	[NODO]	NULL	1525	MUSEO ESCOLAR DE LA HISTORIA GEOLOGICA DE LA PROVINCIA DE BURGOS	31	0	0	NULL
+657	Museos y colecciones	8089	0	NULL	[NODO]	NULL	1526	MUSEO ALFONSO GARCIA CERVIGON	32	0	0	NULL
+657	Museos y colecciones	8090	0	NULL	[NODO]	NULL	1527	SALA DE MINERALOGIA Y PETROLOGIA "PROFESOR CARLOS DIAZ G. MAURIÑO"	33	0	0	NULL
+657	Museos y colecciones	8091	0	NULL	[NODO]	NULL	1528	COLECCION DEL INSTITUTO GEMOLOGICO ESPAÑOL	34	0	0	NULL
+657	Museos y colecciones	8092	0	NULL	[NODO]	NULL	1529	COLECCION EMILIANO CALVO	35	0	0	NULL
+657	Museos y colecciones	8093	0	NULL	[NODO]	NULL	1530	COLECCION MARTIN OLIETE	36	0	0	NULL
+657	Museos y colecciones	8094	0	NULL	[NODO]	NULL	1531	COLECCION CARLOS PRIETO PARAMIO	37	0	0	NULL
+657	Museos y colecciones	8095	0	NULL	[NODO]	NULL	1532	COLECCION GONZALO LEAL	38	0	0	NULL
+657	Museos y colecciones	8096	0	NULL	[NODO]	NULL	1533	COLECCION JOSE MANUEL SANCHIS	39	0	0	NULL
+657	Museos y colecciones	8097	0	NULL	[NODO]	NULL	1534	COLECCION ENRIC LLORENS	40	0	0	NULL
+657	Museos y colecciones	8098	0	NULL	[NODO]	NULL	1535	COLECCION ENRIQUE KUCERA	41	0	0	NULL
+657	Museos y colecciones	8099	0	NULL	[NODO]	NULL	1536	COLECCION ANGEL HERNANDEZ	42	0	0	NULL
+657	Museos y colecciones	8100	0	NULL	[NODO]	NULL	1537	COLECCION SANTIAGO JIMENEZ	43	0	0	NULL
+657	Museos y colecciones	8101	0	NULL	[NODO]	NULL	1538	COLECCION ISMAEL SOLAZ	44	0	0	NULL
+657	Museos y colecciones	8102	0	NULL	[NODO]	NULL	1539	COLECCION GONZALEZ TANAGO	45	0	0	NULL
+657	Museos y colecciones	8103	0	NULL	[NODO]	NULL	1540	COLECCION JOSE JUAN SOLER	46	0	0	NULL
+657	Museos y colecciones	8104	0	NULL	[NODO]	NULL	1541	COLECCION BENJAMIN CALVO	47	0	0	NULL
+657	Museos y colecciones	8105	0	NULL	[NODO]	NULL	1542	COLECCION JOAN VIÑALS	48	0	0	NULL
+657	Museos y colecciones	8106	0	NULL	[NODO]	NULL	1543	COLECCION JULIO MARTIN	49	0	0	NULL
+657	Museos y colecciones	8107	0	NULL	[NODO]	NULL	1544	MUSEO MINERALOGICO DE COLMENAR VIEJO (MADRID)	50	2	1	29:Foto minerales
+657	Museos y colecciones	8108	0	NULL	[NODO]	NULL	1545	COLECCION MIGUEL CALVO	51	0	0	NULL
+657	Museos y colecciones	8109	0	NULL	[NODO]	NULL	1546	COLECCION JOSE MIGUEL CAVIA	52	0	0	NULL
+657	Museos y colecciones	8110	0	NULL	[NODO]	NULL	1547	COLECCION JOSE MARIA BRERA	53	0	0	NULL
+657	Museos y colecciones	8111	0	NULL	[NODO]	NULL	1548	COLECCION LUIS LOZANO	54	0	0	NULL
+657	Museos y colecciones	8112	0	NULL	[NODO]	NULL	1549	MUSEO DE CIENCIAS NATURALES LA SALLE-PONT DÍNCA	55	0	0	NULL
+657	Museos y colecciones	8113	0	NULL	[NODO]	NULL	1550	COLECCION DE MINERALOGIA DE LA FACULTAD DE GEOLOGIA DE OVIEDO	56	0	0	NULL
+659	GESTIÓN ESCAPARATE	8134	0	NULL	[NODO]	NULL	1557	Actividades	1	2	1	26:Contenido Web
+659	GESTIÓN ESCAPARATE	8135	0	NULL	[NODO]	NULL	1558	Proximo evento	2	9	1	26:Contenido Web
+659	GESTIÓN ESCAPARATE	8136	0	NULL	[NODO]	NULL	1559	Sección Principal	3	2	2	26:Contenido Web | 33:Foto de la crónica
+659	GESTIÓN ESCAPARATE	8137	0	NULL	[NODO]	NULL	1560	Sección Secundaria	4	14	1	26:Contenido Web
+659	GESTIÓN ESCAPARATE	8138	0	NULL	[NODO]	NULL	1561	Sección terciaria	5	5	1	26:Contenido Web
+659	GESTIÓN ESCAPARATE	8857	0	NULL	[NODO]	NULL	485	Visible	6	1014	6	3:Recursos didácticos | 26:Contenido Web | 27:Eventos | 29:Foto minerales | 30:Crónica | 33:Foto de la crónica
+659	GESTIÓN ESCAPARATE	8858	0	NULL	[NODO]	NULL	481	Noticias	7	89	2	3:Recursos didácticos | 26:Contenido Web
+660	Menu NoticiasMinas	8394	8405	0	[NODO]	0	1598	Galeria Fotos	1	48	2	26:Contenido Web | 29:Foto minerales
+660	Menu NoticiasMinas	8406	8405	0	[NODO]	0	1606	Feria del Libro 2010	2	32	1	29:Foto minerales
+660	Menu NoticiasMinas	8408	8405	0	[NODO]	0	1607	Premios Club Deportivo	3	14	1	29:Foto minerales
+660	Menu NoticiasMinas	8837	8405	0	[NODO]	0	1715	Mercadillo de Intercambio	4	9	1	29:Foto minerales
+660	Menu NoticiasMinas	8839	8405	0	[NODO]	0	1717	Club de Moria	5	6	1	29:Foto minerales
+661	SIC Noticias Minas	8139	0	NULL	[NODO]	NULL	1562	Sección Primaria	1	4	1	26:Contenido Web
+661	SIC Noticias Minas	8140	0	NULL	[NODO]	NULL	1563	Sección Secundaria	2	31	1	26:Contenido Web
+661	SIC Noticias Minas	8141	0	NULL	[NODO]	NULL	1564	Sección Terciaria	3	8	1	26:Contenido Web
+661	SIC Noticias Minas	8142	0	NULL	[NODO]	NULL	1565	Visible	4	306	2	26:Contenido Web | 29:Foto minerales
+661	SIC Noticias Minas	8143	0	NULL	[NODO]	NULL	1566	Últimas Noticias	5	13	1	26:Contenido Web
+661	SIC Noticias Minas	8144	0	NULL	[NODO]	NULL	1567	Noticias	6	96	1	26:Contenido Web
+661	SIC Noticias Minas	8145	0	NULL	[NODO]	NULL	1568	Destacados	7	4	1	26:Contenido Web
+661	SIC Noticias Minas	8349	0	NULL	[NODO]	NULL	1598	Galeria Fotos	8	48	2	26:Contenido Web | 29:Foto minerales
+663	Vistosidad del Mineral	8178	0	NULL	[NODO]	NULL	1574	Excepcional	1	70	1	29:Foto minerales
+663	Vistosidad del Mineral	8179	0	NULL	[NODO]	NULL	1575	Común	2	164	1	29:Foto minerales
+666	COLECCIONES VIRTUALES	8244	0	NULL	[NODO]	NULL	1585	CV Hiendelaencina	1	8	1	29:Foto minerales
+667	Sección Privada (INTRANET)	8291	0	NULL	[NODO]	NULL	1591	Sec Princ	1	1	1	26:Contenido Web
+667	Sección Privada (INTRANET)	8292	0	NULL	[NODO]	NULL	1592	Sec Secun	2	1	1	26:Contenido Web
+667	Sección Privada (INTRANET)	8293	0	NULL	[NODO]	NULL	1593	Sec Terc 	3	1	1	26:Contenido Web
+667	Sección Privada (INTRANET)	8294	0	NULL	[NODO]	NULL	1594	Visible	4	2	1	26:Contenido Web
+667	Sección Privada (INTRANET)	8295	0	NULL	[NODO]	NULL	1595	Noticias	5	2	1	26:Contenido Web
+668	EXCURSIONES ANUALES	8392	0	NULL	[NODO]	NULL	1605	excursiones 2010	1	4	1	26:Contenido Web
+669	Menu Galerías Fotos	8401	0	NULL	[NODO]	NULL	1598	Galeria Fotos	1	48	2	26:Contenido Web | 29:Foto minerales
+669	Menu Galerías Fotos	8404	0	NULL	[NODO]	NULL	1606	Feria del Libro 2010	2	32	1	29:Foto minerales
+670	Galerías Fotográficas	8403	0	NULL	[NODO]	NULL	1606	Feria del Libro 2010	1	32	1	29:Foto minerales
+670	Galerías Fotográficas	8407	0	NULL	[NODO]	NULL	1607	Premios Club Deportivo	2	14	1	29:Foto minerales
+670	Galerías Fotográficas	8836	0	NULL	[NODO]	NULL	1715	Mercadillo de Intercambio	3	9	1	29:Foto minerales
+670	Galerías Fotográficas	8838	0	NULL	[NODO]	NULL	1717	Club de Moria	4	6	1	29:Foto minerales
+671	PARA BORRAR	8416	0	NULL	[NODO]	NULL	1689	Informe	1	0	0	NULL
+673	Cristales 3.0	8429	0	NULL	[NODO]	NULL	1691	SecPrin	1	1	1	26:Contenido Web
+673	Cristales 3.0	8430	0	NULL	[NODO]	NULL	1692	Sec Secun	2	0	0	NULL
+673	Cristales 3.0	8431	0	NULL	[NODO]	NULL	1693	Sec Terc	3	0	0	NULL
+673	Cristales 3.0	8432	0	NULL	[NODO]	NULL	1694	Noticias	4	0	0	NULL
+673	Cristales 3.0	8433	0	NULL	[NODO]	NULL	1695	Visible	5	16	1	26:Contenido Web
+674	Menu Inicio Nuevo	8982	8870	0	[NODO]	0	1764	Galería Hiendelaencina (Nueva)	2	39	2	26:Contenido Web | 29:Foto minerales
+674	Menu Inicio Nuevo	8978	8935	0	[NODO]	0	1762	Galería Bustarviejo (Nueva)	4	29	1	29:Foto minerales
+674	Menu Inicio Nuevo	9013	8937	0	[NODO]	0	1772	Osa de la Vega fotos municipio	4	7	1	29:Foto minerales
+674	Menu Inicio Nuevo	9010	8938	0	[NODO]	0	1770	Mineral 2.0 en Navasfrías	3	19	1	29:Foto minerales
+674	Menu Inicio Nuevo	9015	8938	0	[NODO]	0	1771	Navasfrias Nueva Galería	4	19	1	29:Foto minerales
+674	Menu Inicio Nuevo	8989	8941	0	[NODO]	0	1765	Bustarviejo en la ETSIM	4	9	1	29:Foto minerales
+674	Menu Inicio Nuevo	8997	8946	0	[NODO]	0	1767	Osa de la Vega en la ETSIM	5	17	1	29:Foto minerales
+674	Menu Inicio Nuevo	8999	8947	0	[NODO]	0	1768	Osa de la Vega fotos municipio	1	10	1	29:Foto minerales
+674	Menu Inicio Nuevo	8991	8952	0	[NODO]	0	1766	Navasfrías en la ETSIM	4	14	1	29:Foto minerales
+676	Menú Navasfrías Nuevo	8806	0	NULL	[NODO]	NULL	1709	Galería Fotos de Navasfrías	5	33	1	29:Foto minerales
+676	Menú Navasfrías Nuevo	9110	8806	2	Filtros	1709	1709	Galería Fotos de Navasfrías	1	33	1	29:Foto minerales
+676	Menú Navasfrías Nuevo	8884	8806	2	Filtros	1709	1742	Río Rubios	2	21	1	29:Foto minerales
+678	Menú Bustarviejo Nuevo	8824	0	NULL	[NODO]	NULL	1714	GALERÍA DE IMÁGENES DE BUSTARVIEJO	7	28	2	26:Contenido Web | 29:Foto minerales
+680	Menú Hiendelaencina Nuevo	8825	0	NULL	[NODO]	NULL	1712	GALERÍA DE IMÁGENES DE HIENDELAENCINA	7	8	1	29:Foto minerales
+681	Menú Burguillos del Cerro Nuevo	8816	0	NULL	[NODO]	NULL	1710	Galería de Fotos Burguillos del Cerro	6	2	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8766	0	NULL	[NODO]	NULL	1709	Galería Fotos de Navasfrías	1	33	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8799	0	NULL	[NODO]	NULL	1710	Galería de Fotos Burguillos del Cerro	2	2	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8818	0	NULL	[NODO]	NULL	1712	GALERÍA DE IMÁGENES DE HIENDELAENCINA	3	8	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8821	0	NULL	[NODO]	NULL	1714	GALERÍA DE IMÁGENES DE BUSTARVIEJO	4	28	2	26:Contenido Web | 29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8883	0	NULL	[NODO]	NULL	1742	Río Rubios	5	21	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8885	0	NULL	[NODO]	NULL	1743	Río Águeda	6	4	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8886	0	NULL	[NODO]	NULL	1744	Minerales	7	1	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8887	0	NULL	[NODO]	NULL	1745	Naturaleza	8	0	0	NULL
+686	GALERÍA FOTOGRÁFICA	8888	0	NULL	[NODO]	NULL	1746	Antiguas casas mineras	9	5	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8889	0	NULL	[NODO]	NULL	1747	Galerias (Minas)	10	11	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8890	0	NULL	[NODO]	NULL	1748	Senderismo	11	7	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8916	0	NULL	[NODO]	NULL	1752	Minería y Arqueología	12	20	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8917	0	NULL	[NODO]	NULL	1753	Historia de Osa	13	0	0	NULL
+686	GALERÍA FOTOGRÁFICA	8918	0	NULL	[NODO]	NULL	1754	Osa, gente y costumbres	14	0	0	NULL
+686	GALERÍA FOTOGRÁFICA	8927	0	NULL	[NODO]	NULL	1762	Galería Bustarviejo (Nueva)	15	29	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8979	0	NULL	[NODO]	NULL	1763	Galeria Navasfrías (Nueva)	16	0	0	NULL
+686	GALERÍA FOTOGRÁFICA	8988	0	NULL	[NODO]	NULL	1765	Bustarviejo en la ETSIM	17	9	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8990	0	NULL	[NODO]	NULL	1766	Navasfrías en la ETSIM	18	14	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8995	0	NULL	[NODO]	NULL	1767	Osa de la Vega en la ETSIM	19	17	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8998	0	NULL	[NODO]	NULL	1768	Osa de la Vega fotos municipio	20	10	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	9005	0	NULL	[NODO]	NULL	1769	Navasfrías fotos ETSIM	21	0	0	NULL
+686	GALERÍA FOTOGRÁFICA	9008	0	NULL	[NODO]	NULL	1770	Mineral 2.0 en Navasfrías	22	19	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	9011	0	NULL	[NODO]	NULL	1771	Navasfrias Nueva Galería	23	19	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	9012	0	NULL	[NODO]	NULL	1772	Osa de la Vega fotos municipio	24	7	1	29:Foto minerales
+689	GALERIAS FOTOGRÁFICAS	8853	0	NULL	[NODO]	NULL	1731	Talleres Expominerales 2010	1	0	0	NULL
+689	GALERIAS FOTOGRÁFICAS	8854	0	NULL	[NODO]	NULL	1732	Visita a la Mina	2	0	0	NULL
+689	GALERIAS FOTOGRÁFICAS	8855	0	NULL	[NODO]	NULL	1733	Planetario	3	0	0	NULL
+689	GALERIAS FOTOGRÁFICAS	8856	0	NULL	[NODO]	NULL	1734	Presentación	4	0	0	NULL
+689	GALERIAS FOTOGRÁFICAS	8900	0	NULL	[NODO]	NULL	1750	EL MISTERIO DE LOS CRISTALES GIGANTES	5	7	1	29:Foto minerales
+689	GALERIAS FOTOGRÁFICAS	8910	0	NULL	[NODO]	NULL	1751	Presentación Navasfrías	6	11	1	29:Foto minerales
+690	BUSCADORES	8877	0	NULL	[NODO]	NULL	1738	Mindat	1	1	1	26:Contenido Web
+690	BUSCADORES	8878	0	NULL	[NODO]	NULL	1739	Cristamine	2	1	1	26:Contenido Web
+691	SECCIONES OSA DE LA VEGA	8919	0	NULL	[NODO]	NULL	1755	Sección Principal (O.V)	1	0	0	NULL
+691	SECCIONES OSA DE LA VEGA	8920	0	NULL	[NODO]	NULL	1756	Sección Secundaria (O.V)	2	2	1	26:Contenido Web
+691	SECCIONES OSA DE LA VEGA	8921	0	NULL	[NODO]	NULL	1757	Sección Terciaria (O.V)	3	0	0	NULL
+691	SECCIONES OSA DE LA VEGA	8922	0	NULL	[NODO]	NULL	1758	Noticias 	4	0	0	NULL
+692	EXPOMINERALES 2009	9087	0	NULL	[NODO]	NULL	1779	Exposición de Meteoritos	1	1	1	29:Foto minerales
+693	GALERIAS FOTOGRAFICAS	9098	0	NULL	[NODO]	NULL	1780	Galería de Zamora	1	1	1	33:Foto de la crónica
+694	Web CCCM	9137	0	NULL	[NODO]	NULL	1790	Visible CCCM	1	24	1	26:Contenido Web
+694	Web CCCM	9138	0	NULL	[NODO]	NULL	1791	Der 1 CCCM	2	2	1	26:Contenido Web
+694	Web CCCM	9139	0	NULL	[NODO]	NULL	1792	Der 2 CCCM	3	2	1	26:Contenido Web
+694	Web CCCM	9140	0	NULL	[NODO]	NULL	1793	Der 3 CCCM	4	4	1	26:Contenido Web
+694	Web CCCM	9144	0	NULL	[NODO]	NULL	1797	Der 4 CCCM	5	11	1	26:Contenido Web
+694	Web CCCM	9141	0	NULL	[NODO]	NULL	1794	Central 1 CCCM	6	1	1	26:Contenido Web
+694	Web CCCM	9142	0	NULL	[NODO]	NULL	1795	Central 2 CCCM	7	4	1	26:Contenido Web
+694	Web CCCM	9143	0	NULL	[NODO]	NULL	1796	Central 3 CCCM	8	1	1	26:Contenido Web
+696	\tTIPO DE ORGANIZACIÓN	9148	0	NULL	[NODO]	NULL	1798	Eventos	1	0	0	NULL
+697	EXPOMINERALES	9149	0	NULL	[NODO]	NULL	1799	Expominerales 2013	1	4	1	26:Contenido Web
+698	MUNICIPIOS RIOJANOS	9150	0	NULL	[NODO]	NULL	1800	Historia de La Rioja	1	2	1	26:Contenido Web
+699	LEÓN	9157	0	NULL	[NODO]	NULL	1802	Municipio Minero León	1	1	1	26:Contenido Web
+699	LEÓN	9158	0	NULL	[NODO]	NULL	1804	Minerales de León	2	0	0	NULL
+699	LEÓN	9159	0	NULL	[NODO]	NULL	1805	Historia de León	3	1	1	26:Contenido Web
+700	MADRID	9162	0	NULL	[NODO]	NULL	1806	Municipio Minero Madrid	1	1	1	26:Contenido Web
+700	MADRID	9163	0	NULL	[NODO]	NULL	1807	Historia de Madrid	2	1	1	26:Contenido Web
+700	MADRID	9164	0	NULL	[NODO]	NULL	1808	Minerales de Madrid	3	0	0	NULL

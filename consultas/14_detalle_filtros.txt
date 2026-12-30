@@ -1,0 +1,2102 @@
+1	Usuarios	578	Exposición	471	471
+1	Usuarios	576	Excursión	447	447
+1	Usuarios	593	Exposición Julio	124	124
+1	Usuarios	577	Socio	78	78
+1	Usuarios	725	Semana de la Ciencia	61	61
+3	Recursos didácticos	485	Visible	62	62
+3	Recursos didácticos	489	Museos	24	24
+3	Recursos didácticos	488	Asociaciones	12	12
+3	Recursos didácticos	506	Talleres	6	6
+3	Recursos didácticos	491	Institutos	2	2
+3	Recursos didácticos	717	Próximas actividades	2	2
+3	Recursos didácticos	481	Noticias	1	1
+3	Recursos didácticos	483	Destacados	1	1
+3	Recursos didácticos	504	Programa	1	1
+3	Recursos didácticos	574	Ferias	1	1
+3	Recursos didácticos	592	Eventos de Evenweb	1	1
+3	Recursos didácticos	594	sección principal	1	1
+3	Recursos didácticos	595	Sección segundo nivel	1	1
+3	Recursos didácticos	596	Sección tercer nivel	1	1
+13	Foro	551	Vocalía Excursiones	2	2
+13	Foro	555	Mineral 2.0	1	1
+13	Foro	556	Vocalía Económica	1	1
+15	Avisos	551	Vocalía Excursiones	2	2
+15	Avisos	552	Propuesta	1	1
+24	Tareas	551	Vocalía Excursiones	3	3
+24	Tareas	529	Tareas	1	1
+24	Tareas	530	Contenidos	1	1
+24	Tareas	531	Personas	1	1
+24	Tareas	554	Aprobado Junta	1	1
+24	Tareas	581	Acta	1	1
+26	Contenido Web	485	Visible	585	585
+26	Contenido Web	1565	Visible	202	202
+26	Contenido Web	559	Bustarviejo	111	111
+26	Contenido Web	1567	Noticias	96	96
+26	Contenido Web	481	Noticias	88	88
+26	Contenido Web	560	Navasfrías	63	63
+26	Contenido Web	545	Hiendelaencina	58	58
+26	Contenido Web	511	Repercusión	55	55
+26	Contenido Web	544	Expositores	44	44
+26	Contenido Web	482	Cronicas	40	40
+26	Contenido Web	712	Burguillos del Cerro	33	33
+26	Contenido Web	1563	Sección Secundaria	31	31
+26	Contenido Web	502	Vendedores marzo 2009	24	24
+26	Contenido Web	1790	Visible CCCM	24	24
+26	Contenido Web	479	GMM	23	23
+26	Contenido Web	595	Sección segundo nivel	22	22
+26	Contenido Web	522	Excursiones	19	19
+26	Contenido Web	546	Historia	19	19
+26	Contenido Web	594	sección principal	18	18
+26	Contenido Web	1597	última hora	18	18
+26	Contenido Web	504	Programa	17	17
+26	Contenido Web	592	Eventos de Evenweb	17	17
+26	Contenido Web	721	Noticias Navasfrias	16	16
+26	Contenido Web	1695	Visible	16	16
+26	Contenido Web	497	Excursiones	15	15
+26	Contenido Web	716	Inicio	15	15
+26	Contenido Web	596	Sección tercer nivel	14	14
+26	Contenido Web	1560	Sección Secundaria	14	14
+26	Contenido Web	506	Talleres	13	13
+26	Contenido Web	562	Asociaciones	13	13
+26	Contenido Web	573	Galerías Fotográficas	13	13
+26	Contenido Web	580	Minas	13	13
+26	Contenido Web	760	CALCITA	13	13
+26	Contenido Web	1556	Recursos Expominerales 2010	13	13
+26	Contenido Web	1566	Últimas Noticias	13	13
+26	Contenido Web	1698	Recursos - Menú Navasfrías Nuevo	13	13
+26	Contenido Web	488	Asociaciones	12	12
+26	Contenido Web	533	Pendiente	12	12
+26	Contenido Web	1050	Noticias (P)	12	12
+26	Contenido Web	484	Principal	11	11
+26	Contenido Web	534	Finalizado	11	11
+26	Contenido Web	564	Minera	11	11
+26	Contenido Web	1573	Actividades 2010	11	11
+26	Contenido Web	1797	Der 4 CCCM	11	11
+26	Contenido Web	483	Destacados	10	10
+26	Contenido Web	537	Galería de fotos	10	10
+26	Contenido Web	538	Protocolo	10	10
+26	Contenido Web	587	Total de Actividades	10	10
+26	Contenido Web	1723	Museo de Minas	10	10
+26	Contenido Web	557	Expominerales	9	9
+26	Contenido Web	752	BLENDA o ESFARELITA	9	9
+26	Contenido Web	789	CUARZO	9	9
+26	Contenido Web	1034	Noticias (N)	9	9
+26	Contenido Web	1558	Proximo evento	9	9
+26	Contenido Web	1697	Recursos - Menú Inicio Nuevo	9	9
+26	Contenido Web	1721	Mineral 2.0	9	9
+26	Contenido Web	486	Jornadas	8	8
+26	Contenido Web	495	Conferencias	8	8
+26	Contenido Web	536	Municipios	8	8
+26	Contenido Web	551	Vocalía Excursiones	8	8
+26	Contenido Web	1036	Sección Secundaria (H)	8	8
+26	Contenido Web	1049	Sección Terciaria (P)	8	8
+26	Contenido Web	1564	Sección Terciaria	8	8
+26	Contenido Web	494	Enlaces de Interés	7	7
+26	Contenido Web	561	Eventos	7	7
+26	Contenido Web	762	CALCOPIRITA	7	7
+26	Contenido Web	768	CERUSITA	7	7
+26	Contenido Web	819	GALENA	7	7
+26	Contenido Web	869	ORO	7	7
+26	Contenido Web	965	Actividades de Apoyo	7	7
+26	Contenido Web	1551	Documentación	7	7
+26	Contenido Web	1555	Presentación proyecto	7	7
+26	Contenido Web	1722	Cristales Virtuales 3.0	7	7
+26	Contenido Web	1760	Osa de la Vega	7	7
+26	Contenido Web	487	Página principal	6	6
+26	Contenido Web	588	Talleres Marzo 2009	6	6
+26	Contenido Web	695	Turismo Activo	6	6
+26	Contenido Web	702	Jornadas	6	6
+26	Contenido Web	714	Servicios	6	6
+26	Contenido Web	718	Colecciones Mineras	6	6
+26	Contenido Web	720	Noticias Hiendelaencina	6	6
+26	Contenido Web	746	BARITA o BARITINA	6	6
+26	Contenido Web	874	PIRITA	6	6
+26	Contenido Web	936	Castilla - La Mancha	6	6
+26	Contenido Web	1062	Guadalajara	6	6
+26	Contenido Web	1091	Colecciones mineras (H)	6	6
+26	Contenido Web	1583	Museos y Colecciones	6	6
+26	Contenido Web	503	Portada	5	5
+26	Contenido Web	529	Tareas	5	5
+26	Contenido Web	547	Mapas	5	5
+26	Contenido Web	570	Reportaje	5	5
+26	Contenido Web	737	ARAGONITO	5	5
+26	Contenido Web	926	YESO	5	5
+26	Contenido Web	935	Cantabria	5	5
+26	Contenido Web	1041	Sección Terciaria (B)	5	5
+26	Contenido Web	1052	Próximas actividades (P)	5	5
+26	Contenido Web	1056	Turismo activo (N)	5	5
+26	Contenido Web	1058	Destacados (H)	5	5
+26	Contenido Web	1561	Sección terciaria	5	5
+26	Contenido Web	1749	Galerias Fotográficas (Navasfrías)	5	5
+26	Contenido Web	478	Simpatizante	4	4
+26	Contenido Web	496	Visitas	4	4
+26	Contenido Web	530	Contenidos	4	4
+26	Contenido Web	584	Exposiciones	4	4
+26	Contenido Web	589	Visitas Marzo 2009	4	4
+26	Contenido Web	745	AZURITA	4	4
+26	Contenido Web	747	MALAQUITA	4	4
+26	Contenido Web	779	COBRE	4	4
+26	Contenido Web	877	PIROMORFITA	4	4
+26	Contenido Web	894	SIDERITA	4	4
+26	Contenido Web	943	Comunidad de Madrid	4	4
+26	Contenido Web	1032	Sección Secundaria (N)	4	4
+26	Contenido Web	1033	Sección Terciaria (N)	4	4
+26	Contenido Web	1037	Sección Terciaria (H)	4	4
+26	Contenido Web	1048	Sección Secundaria (P)	4	4
+26	Contenido Web	1061	Toledo	4	4
+26	Contenido Web	1562	Sección Primaria	4	4
+26	Contenido Web	1568	Destacados	4	4
+26	Contenido Web	1605	excursiones 2010	4	4
+26	Contenido Web	1736	Presentación Municipios	4	4
+26	Contenido Web	1793	Der 3 CCCM	4	4
+26	Contenido Web	1795	Central 2 CCCM	4	4
+26	Contenido Web	1799	Expominerales 2013	4	4
+26	Contenido Web	477	Socio	3	3
+26	Contenido Web	524	Revistas	3	3
+26	Contenido Web	526	Azogue	3	3
+26	Contenido Web	569	Croquis	3	3
+26	Contenido Web	581	Acta	3	3
+26	Contenido Web	786	CRISOCOLA	3	3
+26	Contenido Web	814	FERBERITA	3	3
+26	Contenido Web	816	FLUORITA	3	3
+26	Contenido Web	822	GOETHITA	3	3
+26	Contenido Web	829	HEMIMORFITA	3	3
+26	Contenido Web	856	MIMETITA	3	3
+26	Contenido Web	868	ÓPALO	3	3
+26	Contenido Web	891	SCHEELITA	3	3
+26	Contenido Web	931	Aragón	3	3
+26	Contenido Web	937	Castilla y León	3	3
+26	Contenido Web	940	Extremadura	3	3
+26	Contenido Web	949	Almería	3	3
+26	Contenido Web	1030	Noticias INICIO	3	3
+26	Contenido Web	1038	Noticias (H)	3	3
+26	Contenido Web	1047	Sección Principal (P)	3	3
+26	Contenido Web	1064	Ciudad Real	3	3
+26	Contenido Web	1071	Salamanca	3	3
+26	Contenido Web	1082	Cáceres	3	3
+26	Contenido Web	1092	Sección Principal (BC)	3	3
+26	Contenido Web	1097	Financiación	3	3
+26	Contenido Web	1110	Visible Museos	3	3
+26	Contenido Web	1123	Aliva	3	3
+26	Contenido Web	1604	Últimas Aportaciones	3	3
+26	Contenido Web	1764	Galería Hiendelaencina (Nueva)	3	3
+26	Contenido Web	1774	i+d+i	3	3
+26	Contenido Web	531	Personas	2	2
+26	Contenido Web	535	Error	2	2
+26	Contenido Web	543	Usos de los minerales	2	2
+26	Contenido Web	554	Aprobado Junta	2	2
+26	Contenido Web	571	Vídeos	2	2
+26	Contenido Web	579	Recursos	2	2
+26	Contenido Web	700	Museo	2	2
+26	Contenido Web	709	Colecciones	2	2
+26	Contenido Web	717	Próximas actividades	2	2
+26	Contenido Web	719	Monumento	2	2
+26	Contenido Web	723	Sección Segundo Nivel INICIO	2	2
+26	Contenido Web	724	Sección tercer nivel INICIO	2	2
+26	Contenido Web	730	ANGLESITA	2	2
+26	Contenido Web	766	CASITERITA	2	2
+26	Contenido Web	767	CELESTINA	2	2
+26	Contenido Web	818	FREIESLEBENITA	2	2
+26	Contenido Web	821	GLAUBERITA	2	2
+26	Contenido Web	828	HEMATITES	2	2
+26	Contenido Web	831	HIERRO	2	2
+26	Contenido Web	850	MAGNETITA	2	2
+26	Contenido Web	853	MERCURIO	2	2
+26	Contenido Web	876	PIROLUSITA	2	2
+26	Contenido Web	881	PLATA	2	2
+26	Contenido Web	883	PREHNITA	2	2
+26	Contenido Web	906	TORBERNITA	2	2
+26	Contenido Web	915	URANINITA	2	2
+26	Contenido Web	919	WOLFRAMITA	2	2
+26	Contenido Web	928	Andalucía	2	2
+26	Contenido Web	932	Asturias	2	2
+26	Contenido Web	944	Región de Murcia	2	2
+26	Contenido Web	953	Cordoba	2	2
+26	Contenido Web	959	Zaragoza	2	2
+26	Contenido Web	1039	Sección Principal (B)	2	2
+26	Contenido Web	1040	Sección Secundaria (B)	2	2
+26	Contenido Web	1093	Sección Secundaria (BC)	2	2
+26	Contenido Web	1098	Sección Principal(I)	2	2
+26	Contenido Web	1099	Sección Secundaria(I)	2	2
+26	Contenido Web	1104	Visible museos	2	2
+26	Contenido Web	1225	El Horcajo	2	2
+26	Contenido Web	1263	Hiendelaencina	2	2
+26	Contenido Web	1296	Linares	2	2
+26	Contenido Web	1557	Actividades	2	2
+26	Contenido Web	1571	Musealización Exterior	2	2
+26	Contenido Web	1576	ACTE (B)	2	2
+26	Contenido Web	1577	Minerales de Bustarviejo (B)	2	2
+26	Contenido Web	1594	Visible	2	2
+26	Contenido Web	1595	Noticias	2	2
+26	Contenido Web	1699	Recursos -  Menú Hiendelaencina Nuevo	2	2
+26	Contenido Web	1700	Recursos -  Menú Bustarviejo Nuevo	2	2
+26	Contenido Web	1737	Navasfrías	2	2
+26	Contenido Web	1756	Sección Secundaria (O.V)	2	2
+26	Contenido Web	1775	servicios sostenibles	2	2
+26	Contenido Web	1791	Der 1 CCCM	2	2
+26	Contenido Web	1792	Der 2 CCCM	2	2
+26	Contenido Web	1800	Historia de La Rioja	2	2
+26	Contenido Web	491	Institutos	1	1
+26	Contenido Web	508	Concurso	1	1
+26	Contenido Web	509	trucos	1	1
+26	Contenido Web	523	Visitas	1	1
+26	Contenido Web	528	Próximas Excursiones	1	1
+26	Contenido Web	539	Los Minerales en la naturaleza	1	1
+26	Contenido Web	540	Artículos	1	1
+26	Contenido Web	552	Propuesta	1	1
+26	Contenido Web	567	Centros Educativos	1	1
+26	Contenido Web	575	Exposiciones	1	1
+26	Contenido Web	578	Exposición	1	1
+26	Contenido Web	582	fotografía	1	1
+26	Contenido Web	585	Actividades	1	1
+26	Contenido Web	586	Programa	1	1
+26	Contenido Web	591	Aviso Inscrpciones 2009	1	1
+26	Contenido Web	593	Exposición Julio	1	1
+26	Contenido Web	701	Oficina de turismo	1	1
+26	Contenido Web	707	Visitas guiadas	1	1
+26	Contenido Web	708	Divulgación	1	1
+26	Contenido Web	711	Minglanilla	1	1
+26	Contenido Web	734	ANTIMONITA o ESTIBINA	1	1
+26	Contenido Web	735	APATITO	1	1
+26	Contenido Web	739	ARSENOPIRITA	1	1
+26	Contenido Web	743	AUTUNITA	1	1
+26	Contenido Web	744	AZUFRE	1	1
+26	Contenido Web	749	BERILO	1	1
+26	Contenido Web	750	BIOTITA	1	1
+26	Contenido Web	759	CALCANTITA	1	1
+26	Contenido Web	763	CALCOSINA o CALCOCITA	1	1
+26	Contenido Web	764	CAOLINITA	1	1
+26	Contenido Web	791	CUPRITA	1	1
+26	Contenido Web	798	DOLOMITA	1	1
+26	Contenido Web	823	GRAFITO	1	1
+26	Contenido Web	824	GRANATE	1	1
+26	Contenido Web	846	LEPIDOLITA	1	1
+26	Contenido Web	848	LINARITA	1	1
+26	Contenido Web	849	MAGNESITA	1	1
+26	Contenido Web	852	MARCASITA	1	1
+26	Contenido Web	860	MOSCOVITA	1	1
+26	Contenido Web	870	OROPIMENTE	1	1
+26	Contenido Web	873	PIRARGIRITA	1	1
+26	Contenido Web	887	REJALGAR	1	1
+26	Contenido Web	892	SEPIOLITA	1	1
+26	Contenido Web	900	TALCO	1	1
+26	Contenido Web	903	TETRAEDRITA	1	1
+26	Contenido Web	909	TURMALINA	1	1
+26	Contenido Web	924	WULFENITA	1	1
+26	Contenido Web	942	La Rioja	1	1
+26	Contenido Web	947	Melilla	1	1
+26	Contenido Web	954	Granada	1	1
+26	Contenido Web	955	Huelva	1	1
+26	Contenido Web	956	Jaén	1	1
+26	Contenido Web	967	Noticias Bustarviejo	1	1
+26	Contenido Web	1031	Sección Principal (N)	1	1
+26	Contenido Web	1035	Sección Principal (H)	1	1
+26	Contenido Web	1053	Turismo activo (P)	1	1
+26	Contenido Web	1054	Destacados (N)	1	1
+26	Contenido Web	1057	Turismo activo (H)	1	1
+26	Contenido Web	1063	Cuenca 	1	1
+26	Contenido Web	1065	Albacete	1	1
+26	Contenido Web	1072	Soria 	1	1
+26	Contenido Web	1074	Zamora	1	1
+26	Contenido Web	1083	Badajoz	1	1
+26	Contenido Web	1095	Noticias (BC)	1	1
+26	Contenido Web	1100	Sección Terciaria(I)	1	1
+26	Contenido Web	1102	Noticias	1	1
+26	Contenido Web	1103	Destacados	1	1
+26	Contenido Web	1108	Sección Secundaria Museos	1	1
+26	Contenido Web	1112	Noticias Museos	1	1
+26	Contenido Web	1121	Alcudia	1	1
+26	Contenido Web	1125	Almadén	1	1
+26	Contenido Web	1128	Almuradiel	1	1
+26	Contenido Web	1130	Ambasaguas	1	1
+26	Contenido Web	1136	Arnuero	1	1
+26	Contenido Web	1172	Cabo de Gata	1	1
+26	Contenido Web	1177	Cala	1	1
+26	Contenido Web	1191	Cartagena	1	1
+26	Contenido Web	1211	Ciempozuelos	1	1
+26	Contenido Web	1243	Fuentenebro	1	1
+26	Contenido Web	1279	La Cabrera	1	1
+26	Contenido Web	1281	La Collada	1	1
+26	Contenido Web	1310	Luarca	1	1
+26	Contenido Web	1326	Molina de Aragón	1	1
+26	Contenido Web	1343	Navas de Ricomalillo	1	1
+26	Contenido Web	1366	Pardos	1	1
+26	Contenido Web	1419	Santa Eufemia	1	1
+26	Contenido Web	1433	Sierra de Guadarrama	1	1
+26	Contenido Web	1559	Sección Principal	1	1
+26	Contenido Web	1570	Seguridad	1	1
+26	Contenido Web	1580	Mineral de la semana	1	1
+26	Contenido Web	1581	Colección del mes	1	1
+26	Contenido Web	1582	Sabías que:	1	1
+26	Contenido Web	1586	Vocalía de Socios	1	1
+26	Contenido Web	1588	Vocalía Captación	1	1
+26	Contenido Web	1589	Vocalía Comunicación	1	1
+26	Contenido Web	1590	Vocalía Organización y Relaciones Institucionales	1	1
+26	Contenido Web	1591	Sec Princ	1	1
+26	Contenido Web	1592	Sec Secun	1	1
+26	Contenido Web	1593	Sec Terc 	1	1
+26	Contenido Web	1596	Comunicados	1	1
+26	Contenido Web	1598	Galeria Fotos	1	1
+26	Contenido Web	1690	Estudio	1	1
+26	Contenido Web	1691	SecPrin	1	1
+26	Contenido Web	1702	Recursos - Menú Burguillos del Cerro	1	1
+26	Contenido Web	1704	Recursos - Menú Enlaces Nuevo	1	1
+26	Contenido Web	1705	Recursos - Menú Mapa Web Nuevo	1	1
+26	Contenido Web	1708	Minerales de Burguillos	1	1
+26	Contenido Web	1714	GALERÍA DE IMÁGENES DE BUSTARVIEJO	1	1
+26	Contenido Web	1735	PARA BORRAR	1	1
+26	Contenido Web	1738	Mindat	1	1
+26	Contenido Web	1739	Cristamine	1	1
+26	Contenido Web	1759	Galerías Fotográficas (Osa de la Vega)	1	1
+26	Contenido Web	1773	Albuñuelas	1	1
+26	Contenido Web	1776	recursos publicos	1	1
+26	Contenido Web	1781	VARISCITA	1	1
+26	Contenido Web	1788	GERMANIO	1	1
+26	Contenido Web	1789	STOLZITA	1	1
+26	Contenido Web	1794	Central 1 CCCM	1	1
+26	Contenido Web	1796	Central 3 CCCM	1	1
+26	Contenido Web	1802	Municipio Minero León	1	1
+26	Contenido Web	1805	Historia de León	1	1
+26	Contenido Web	1806	Municipio Minero Madrid	1	1
+26	Contenido Web	1807	Historia de Madrid	1	1
+27	Eventos	506	Talleres	46	46
+27	Eventos	485	Visible	7	7
+27	Eventos	479	GMM	4	4
+27	Eventos	484	Principal	4	4
+27	Eventos	523	Visitas	4	4
+27	Eventos	521	Talleres	3	3
+27	Eventos	522	Excursiones	2	2
+27	Eventos	496	Visitas	1	1
+28	Minerales	619	Translucido	109	109
+28	Minerales	928	Andalucía	104	104
+28	Minerales	675	Cristalizado	100	100
+28	Minerales	618	Transparente	81	81
+28	Minerales	608	Vitreo	78	78
+28	Minerales	673	Granular	66	66
+28	Minerales	645	Prismatico	63	63
+28	Minerales	667	Raya Incolora	58	58
+28	Minerales	661	Blanco	56	56
+28	Minerales	949	Almería	56	56
+28	Minerales	626	Verde	52	52
+28	Minerales	937	Castilla y León	52	52
+28	Minerales	938	Cataluña	52	52
+28	Minerales	936	Castilla - La Mancha	49	49
+28	Minerales	955	Huelva	48	48
+28	Minerales	951	Málaga	47	47
+28	Minerales	943	Comunidad de Madrid	45	45
+28	Minerales	662	Amarillo	44	44
+28	Minerales	954	Granada	44	44
+28	Minerales	953	Cordoba	43	43
+28	Minerales	956	Jaén	43	43
+28	Minerales	940	Extremadura	42	42
+28	Minerales	941	Galicia	39	39
+28	Minerales	952	Sevilla	39	39
+28	Minerales	660	Gris	38	38
+28	Minerales	643	Tabular	37	37
+28	Minerales	620	Opaco	36	36
+28	Minerales	638	Monoclinico	35	35
+28	Minerales	665	Rojo	35	35
+28	Minerales	622	Raya Blanca	34	34
+28	Minerales	659	Negro	34	34
+28	Minerales	634	Ortorrombico	32	32
+28	Minerales	672	Macizo	32	32
+28	Minerales	663	Pardo	31	31
+28	Minerales	654	Masivo	30	30
+28	Minerales	676	Maclado	29	29
+28	Minerales	615	Metalico	28	28
+28	Minerales	627	Azul	27	27
+28	Minerales	630	Raya Negra	27	27
+28	Minerales	944	Región de Murcia	27	27
+28	Minerales	633	Cúbico	26	26
+28	Minerales	635	Hexagonal	26	26
+28	Minerales	931	Aragón	24	24
+28	Minerales	957	Huesca	24	24
+28	Minerales	959	Zaragoza	24	24
+28	Minerales	1083	Badajoz	24	24
+28	Minerales	932	Asturias	23	23
+28	Minerales	614	Perlado	22	22
+28	Minerales	644	Hojoso	22	22
+28	Minerales	1077	Girona	22	22
+28	Minerales	1078	Barcelona 	22	22
+28	Minerales	606	Adamantino	21	21
+28	Minerales	958	Teruel	21	21
+28	Minerales	1064	Ciudad Real	21	21
+28	Minerales	1082	Cáceres	21	21
+28	Minerales	679	Compacto	20	20
+28	Minerales	669	Columnar	19	19
+28	Minerales	1062	Guadalajara	19	19
+28	Minerales	1071	Salamanca	19	19
+28	Minerales	1086	A Coruña	19	19
+28	Minerales	641	Fibroso	18	18
+28	Minerales	664	Terroso	18	18
+28	Minerales	610	resinoso	17	17
+28	Minerales	1022	Sulfuro	17	17
+28	Minerales	671	Incoloro	16	16
+28	Minerales	946	País Vasco	16	16
+28	Minerales	1172	Cabo de Gata	15	15
+28	Minerales	989	Filosilicato	14	14
+28	Minerales	1399	Riotinto	14	14
+28	Minerales	637	Tetragonal	13	13
+28	Minerales	653	Radiado	13	13
+28	Minerales	668	Reniforme	13	13
+28	Minerales	935	Cantabria	13	13
+28	Minerales	939	Comunidad Valenciana	13	13
+28	Minerales	942	La Rioja	13	13
+28	Minerales	616	Sub-metalico	12	12
+28	Minerales	666	Rosa	12	12
+28	Minerales	670	Estalactítico	12	12
+28	Minerales	979	Carbonato	12	12
+28	Minerales	988	Elemento Nativo	12	12
+28	Minerales	639	Triclinico	11	11
+28	Minerales	655	Globular	11	11
+28	Minerales	656	Botroidal	11	11
+28	Minerales	674	Escamoso	11	11
+28	Minerales	1006	Nesosilicato	11	11
+28	Minerales	1027	Tectosilicato	11	11
+28	Minerales	1069	León 	11	11
+28	Minerales	1074	Zamora	11	11
+28	Minerales	1087	Ourense	11	11
+28	Minerales	628	Raya Roja	10	10
+28	Minerales	950	Cádiz	10	10
+28	Minerales	613	Sedoso	9	9
+28	Minerales	1004	Inosilicato	9	9
+28	Minerales	1019	Sulfato	9	9
+28	Minerales	1067	Burgos	9	9
+28	Minerales	1075	Tarragona	9	9
+28	Minerales	1085	Lugo	9	9
+28	Minerales	1296	Linares	9	9
+28	Minerales	1319	Mazarrón	9	9
+28	Minerales	1453	Tibidabo	9	9
+28	Minerales	682	Castaño	8	8
+28	Minerales	688	Laminar	8	8
+28	Minerales	945	Navarra	8	8
+28	Minerales	995	Fosfato	8	8
+28	Minerales	1021	Sulfosal	8	8
+28	Minerales	1061	Toledo	8	8
+28	Minerales	1084	Pontevedra	8	8
+28	Minerales	1088	Vizcaya	8	8
+28	Minerales	1263	Hiendelaencina	8	8
+28	Minerales	1425	Serranía de Ronda	8	8
+28	Minerales	623	Raya Amarilla	7	7
+28	Minerales	631	Raya Gris	7	7
+28	Minerales	1089	Guizpuzcoa 	7	7
+28	Minerales	1166	Burguillos del Cerro	7	7
+28	Minerales	1177	Cala	7	7
+28	Minerales	1255	Guadalcanal	7	7
+28	Minerales	1392	Reocín	7	7
+28	Minerales	617	Terroso	6	6
+28	Minerales	624	Naranja	6	6
+28	Minerales	677	Criptocristalino	6	6
+28	Minerales	934	Canarias	6	6
+28	Minerales	1081	Alicante 	6	6
+28	Minerales	1125	Almadén	6	6
+28	Minerales	1147	Barruecopardo	6	6
+28	Minerales	1191	Cartagena	6	6
+28	Minerales	1252	Gistain	6	6
+28	Minerales	625	Raya Parda	5	5
+28	Minerales	651	Geoda	5	5
+28	Minerales	686	Raya Castaña	5	5
+28	Minerales	933	Illes Baleares	5	5
+28	Minerales	999	Haluro	5	5
+28	Minerales	1060	Santa C. de Tenerife	5	5
+28	Minerales	1063	Cuenca 	5	5
+28	Minerales	1152	Bellmunt	5	5
+28	Minerales	1167	Bustarviejo	5	5
+28	Minerales	1223	El Escorial	5	5
+28	Minerales	1352	Olot	5	5
+28	Minerales	1407	Sallent	5	5
+28	Minerales	1442	Somorrostro	5	5
+28	Minerales	1451	Tharsis	5	5
+28	Minerales	1479	Villamanín	5	5
+28	Minerales	612	Graso	4	4
+28	Minerales	647	Arborescente	4	4
+28	Minerales	983	Ciclosilicato	4	4
+28	Minerales	1065	Albacete	4	4
+28	Minerales	1066	Ávila	4	4
+28	Minerales	1068	Segovia	4	4
+28	Minerales	1076	Lleida 	4	4
+28	Minerales	1080	Castellón 	4	4
+28	Minerales	1132	Andújar	4	4
+28	Minerales	1187	Cardona	4	4
+28	Minerales	1189	Carratraca	4	4
+28	Minerales	1287	La Unión	4	4
+28	Minerales	1308	Losacio	4	4
+28	Minerales	1348	Ojos Negros	4	4
+28	Minerales	1378	Pola de Lena	4	4
+28	Minerales	1434	Sierra de la Capelada	4	4
+28	Minerales	1443	Somosierra	4	4
+28	Minerales	1445	Suria	4	4
+28	Minerales	611	Ceroso	3	3
+28	Minerales	640	Amorfo	3	3
+28	Minerales	642	Acicular	3	3
+28	Minerales	648	Dendritico	3	3
+28	Minerales	690	Mate	3	3
+28	Minerales	824	GRANATE	3	3
+28	Minerales	1000	Hidróxido	3	3
+28	Minerales	1012	Oxido	3	3
+28	Minerales	1017	Sorosilicato	3	3
+28	Minerales	1070	Palencia	3	3
+28	Minerales	1079	Valencia 	3	3
+28	Minerales	1115	Albalá	3	3
+28	Minerales	1116	Alburquerque	3	3
+28	Minerales	1128	Almuradiel	3	3
+28	Minerales	1134	Aranjuez	3	3
+28	Minerales	1161	Boal	3	3
+28	Minerales	1174	Cabo Ortegal	3	3
+28	Minerales	1176	Cadaqués	3	3
+28	Minerales	1200	Cerezo del Rio Tirón	3	3
+28	Minerales	1222	El Cardoso	3	3
+28	Minerales	1225	El Horcajo	3	3
+28	Minerales	1228	El Pedroso	3	3
+28	Minerales	1244	Fuenteovejuna	3	3
+28	Minerales	1272	Infiesto	3	3
+28	Minerales	1276	Jumilla	3	3
+28	Minerales	1299	Logrosán	3	3
+28	Minerales	1316	Marbella	3	3
+28	Minerales	1317	Maro	3	3
+28	Minerales	1323	Minglanilla	3	3
+28	Minerales	1337	Morón	3	3
+28	Minerales	1338	Motril	3	3
+28	Minerales	1366	Pardos	3	3
+28	Minerales	1368	Peguerinos	3	3
+28	Minerales	1370	Peñaflor	3	3
+28	Minerales	1375	Petrel	3	3
+28	Minerales	1384	Puebla de Lillo	3	3
+28	Minerales	1390	Reinosa	3	3
+28	Minerales	1405	Saelices el Chico	3	3
+28	Minerales	1427	Sierra Albarrana	3	3
+28	Minerales	1428	Sierra Almagrera	3	3
+28	Minerales	649	Reticulado	2	2
+28	Minerales	658	Rosa	2	2
+28	Minerales	681	Subtransparente	2	2
+28	Minerales	684	Pepitas	2	2
+28	Minerales	685	Subtranslucido	2	2
+28	Minerales	692	Capilar	2	2
+28	Minerales	916	VANADINITA	2	2
+28	Minerales	947	Melilla	2	2
+28	Minerales	948	Ceuta	2	2
+28	Minerales	975	Arseniato	2	2
+28	Minerales	978	Borato	2	2
+28	Minerales	1029	Wolframato	2	2
+28	Minerales	1127	Almonaster	2	2
+28	Minerales	1129	Alora	2	2
+28	Minerales	1141	Aznalcollar	2	2
+28	Minerales	1144	Balsareny	2	2
+28	Minerales	1149	Baza	2	2
+28	Minerales	1150	Beariz	2	2
+28	Minerales	1153	Belorado	2	2
+28	Minerales	1157	Beteta	2	2
+28	Minerales	1158	Biel	2	2
+28	Minerales	1171	Cabo de Creus	2	2
+28	Minerales	1175	Cabrales	2	2
+28	Minerales	1186	Cardeña	2	2
+28	Minerales	1202	Cerro de San Pedro	2	2
+28	Minerales	1211	Ciempozuelos	2	2
+28	Minerales	1213	Colmenar Viejo	2	2
+28	Minerales	1214	Comillas	2	2
+28	Minerales	1215	Conil	2	2
+28	Minerales	1220	El Berrocal	2	2
+28	Minerales	1221	El Calerizo	2	2
+28	Minerales	1226	El Hoyazo	2	2
+28	Minerales	1229	El Perdón	2	2
+28	Minerales	1233	Espinavell	2	2
+28	Minerales	1235	Estepona	2	2
+28	Minerales	1237	Ezcaray	2	2
+28	Minerales	1241	Fortuna	2	2
+28	Minerales	1258	Gualba	2	2
+28	Minerales	1262	Herrerías	2	2
+28	Minerales	1265	Horcajo de la Sierra	2	2
+28	Minerales	1266	Horcajuelo	2	2
+28	Minerales	1267	Hornachuelos	2	2
+28	Minerales	1271	Infesto	2	2
+28	Minerales	1273	Islas Columbretes	2	2
+28	Minerales	1278	La Acebeda	2	2
+28	Minerales	1279	La Cabrera	2	2
+28	Minerales	1290	Lalín	2	2
+28	Minerales	1322	Mieres	2	2
+28	Minerales	1324	Miraflores	2	2
+28	Minerales	1377	Plasenzuela	2	2
+28	Minerales	1385	Puerto de la Cruz Verde	2	2
+28	Minerales	1391	Remolinos	2	2
+28	Minerales	1393	Ribadesella	2	2
+28	Minerales	1394	Ribes de Freser	2	2
+28	Minerales	1398	Riopar	2	2
+28	Minerales	1406	Salave	2	2
+28	Minerales	1417	Santa Comba	2	2
+28	Minerales	1418	Santa Cruz de Mudela	2	2
+28	Minerales	1419	Santa Eufemia	2	2
+28	Minerales	1422	Santiago de Compostela	2	2
+28	Minerales	1433	Sierra de Guadarrama	2	2
+28	Minerales	1450	Tenerife	2	2
+28	Minerales	1468	Valdemierque	2	2
+28	Minerales	1469	Valencia de Alcántara	2	2
+28	Minerales	1472	Vallecas	2	2
+28	Minerales	1481	Villanueva de Córdoba	2	2
+28	Minerales	1485	Villarrubia de Santiago	2	2
+28	Minerales	1489	Vimianzo	2	2
+28	Minerales	1494	Zalamea la Real	2	2
+28	Minerales	621	Sin brillo	1	1
+28	Minerales	646	Coraloide	1	1
+28	Minerales	650	Foliado	1	1
+28	Minerales	652	Drusa	1	1
+28	Minerales	678	Resplandeciente	1	1
+28	Minerales	680	Grasiento	1	1
+28	Minerales	683	Reluciente	1	1
+28	Minerales	687	Arcilloso	1	1
+28	Minerales	689	Oseo	1	1
+28	Minerales	691	Esferolitico	1	1
+28	Minerales	693	Mamilar	1	1
+28	Minerales	694	Amorfo	1	1
+28	Minerales	726	ACANTITA	1	1
+28	Minerales	727	ACTINOLITA	1	1
+28	Minerales	729	ANDALUCITA	1	1
+28	Minerales	730	ANGLESITA	1	1
+28	Minerales	731	ANHIDRITA	1	1
+28	Minerales	732	ANKERITA	1	1
+28	Minerales	735	APATITO	1	1
+28	Minerales	736	APOFILITA	1	1
+28	Minerales	737	ARAGONITO	1	1
+28	Minerales	738	ARSÉNICO	1	1
+28	Minerales	739	ARSENOPIRITA	1	1
+28	Minerales	740	ATACAMITA	1	1
+28	Minerales	741	AUGITA	1	1
+28	Minerales	742	AURICALCITA	1	1
+28	Minerales	743	AUTUNITA	1	1
+28	Minerales	744	AZUFRE	1	1
+28	Minerales	745	AZURITA	1	1
+28	Minerales	746	BARITA o BARITINA	1	1
+28	Minerales	747	MALAQUITA	1	1
+28	Minerales	749	BERILO	1	1
+28	Minerales	750	BIOTITA	1	1
+28	Minerales	751	BISMUTO	1	1
+28	Minerales	752	BLENDA o ESFARELITA	1	1
+28	Minerales	756	BÓRAX	1	1
+28	Minerales	757	BORNITA	1	1
+28	Minerales	758	BOURNONITA	1	1
+28	Minerales	759	CALCANTITA	1	1
+28	Minerales	760	CALCITA	1	1
+28	Minerales	762	CALCOPIRITA	1	1
+28	Minerales	763	CALCOSINA o CALCOCITA	1	1
+28	Minerales	764	CAOLINITA	1	1
+28	Minerales	765	CARNALITA	1	1
+28	Minerales	766	CASITERITA	1	1
+28	Minerales	767	CELESTINA	1	1
+28	Minerales	768	CERUSITA	1	1
+28	Minerales	770	CHABACITA	1	1
+28	Minerales	772	CIANITA o DISTENA	1	1
+28	Minerales	773	CINABRIO	1	1
+28	Minerales	774	CIRCÓN	1	1
+28	Minerales	777	CLORITA	1	1
+28	Minerales	778	COBALTITA	1	1
+28	Minerales	779	COBRE	1	1
+28	Minerales	782	CORDIERITA	1	1
+28	Minerales	783	CORINDÓN	1	1
+28	Minerales	785	CRISOBERILO	1	1
+28	Minerales	786	CRISOCOLA	1	1
+28	Minerales	787	CROCOITA	1	1
+28	Minerales	788	CROMITA	1	1
+28	Minerales	789	CUARZO	1	1
+28	Minerales	791	CUPRITA	1	1
+28	Minerales	794	DIAMANTE	1	1
+28	Minerales	795	DIOPSIDO	1	1
+28	Minerales	796	DIOPTASA	1	1
+28	Minerales	798	DOLOMITA	1	1
+28	Minerales	801	ENARGITA	1	1
+28	Minerales	803	EPIDOTA	1	1
+28	Minerales	804	EPSOMITA	1	1
+28	Minerales	805	ERITRINA	1	1
+28	Minerales	808	ESPINELA	1	1
+28	Minerales	809	ESPODUMENA	1	1
+28	Minerales	810	ESTAUROLITA	1	1
+28	Minerales	812	ESTILBITA	1	1
+28	Minerales	815	FLOGOPITA	1	1
+28	Minerales	816	FLUORITA	1	1
+28	Minerales	817	FRANKLINITA	1	1
+28	Minerales	818	FREIESLEBENITA	1	1
+28	Minerales	819	GALENA	1	1
+28	Minerales	820	GIGANTOLITA	1	1
+28	Minerales	821	GLAUBERITA	1	1
+28	Minerales	822	GOETHITA	1	1
+28	Minerales	823	GRAFITO	1	1
+28	Minerales	826	HALITA	1	1
+28	Minerales	827	HEDENBERGITA	1	1
+28	Minerales	828	HEMATITES	1	1
+28	Minerales	829	HEMIMORFITA	1	1
+28	Minerales	830	HEULANDITA	1	1
+28	Minerales	831	HIERRO	1	1
+28	Minerales	832	HORNBLENDA	1	1
+28	Minerales	834	VESUBIANA O IDOCRASA	1	1
+28	Minerales	835	ILMENITA	1	1
+28	Minerales	840	JAMESONITA	1	1
+28	Minerales	845	LAZURITA	1	1
+28	Minerales	846	LEPIDOLITA	1	1
+28	Minerales	847	LEUCITA	1	1
+28	Minerales	849	MAGNESITA	1	1
+28	Minerales	850	MAGNETITA	1	1
+28	Minerales	851	MANGANITA	1	1
+28	Minerales	852	MARCASITA	1	1
+28	Minerales	853	MERCURIO	1	1
+28	Minerales	854	MICROCLINA	1	1
+28	Minerales	855	MILERITA	1	1
+28	Minerales	856	MIMETITA	1	1
+28	Minerales	858	MOLIBDENITA	1	1
+28	Minerales	860	MOSCOVITA	1	1
+28	Minerales	862	NEFELINA	1	1
+28	Minerales	863	NIQUELINA	1	1
+28	Minerales	867	OLIVINO	1	1
+28	Minerales	868	ÓPALO	1	1
+28	Minerales	869	ORO	1	1
+28	Minerales	870	OROPIMENTE	1	1
+28	Minerales	871	ORTOSA	1	1
+28	Minerales	873	PIRARGIRITA	1	1
+28	Minerales	874	PIRITA	1	1
+28	Minerales	875	PIROFILITA	1	1
+28	Minerales	876	PIROLUSITA	1	1
+28	Minerales	877	PIROMORFITA	1	1
+28	Minerales	878	PIRROTINA	1	1
+28	Minerales	879	ALBITA	1	1
+28	Minerales	880	ANORTITA	1	1
+28	Minerales	881	PLATA	1	1
+28	Minerales	882	PLATINO	1	1
+28	Minerales	883	PREHNITA	1	1
+28	Minerales	884	PROUSTITA	1	1
+28	Minerales	885	PSILOMELANO	1	1
+28	Minerales	887	REJALGAR	1	1
+28	Minerales	888	RODOCROSITA	1	1
+28	Minerales	889	RODONITA	1	1
+28	Minerales	890	RUTILO	1	1
+28	Minerales	891	SCHEELITA	1	1
+28	Minerales	892	SEPIOLITA	1	1
+28	Minerales	893	SERPENTINA	1	1
+28	Minerales	894	SIDERITA	1	1
+28	Minerales	895	SILLIMANITA	1	1
+28	Minerales	896	SILVINA	1	1
+28	Minerales	898	SMITHSONITA	1	1
+28	Minerales	899	SODALITA	1	1
+28	Minerales	900	TALCO	1	1
+28	Minerales	902	TENNANTITA	1	1
+28	Minerales	903	TETRAEDRITA	1	1
+28	Minerales	904	THENARDITA	1	1
+28	Minerales	905	TOPACIO	1	1
+28	Minerales	906	TORBERNITA	1	1
+28	Minerales	907	TREMOLITA	1	1
+28	Minerales	910	CHORLO	1	1
+28	Minerales	911	ELBAITA	1	1
+28	Minerales	913	TURQUESA	1	1
+28	Minerales	914	ULEXITA	1	1
+28	Minerales	915	URANINITA	1	1
+28	Minerales	918	VIVIANITA	1	1
+28	Minerales	919	WOLFRAMITA	1	1
+28	Minerales	921	WAVELLITA	1	1
+28	Minerales	923	WOLLASTONITA	1	1
+28	Minerales	924	WULFENITA	1	1
+28	Minerales	926	YESO	1	1
+28	Minerales	977	Arseniuro	1	1
+28	Minerales	985	Cromato	1	1
+28	Minerales	1005	Molibdato	1	1
+28	Minerales	1011	Nitrato	1	1
+28	Minerales	1016	Silicato	1	1
+28	Minerales	1028	Vanadato	1	1
+28	Minerales	1059	Las Palmas	1	1
+28	Minerales	1090	Alava	1	1
+28	Minerales	1113	Adra	1	1
+28	Minerales	1114	Alange	1	1
+28	Minerales	1117	Alcalá de Henares	1	1
+28	Minerales	1118	Alcanadre	1	1
+28	Minerales	1119	Alcañiz	1	1
+28	Minerales	1120	Alcorlo	1	1
+28	Minerales	1121	Alcudia	1	1
+28	Minerales	1122	Alfaro	1	1
+28	Minerales	1123	Aliva	1	1
+28	Minerales	1124	Aller	1	1
+28	Minerales	1126	Almodóvar del Campo	1	1
+28	Minerales	1130	Ambasaguas	1	1
+28	Minerales	1131	Amezqueta	1	1
+28	Minerales	1133	Antequera	1	1
+28	Minerales	1135	Ardaiz	1	1
+28	Minerales	1136	Arnuero	1	1
+28	Minerales	1137	Arroyo del Puerco	1	1
+28	Minerales	1138	Arta	1	1
+28	Minerales	1139	Ateca	1	1
+28	Minerales	1140	Aubarca (MENORCA)	1	1
+28	Minerales	1142	Azuaga	1	1
+28	Minerales	1143	Balaguer	1	1
+28	Minerales	1145	Bañolas	1	1
+28	Minerales	1146	Barranco de San Juan	1	1
+28	Minerales	1148	Bayarque	1	1
+28	Minerales	1151	Beasaín	1	1
+28	Minerales	1154	Berastegui	1	1
+28	Minerales	1155	Berbes	1	1
+28	Minerales	1156	Betancuria (FUERTEVENTURA)	1	1
+28	Minerales	1160	Blanes	1	1
+28	Minerales	1162	Bolaños	1	1
+28	Minerales	1163	Brañosera	1	1
+28	Minerales	1164	Buñol	1	1
+28	Minerales	1168	Cabeza del Palo	1	1
+28	Minerales	1169	Cabezo de Segura	1	1
+28	Minerales	1170	Cabezón de la Sal	1	1
+28	Minerales	1173	Cabo de Peñas	1	1
+28	Minerales	1178	Calatayud	1	1
+28	Minerales	1179	Calera de León	1	1
+28	Minerales	1180	Camallera	1	1
+28	Minerales	1181	Camañas	1	1
+28	Minerales	1182	Campolara	1	1
+28	Minerales	1183	Caravaca	1	1
+28	Minerales	1184	Carbajales	1	1
+28	Minerales	1185	Carballino	1	1
+28	Minerales	1190	Carreña de Cabrales	1	1
+28	Minerales	1192	Casas de Don Antonio	1	1
+28	Minerales	1193	Castillo de los Guardas	1	1
+28	Minerales	1194	Castrillo de la Sierra	1	1
+28	Minerales	1195	Castropol	1	1
+28	Minerales	1196	Castuera	1	1
+28	Minerales	1197	Cedeira	1	1
+28	Minerales	1198	Cehegín	1	1
+28	Minerales	1199	Cerezo de Arriba	1	1
+28	Minerales	1201	Cerro de San Blas	1	1
+28	Minerales	1203	Cerro del Cristo del Otero	1	1
+28	Minerales	1204	Cerro Minado	1	1
+28	Minerales	1205	Cervantes	1	1
+28	Minerales	1206	Changoa	1	1
+28	Minerales	1207	Chantada	1	1
+28	Minerales	1208	Chelva	1	1
+28	Minerales	1209	Chillón	1	1
+28	Minerales	1210	Chovar	1	1
+28	Minerales	1212	Colmenar del Arroyo	1	1
+28	Minerales	1216	Conquista	1	1
+28	Minerales	1217	Coto Wagner	1	1
+28	Minerales	1218	Diegoálvaro	1	1
+28	Minerales	1219	Dima	1	1
+28	Minerales	1224	El Horacajo	1	1
+28	Minerales	1227	El Muyo	1	1
+28	Minerales	1230	El Trasquilón	1	1
+28	Minerales	1231	Elche de la Sierra	1	1
+28	Minerales	1232	Encantada	1	1
+28	Minerales	1234	Esquivias	1	1
+28	Minerales	1236	Eugui	1	1
+28	Minerales	1238	Falset	1	1
+28	Minerales	1239	Fontao	1	1
+28	Minerales	1240	Fornás	1	1
+28	Minerales	1242	Fregenal de la Sierra	1	1
+28	Minerales	1243	Fuentenebro	1	1
+28	Minerales	1245	Fuentes de Nava	1	1
+28	Minerales	1246	Gajanejos	1	1
+28	Minerales	1247	Garbanzal	1	1
+28	Minerales	1248	Garcirrey	1	1
+28	Minerales	1249	Garlitos	1	1
+28	Minerales	1250	Garralda	1	1
+28	Minerales	1251	Garrucha	1	1
+28	Minerales	1253	Golpejas	1	1
+28	Minerales	1254	Granada de Riotinto	1	1
+28	Minerales	1256	Guadamur	1	1
+28	Minerales	1257	Guadix	1	1
+28	Minerales	1259	Guitiriz	1	1
+28	Minerales	1260	Hellín	1	1
+28	Minerales	1261	Herrería	1	1
+28	Minerales	1264	Hinojosa del Duque	1	1
+28	Minerales	1268	Hoyo de Manzanares	1	1
+28	Minerales	1269	Igea de Cornago	1	1
+28	Minerales	1270	Imón	1	1
+28	Minerales	1274	Itrabo	1	1
+28	Minerales	1275	Jerez de los Caballeros	1	1
+28	Minerales	1277	La Abundancia	1	1
+28	Minerales	1280	La Carolina	1	1
+28	Minerales	1281	La Collada	1	1
+28	Minerales	1282	La Granjuela	1	1
+28	Minerales	1283	La Guardia	1	1
+28	Minerales	1284	La Haba	1	1
+28	Minerales	1285	La Maladeta	1	1
+28	Minerales	1286	La Matilla	1	1
+28	Minerales	1288	La Veredilla	1	1
+28	Minerales	1289	Lage	1	1
+28	Minerales	1291	Las Alpujarras	1	1
+28	Minerales	1292	Las Médulas	1	1
+28	Minerales	1293	Layos	1	1
+28	Minerales	1294	Lázaro	1	1
+28	Minerales	1295	Libros	1	1
+28	Minerales	1297	Llagostera	1	1
+28	Minerales	1298	Logrosan	1	1
+28	Minerales	1300	Loiriz	1	1
+28	Minerales	1301	Lomo de Bas	1	1
+28	Minerales	1302	Lorca	1	1
+28	Minerales	1303	Lornis	1	1
+28	Minerales	1304	Los Blázquez	1	1
+28	Minerales	1305	Los Chupaderos	1	1
+28	Minerales	1306	Los Nogales	1	1
+28	Minerales	1307	Los Santos de Maimona	1	1
+28	Minerales	1309	Lousame	1	1
+28	Minerales	1310	Luarca	1	1
+28	Minerales	1311	Lucena	1	1
+28	Minerales	1312	Lumbrales	1	1
+28	Minerales	1313	Macael	1	1
+28	Minerales	1314	Magacela	1	1
+28	Minerales	1315	Manzanal	1	1
+28	Minerales	1318	Massanet de Cabrenys	1	1
+28	Minerales	1320	Meredo	1	1
+28	Minerales	1321	Mérida	1	1
+28	Minerales	1325	Moeche	1	1
+28	Minerales	1326	Molina de Aragón	1	1
+28	Minerales	1327	Molvizar	1	1
+28	Minerales	1328	Monsagro	1	1
+28	Minerales	1329	Montalbán	1	1
+28	Minerales	1330	Montánchez	1	1
+28	Minerales	1331	Montejo de la Sierra	1	1
+28	Minerales	1332	Montenegró	1	1
+28	Minerales	1333	Monterrey	1	1
+28	Minerales	1334	Monterrubio	1	1
+28	Minerales	1335	Montseny	1	1
+28	Minerales	1336	Montuosa Baja	1	1
+28	Minerales	1339	Mutiloa	1	1
+28	Minerales	1340	Navajún	1	1
+28	Minerales	1341	Navalmedio	1	1
+28	Minerales	1342	Navas de Jadraque	1	1
+28	Minerales	1343	Navas de Ricomalillo	1	1
+28	Minerales	1344	Noya	1	1
+28	Minerales	1345	Nuria	1	1
+28	Minerales	1346	Ojen	1	1
+28	Minerales	1347	Ojén	1	1
+28	Minerales	1349	Oliva	1	1
+28	Minerales	1350	Oliva de Plasencia	1	1
+28	Minerales	1351	Olivenza	1	1
+28	Minerales	1353	Orbaiceta	1	1
+28	Minerales	1354	Orihuela	1	1
+28	Minerales	1355	Orsavinya	1	1
+28	Minerales	1356	Otero de Herreros	1	1
+28	Minerales	1357	Oyarzun	1	1
+28	Minerales	1358	Padrenda	1	1
+28	Minerales	1359	Padul	1	1
+28	Minerales	1360	Palamós	1	1
+28	Minerales	1361	Palazuelos de las Cuevas	1	1
+28	Minerales	1362	Pancorbo	1	1
+28	Minerales	1363	Papiol	1	1
+28	Minerales	1364	Paracuellos de Jarama	1	1
+28	Minerales	1365	Paracuellos del Jarama	1	1
+28	Minerales	1367	Paredes de Buitrago	1	1
+28	Minerales	1369	Penouta	1	1
+28	Minerales	1372	Peramea	1	1
+28	Minerales	1373	Pereña	1	1
+28	Minerales	1374	Pesqueira	1	1
+28	Minerales	1376	Pineda	1	1
+28	Minerales	1379	Ponferrada	1	1
+28	Minerales	1380	Port Lligat	1	1
+28	Minerales	1381	Pradejón	1	1
+28	Minerales	1382	Prádena	1	1
+28	Minerales	1383	Puebla de Alcocer	1	1
+28	Minerales	1386	Quéntar	1	1
+28	Minerales	1387	Quero	1	1
+28	Minerales	1388	Quesa	1	1
+28	Minerales	1389	Ramallosa	1	1
+28	Minerales	1395	Rio Darro	1	1
+28	Minerales	1396	Rio Sil	1	1
+28	Minerales	1397	Riodeva	1	1
+28	Minerales	1400	Ripoll	1	1
+28	Minerales	1401	Rodalquilar	1	1
+28	Minerales	1402	Rubiales	1	1
+28	Minerales	1403	Rubián	1	1
+28	Minerales	1404	Rupelo	1	1
+28	Minerales	1408	San Cugat del Vallès	1	1
+28	Minerales	1409	San Feliú de Buixalleu	1	1
+28	Minerales	1410	San Finx	1	1
+28	Minerales	1411	San Martín del Pedroso	1	1
+28	Minerales	1412	San Pablo de los Montes	1	1
+28	Minerales	1413	San Pedro de Rozados	1	1
+28	Minerales	1414	San Rafael	1	1
+28	Minerales	1415	San Román	1	1
+28	Minerales	1416	Sant Pere Martir	1	1
+28	Minerales	1420	Santa Marta	1	1
+28	Minerales	1421	Santa Marta de Ortigueira	1	1
+28	Minerales	1423	Senet	1	1
+28	Minerales	1424	Serrada de la Fuente	1	1
+28	Minerales	1426	Setiles	1	1
+28	Minerales	1429	Sierra Cabrera	1	1
+28	Minerales	1430	Sierra de Albarracín	1	1
+28	Minerales	1431	Sierra de Albarrana	1	1
+28	Minerales	1432	Sierra de Béjar	1	1
+28	Minerales	1436	Sierra de los Santos	1	1
+28	Minerales	1437	Sierra de Segura	1	1
+28	Minerales	1438	Sierra Gador	1	1
+28	Minerales	1439	Sierra Nevada	1	1
+28	Minerales	1440	Silleda	1	1
+28	Minerales	1441	Soller	1	1
+28	Minerales	1444	Somotín	1	1
+28	Minerales	1446	Tapia	1	1
+28	Minerales	1447	Tarna	1	1
+28	Minerales	1448	Teide	1	1
+28	Minerales	1449	Teijeira	1	1
+28	Minerales	1452	Tibi	1	1
+28	Minerales	1454	Tinguaro	1	1
+28	Minerales	1455	Tobed	1	1
+28	Minerales	1456	Torrejón de Ardoz	1	1
+28	Minerales	1457	Torrelaguna	1	1
+28	Minerales	1458	Torrellola	1	1
+28	Minerales	1459	Torrevieja	1	1
+28	Minerales	1460	Tortuera	1	1
+28	Minerales	1461	Trampal	1	1
+28	Minerales	1462	Tuy	1	1
+28	Minerales	1463	Ulldemolins	1	1
+28	Minerales	1464	Urnieta	1	1
+28	Minerales	1465	Usagre	1	1
+28	Minerales	1466	Vácar	1	1
+28	Minerales	1467	Valdeflorez	1	1
+28	Minerales	1470	Valle de Arán	1	1
+28	Minerales	1471	Valle de la Serena	1	1
+28	Minerales	1473	Valverde del Camino	1	1
+28	Minerales	1474	Venta de Azuel	1	1
+28	Minerales	1475	Vera	1	1
+28	Minerales	1476	Vergara	1	1
+28	Minerales	1477	Villadeciervos	1	1
+28	Minerales	1478	Villafeliche	1	1
+28	Minerales	1480	Villamiel	1	1
+28	Minerales	1482	Villareal	1	1
+28	Minerales	1483	Villarín	1	1
+28	Minerales	1484	Villarín de Campos	1	1
+28	Minerales	1486	Villarta de San Juan	1	1
+28	Minerales	1487	Villasbuenas	1	1
+28	Minerales	1488	Vimbodí	1	1
+28	Minerales	1490	Viñuela	1	1
+28	Minerales	1491	Vitigudino	1	1
+28	Minerales	1492	Vivero	1	1
+28	Minerales	1493	Zafra	1	1
+28	Minerales	1495	Zaldúa	1	1
+28	Minerales	1496	Zarza de Alange	1	1
+28	Minerales	1497	Zarzalejo	1	1
+29	Foto minerales	619	Translucido	495	495
+29	Foto minerales	675	Cristalizado	438	438
+29	Foto minerales	608	Vitreo	417	417
+29	Foto minerales	485	Visible	356	356
+29	Foto minerales	929	Museo	311	311
+29	Foto minerales	618	Transparente	303	303
+29	Foto minerales	620	Opaco	294	294
+29	Foto minerales	930	Particular	288	288
+29	Foto minerales	667	Raya Incolora	286	286
+29	Foto minerales	700	Museo	273	273
+29	Foto minerales	622	Raya Blanca	238	238
+29	Foto minerales	698	EL Museo Don Felipe de Borbon y Grecia	202	202
+29	Foto minerales	615	Metalico	198	198
+29	Foto minerales	635	Hexagonal	195	195
+29	Foto minerales	645	Prismatico	193	193
+29	Foto minerales	661	Blanco	192	192
+29	Foto minerales	633	Cúbico	188	188
+29	Foto minerales	1575	Común	164	164
+29	Foto minerales	660	Gris	159	159
+29	Foto minerales	1105	Foto general (uso interno)	152	152
+29	Foto minerales	662	Amarillo	147	147
+29	Foto minerales	638	Monoclinico	143	143
+29	Foto minerales	630	Raya Negra	140	140
+29	Foto minerales	626	Verde	139	139
+29	Foto minerales	673	Granular	138	138
+29	Foto minerales	659	Negro	136	136
+29	Foto minerales	634	Ortorrombico	129	129
+29	Foto minerales	928	Andalucía	129	129
+29	Foto minerales	606	Adamantino	124	124
+29	Foto minerales	643	Tabular	116	116
+29	Foto minerales	665	Rojo	107	107
+29	Foto minerales	1565	Visible	104	104
+29	Foto minerales	627	Azul	103	103
+29	Foto minerales	663	Pardo	98	98
+29	Foto minerales	697	COLECCIÓN ELDUAYEN	93	93
+29	Foto minerales	654	Masivo	89	89
+29	Foto minerales	936	Castilla - La Mancha	88	88
+29	Foto minerales	560	Navasfrías	84	84
+29	Foto minerales	943	Comunidad de Madrid	80	80
+29	Foto minerales	666	Rosa	76	76
+29	Foto minerales	937	Castilla y León	76	76
+29	Foto minerales	789	CUARZO	73	73
+29	Foto minerales	1574	Excepcional	70	70
+29	Foto minerales	671	Incoloro	69	69
+29	Foto minerales	699	COLECCIÓN MANUEL DE TORRES	69	69
+29	Foto minerales	1022	Sulfuro	69	69
+29	Foto minerales	709	Colecciones	67	67
+29	Foto minerales	573	Galerías Fotográficas	65	65
+29	Foto minerales	614	Perlado	62	62
+29	Foto minerales	938	Cataluña	62	62
+29	Foto minerales	949	Almería	60	60
+29	Foto minerales	631	Raya Gris	57	57
+29	Foto minerales	672	Macizo	57	57
+29	Foto minerales	979	Carbonato	57	57
+29	Foto minerales	628	Raya Roja	54	54
+29	Foto minerales	641	Fibroso	52	52
+29	Foto minerales	940	Extremadura	52	52
+29	Foto minerales	955	Huelva	52	52
+29	Foto minerales	610	resinoso	51	51
+29	Foto minerales	676	Maclado	50	50
+29	Foto minerales	1019	Sulfato	50	50
+29	Foto minerales	679	Compacto	49	49
+29	Foto minerales	951	Málaga	47	47
+29	Foto minerales	953	Cordoba	47	47
+29	Foto minerales	1598	Galeria Fotos	47	47
+29	Foto minerales	956	Jaén	46	46
+29	Foto minerales	1027	Tectosilicato	46	46
+29	Foto minerales	941	Galicia	45	45
+29	Foto minerales	954	Granada	45	45
+29	Foto minerales	1016	Silicato	45	45
+29	Foto minerales	616	Sub-metalico	44	44
+29	Foto minerales	874	PIRITA	44	44
+29	Foto minerales	926	YESO	44	44
+29	Foto minerales	944	Región de Murcia	44	44
+29	Foto minerales	682	Castaño	43	43
+29	Foto minerales	637	Tetragonal	42	42
+29	Foto minerales	644	Hojoso	42	42
+29	Foto minerales	636	Trigonal	41	41
+29	Foto minerales	932	Asturias	41	41
+29	Foto minerales	952	Sevilla	39	39
+29	Foto minerales	559	Bustarviejo	38	38
+29	Foto minerales	624	Naranja	38	38
+29	Foto minerales	669	Columnar	38	38
+29	Foto minerales	664	Terroso	37	37
+29	Foto minerales	816	FLUORITA	37	37
+29	Foto minerales	760	CALCITA	36	36
+29	Foto minerales	1764	Galería Hiendelaencina (Nueva)	36	36
+29	Foto minerales	655	Globular	34	34
+29	Foto minerales	1760	Osa de la Vega	34	34
+29	Foto minerales	653	Radiado	33	33
+29	Foto minerales	1709	Galería Fotos de Navasfrías	33	33
+29	Foto minerales	656	Botroidal	32	32
+29	Foto minerales	1606	Feria del Libro 2010	32	32
+29	Foto minerales	623	Raya Amarilla	31	31
+29	Foto minerales	1761	Blanco	31	31
+29	Foto minerales	613	Sedoso	30	30
+29	Foto minerales	931	Aragón	30	30
+29	Foto minerales	942	La Rioja	30	30
+29	Foto minerales	988	Elemento Nativo	30	30
+29	Foto minerales	1083	Badajoz	29	29
+29	Foto minerales	1500	MUSEO GEOMINERO	29	29
+29	Foto minerales	1762	Galería Bustarviejo (Nueva)	29	29
+29	Foto minerales	625	Raya Parda	28	28
+29	Foto minerales	1498	MUSEO HISTORICO-MINERO D.FELIPE DE BORBON Y GRECIA	28	28
+29	Foto minerales	1714	GALERÍA DE IMÁGENES DE BUSTARVIEJO	27	27
+29	Foto minerales	617	Terroso	26	26
+29	Foto minerales	670	Estalactítico	26	26
+29	Foto minerales	674	Escamoso	26	26
+29	Foto minerales	686	Raya Castaña	26	26
+29	Foto minerales	957	Huesca	26	26
+29	Foto minerales	959	Zaragoza	25	25
+29	Foto minerales	989	Filosilicato	25	25
+29	Foto minerales	609	Sub-vitreo	24	24
+29	Foto minerales	612	Graso	24	24
+29	Foto minerales	642	Acicular	24	24
+29	Foto minerales	668	Reniforme	24	24
+29	Foto minerales	1064	Ciudad Real	24	24
+29	Foto minerales	1078	Barcelona 	24	24
+29	Foto minerales	640	Amorfo	23	23
+29	Foto minerales	1071	Salamanca	23	23
+29	Foto minerales	1077	Girona	23	23
+29	Foto minerales	1082	Cáceres	23	23
+29	Foto minerales	639	Triclinico	22	22
+29	Foto minerales	688	Laminar	22	22
+29	Foto minerales	611	Ceroso	21	21
+29	Foto minerales	935	Cantabria	21	21
+29	Foto minerales	958	Teruel	21	21
+29	Foto minerales	1012	Oxido	21	21
+29	Foto minerales	1062	Guadalajara	21	21
+29	Foto minerales	1086	A Coruña	21	21
+29	Foto minerales	1742	Río Rubios	21	21
+29	Foto minerales	647	Arborescente	20	20
+29	Foto minerales	651	Geoda	20	20
+29	Foto minerales	690	Mate	20	20
+29	Foto minerales	1752	Minería y Arqueología	20	20
+29	Foto minerales	685	Subtranslucido	19	19
+29	Foto minerales	819	GALENA	19	19
+29	Foto minerales	823	GRAFITO	19	19
+29	Foto minerales	939	Comunidad Valenciana	19	19
+29	Foto minerales	1006	Nesosilicato	19	19
+29	Foto minerales	1770	Mineral 2.0 en Navasfrías	19	19
+29	Foto minerales	1771	Navasfrias Nueva Galería	19	19
+29	Foto minerales	946	País Vasco	18	18
+29	Foto minerales	995	Fosfato	18	18
+29	Foto minerales	999	Haluro	18	18
+29	Foto minerales	737	ARAGONITO	17	17
+29	Foto minerales	1399	Riotinto	17	17
+29	Foto minerales	1767	Osa de la Vega en la ETSIM	17	17
+29	Foto minerales	752	BLENDA o ESFARELITA	16	16
+29	Foto minerales	1063	Cuenca 	16	16
+29	Foto minerales	1172	Cabo de Gata	16	16
+29	Foto minerales	1263	Hiendelaencina	16	16
+29	Foto minerales	1599	Rómbico	16	16
+29	Foto minerales	545	Hiendelaencina	15	15
+29	Foto minerales	648	Dendritico	15	15
+29	Foto minerales	694	Amorfo	15	15
+29	Foto minerales	824	GRANATE	14	14
+29	Foto minerales	850	MAGNETITA	14	14
+29	Foto minerales	881	PLATA	14	14
+29	Foto minerales	1021	Sulfosal	14	14
+29	Foto minerales	1074	Zamora	14	14
+29	Foto minerales	1607	Premios Club Deportivo	14	14
+29	Foto minerales	1766	Navasfrías en la ETSIM	14	14
+29	Foto minerales	621	Sin brillo	13	13
+29	Foto minerales	677	Criptocristalino	13	13
+29	Foto minerales	868	ÓPALO	13	13
+29	Foto minerales	1069	León 	13	13
+29	Foto minerales	1167	Bustarviejo	13	13
+29	Foto minerales	652	Drusa	12	12
+29	Foto minerales	745	AZURITA	12	12
+29	Foto minerales	747	MALAQUITA	12	12
+29	Foto minerales	773	CINABRIO	12	12
+29	Foto minerales	779	COBRE	12	12
+29	Foto minerales	934	Canarias	12	12
+29	Foto minerales	945	Navarra	12	12
+29	Foto minerales	983	Ciclosilicato	12	12
+29	Foto minerales	1068	Segovia	12	12
+29	Foto minerales	1087	Ourense	12	12
+29	Foto minerales	871	ORTOSA	11	11
+29	Foto minerales	950	Cádiz	11	11
+29	Foto minerales	1061	Toledo	11	11
+29	Foto minerales	1166	Burguillos del Cerro	11	11
+29	Foto minerales	1747	Galerias (Minas)	11	11
+29	Foto minerales	1751	Presentación Navasfrías	11	11
+29	Foto minerales	681	Subtransparente	10	10
+29	Foto minerales	744	AZUFRE	10	10
+29	Foto minerales	766	CASITERITA	10	10
+29	Foto minerales	877	PIROMORFITA	10	10
+29	Foto minerales	1085	Lugo	10	10
+29	Foto minerales	1287	La Unión	10	10
+29	Foto minerales	1296	Linares	10	10
+29	Foto minerales	1340	Navajún	10	10
+29	Foto minerales	1768	Osa de la Vega fotos municipio	10	10
+29	Foto minerales	678	Resplandeciente	9	9
+29	Foto minerales	683	Reluciente	9	9
+29	Foto minerales	822	GOETHITA	9	9
+29	Foto minerales	867	OLIVINO	9	9
+29	Foto minerales	873	PIRARGIRITA	9	9
+29	Foto minerales	1004	Inosilicato	9	9
+29	Foto minerales	1067	Burgos	9	9
+29	Foto minerales	1075	Tarragona	9	9
+29	Foto minerales	1084	Pontevedra	9	9
+29	Foto minerales	1088	Vizcaya	9	9
+29	Foto minerales	1319	Mazarrón	9	9
+29	Foto minerales	1453	Tibidabo	9	9
+29	Foto minerales	1715	Mercadillo de Intercambio	9	9
+29	Foto minerales	1765	Bustarviejo en la ETSIM	9	9
+29	Foto minerales	489	Museos	8	8
+29	Foto minerales	536	Municipios	8	8
+29	Foto minerales	650	Foliado	8	8
+29	Foto minerales	687	Arcilloso	8	8
+29	Foto minerales	746	BARITA o BARITINA	8	8
+29	Foto minerales	869	ORO	8	8
+29	Foto minerales	1425	Serranía de Ronda	8	8
+29	Foto minerales	1585	CV Hiendelaencina	8	8
+29	Foto minerales	1712	GALERÍA DE IMÁGENES DE HIENDELAENCINA	8	8
+29	Foto minerales	537	Galería de fotos	7	7
+29	Foto minerales	570	Reportaje	7	7
+29	Foto minerales	658	Rosa	7	7
+29	Foto minerales	735	APATITO	7	7
+29	Foto minerales	749	BERILO	7	7
+29	Foto minerales	796	DIOPTASA	7	7
+29	Foto minerales	818	FREIESLEBENITA	7	7
+29	Foto minerales	826	HALITA	7	7
+29	Foto minerales	1000	Hidróxido	7	7
+29	Foto minerales	1081	Alicante 	7	7
+29	Foto minerales	1089	Guizpuzcoa 	7	7
+29	Foto minerales	1125	Almadén	7	7
+29	Foto minerales	1177	Cala	7	7
+29	Foto minerales	1191	Cartagena	7	7
+29	Foto minerales	1227	El Muyo	7	7
+29	Foto minerales	1255	Guadalcanal	7	7
+29	Foto minerales	1392	Reocín	7	7
+29	Foto minerales	1553	Raya verde	7	7
+29	Foto minerales	1748	Senderismo	7	7
+29	Foto minerales	1750	EL MISTERIO DE LOS CRISTALES GIGANTES	7	7
+29	Foto minerales	1772	Osa de la Vega fotos municipio	7	7
+29	Foto minerales	691	Esferolitico	6	6
+29	Foto minerales	750	BIOTITA	6	6
+29	Foto minerales	798	DOLOMITA	6	6
+29	Foto minerales	860	MOSCOVITA	6	6
+29	Foto minerales	898	SMITHSONITA	6	6
+29	Foto minerales	916	VANADINITA	6	6
+29	Foto minerales	933	Illes Baleares	6	6
+29	Foto minerales	1060	Santa C. de Tenerife	6	6
+29	Foto minerales	1147	Barruecopardo	6	6
+29	Foto minerales	1223	El Escorial	6	6
+29	Foto minerales	1252	Gistain	6	6
+29	Foto minerales	1479	Villamanín	6	6
+29	Foto minerales	1717	Club de Moria	6	6
+29	Foto minerales	649	Reticulado	5	5
+29	Foto minerales	684	Pepitas	5	5
+29	Foto minerales	739	ARSENOPIRITA	5	5
+29	Foto minerales	767	CELESTINA	5	5
+29	Foto minerales	783	CORINDÓN	5	5
+29	Foto minerales	787	CROCOITA	5	5
+29	Foto minerales	828	HEMATITES	5	5
+29	Foto minerales	858	MOLIBDENITA	5	5
+29	Foto minerales	896	SILVINA	5	5
+29	Foto minerales	903	TETRAEDRITA	5	5
+29	Foto minerales	905	TOPACIO	5	5
+29	Foto minerales	909	TURMALINA	5	5
+29	Foto minerales	1065	Albacete	5	5
+29	Foto minerales	1066	Ávila	5	5
+29	Foto minerales	1080	Castellón 	5	5
+29	Foto minerales	1152	Bellmunt	5	5
+29	Foto minerales	1155	Berbes	5	5
+29	Foto minerales	1187	Cardona	5	5
+29	Foto minerales	1323	Minglanilla	5	5
+29	Foto minerales	1352	Olot	5	5
+29	Foto minerales	1407	Sallent	5	5
+29	Foto minerales	1442	Somorrostro	5	5
+29	Foto minerales	1443	Somosierra	5	5
+29	Foto minerales	1451	Tharsis	5	5
+29	Foto minerales	1552	Raya Azul	5	5
+29	Foto minerales	1746	Antiguas casas mineras	5	5
+29	Foto minerales	759	CALCANTITA	4	4
+29	Foto minerales	762	CALCOPIRITA	4	4
+29	Foto minerales	763	CALCOSINA o CALCOCITA	4	4
+29	Foto minerales	772	CIANITA o DISTENA	4	4
+29	Foto minerales	803	EPIDOTA	4	4
+29	Foto minerales	852	MARCASITA	4	4
+29	Foto minerales	853	MERCURIO	4	4
+29	Foto minerales	878	PIRROTINA	4	4
+29	Foto minerales	890	RUTILO	4	4
+29	Foto minerales	900	TALCO	4	4
+29	Foto minerales	915	URANINITA	4	4
+29	Foto minerales	975	Arseniato	4	4
+29	Foto minerales	1017	Sorosilicato	4	4
+29	Foto minerales	1076	Lleida 	4	4
+29	Foto minerales	1115	Albalá	4	4
+29	Foto minerales	1132	Andújar	4	4
+29	Foto minerales	1176	Cadaqués	4	4
+29	Foto minerales	1189	Carratraca	4	4
+29	Foto minerales	1222	El Cardoso	4	4
+29	Foto minerales	1299	Logrosán	4	4
+29	Foto minerales	1308	Losacio	4	4
+29	Foto minerales	1348	Ojos Negros	4	4
+29	Foto minerales	1378	Pola de Lena	4	4
+29	Foto minerales	1428	Sierra Almagrera	4	4
+29	Foto minerales	1433	Sierra de Guadarrama	4	4
+29	Foto minerales	1434	Sierra de la Capelada	4	4
+29	Foto minerales	1445	Suria	4	4
+29	Foto minerales	1743	Río Águeda	4	4
+29	Foto minerales	657	Bandeado	3	3
+29	Foto minerales	689	Oseo	3	3
+29	Foto minerales	692	Capilar	3	3
+29	Foto minerales	693	Mamilar	3	3
+29	Foto minerales	727	ACTINOLITA	3	3
+29	Foto minerales	729	ANDALUCITA	3	3
+29	Foto minerales	731	ANHIDRITA	3	3
+29	Foto minerales	751	BISMUTO	3	3
+29	Foto minerales	757	BORNITA	3	3
+29	Foto minerales	764	CAOLINITA	3	3
+29	Foto minerales	782	CORDIERITA	3	3
+29	Foto minerales	795	DIOPSIDO	3	3
+29	Foto minerales	805	ERITRINA	3	3
+29	Foto minerales	807	ESFEROCOBALTITA	3	3
+29	Foto minerales	829	HEMIMORFITA	3	3
+29	Foto minerales	831	HIERRO	3	3
+29	Foto minerales	835	ILMENITA	3	3
+29	Foto minerales	843	LAPISLÁZULI	3	3
+29	Foto minerales	846	LEPIDOLITA	3	3
+29	Foto minerales	848	LINARITA	3	3
+29	Foto minerales	851	MANGANITA	3	3
+29	Foto minerales	863	NIQUELINA	3	3
+29	Foto minerales	865	OBSIDIANA	3	3
+29	Foto minerales	870	OROPIMENTE	3	3
+29	Foto minerales	876	PIROLUSITA	3	3
+29	Foto minerales	883	PREHNITA	3	3
+29	Foto minerales	887	REJALGAR	3	3
+29	Foto minerales	888	RODOCROSITA	3	3
+29	Foto minerales	891	SCHEELITA	3	3
+29	Foto minerales	892	SEPIOLITA	3	3
+29	Foto minerales	894	SIDERITA	3	3
+29	Foto minerales	895	SILLIMANITA	3	3
+29	Foto minerales	899	SODALITA	3	3
+29	Foto minerales	910	CHORLO	3	3
+29	Foto minerales	911	ELBAITA	3	3
+29	Foto minerales	913	TURQUESA	3	3
+29	Foto minerales	918	VIVIANITA	3	3
+29	Foto minerales	924	WULFENITA	3	3
+29	Foto minerales	947	Melilla	3	3
+29	Foto minerales	978	Borato	3	3
+29	Foto minerales	1070	Palencia	3	3
+29	Foto minerales	1079	Valencia 	3	3
+29	Foto minerales	1104	Visible museos	3	3
+29	Foto minerales	1110	Visible Museos	3	3
+29	Foto minerales	1116	Alburquerque	3	3
+29	Foto minerales	1128	Almuradiel	3	3
+29	Foto minerales	1134	Aranjuez	3	3
+29	Foto minerales	1161	Boal	3	3
+29	Foto minerales	1174	Cabo Ortegal	3	3
+29	Foto minerales	1200	Cerezo del Rio Tirón	3	3
+29	Foto minerales	1213	Colmenar Viejo	3	3
+29	Foto minerales	1215	Conil	3	3
+29	Foto minerales	1225	El Horcajo	3	3
+29	Foto minerales	1228	El Pedroso	3	3
+29	Foto minerales	1241	Fortuna	3	3
+29	Foto minerales	1244	Fuenteovejuna	3	3
+29	Foto minerales	1265	Horcajo de la Sierra	3	3
+29	Foto minerales	1272	Infiesto	3	3
+29	Foto minerales	1276	Jumilla	3	3
+29	Foto minerales	1316	Marbella	3	3
+29	Foto minerales	1317	Maro	3	3
+29	Foto minerales	1322	Mieres	3	3
+29	Foto minerales	1337	Morón	3	3
+29	Foto minerales	1338	Motril	3	3
+29	Foto minerales	1366	Pardos	3	3
+29	Foto minerales	1368	Peguerinos	3	3
+29	Foto minerales	1370	Peñaflor	3	3
+29	Foto minerales	1375	Petrel	3	3
+29	Foto minerales	1384	Puebla de Lillo	3	3
+29	Foto minerales	1390	Reinosa	3	3
+29	Foto minerales	1393	Ribadesella	3	3
+29	Foto minerales	1405	Saelices el Chico	3	3
+29	Foto minerales	1422	Santiago de Compostela	3	3
+29	Foto minerales	1427	Sierra Albarrana	3	3
+29	Foto minerales	1468	Valdemierque	3	3
+29	Foto minerales	680	Grasiento	2	2
+29	Foto minerales	712	Burguillos del Cerro	2	2
+29	Foto minerales	726	ACANTITA	2	2
+29	Foto minerales	728	ANATASA	2	2
+29	Foto minerales	730	ANGLESITA	2	2
+29	Foto minerales	732	ANKERITA	2	2
+29	Foto minerales	736	APOFILITA	2	2
+29	Foto minerales	738	ARSÉNICO	2	2
+29	Foto minerales	740	ATACAMITA	2	2
+29	Foto minerales	758	BOURNONITA	2	2
+29	Foto minerales	765	CARNALITA	2	2
+29	Foto minerales	768	CERUSITA	2	2
+29	Foto minerales	770	CHABACITA	2	2
+29	Foto minerales	775	CLINOCLORO	2	2
+29	Foto minerales	777	CLORITA	2	2
+29	Foto minerales	778	COBALTITA	2	2
+29	Foto minerales	780	COLEMANITA	2	2
+29	Foto minerales	785	CRISOBERILO	2	2
+29	Foto minerales	788	CROMITA	2	2
+29	Foto minerales	791	CUPRITA	2	2
+29	Foto minerales	794	DIAMANTE	2	2
+29	Foto minerales	801	ENARGITA	2	2
+29	Foto minerales	802	ENSTATITA	2	2
+29	Foto minerales	804	EPSOMITA	2	2
+29	Foto minerales	808	ESPINELA	2	2
+29	Foto minerales	810	ESTAUROLITA	2	2
+29	Foto minerales	812	ESTILBITA	2	2
+29	Foto minerales	817	FRANKLINITA	2	2
+29	Foto minerales	820	GIGANTOLITA	2	2
+29	Foto minerales	827	HEDENBERGITA	2	2
+29	Foto minerales	830	HEULANDITA	2	2
+29	Foto minerales	832	HORNBLENDA	2	2
+29	Foto minerales	834	VESUBIANA O IDOCRASA	2	2
+29	Foto minerales	840	JAMESONITA	2	2
+29	Foto minerales	844	LAUMONITA	2	2
+29	Foto minerales	847	LEUCITA	2	2
+29	Foto minerales	849	MAGNESITA	2	2
+29	Foto minerales	856	MIMETITA	2	2
+29	Foto minerales	862	NEFELINA	2	2
+29	Foto minerales	884	PROUSTITA	2	2
+29	Foto minerales	885	PSILOMELANO	2	2
+29	Foto minerales	893	SERPENTINA	2	2
+29	Foto minerales	897	SKUTTERUDITA	2	2
+29	Foto minerales	904	THENARDITA	2	2
+29	Foto minerales	906	TORBERNITA	2	2
+29	Foto minerales	907	TREMOLITA	2	2
+29	Foto minerales	914	ULEXITA	2	2
+29	Foto minerales	919	WOLFRAMITA	2	2
+29	Foto minerales	920	VOLTAITA	2	2
+29	Foto minerales	922	WERNERITA	2	2
+29	Foto minerales	923	WOLLASTONITA	2	2
+29	Foto minerales	927	ZOISITA	2	2
+29	Foto minerales	948	Ceuta	2	2
+29	Foto minerales	977	Arseniuro	2	2
+29	Foto minerales	985	Cromato	2	2
+29	Foto minerales	1005	Molibdato	2	2
+29	Foto minerales	1011	Nitrato	2	2
+29	Foto minerales	1028	Vanadato	2	2
+29	Foto minerales	1029	Wolframato	2	2
+29	Foto minerales	1122	Alfaro	2	2
+29	Foto minerales	1123	Aliva	2	2
+29	Foto minerales	1127	Almonaster	2	2
+29	Foto minerales	1129	Alora	2	2
+29	Foto minerales	1141	Aznalcollar	2	2
+29	Foto minerales	1144	Balsareny	2	2
+29	Foto minerales	1149	Baza	2	2
+29	Foto minerales	1150	Beariz	2	2
+29	Foto minerales	1153	Belorado	2	2
+29	Foto minerales	1157	Beteta	2	2
+29	Foto minerales	1158	Biel	2	2
+29	Foto minerales	1171	Cabo de Creus	2	2
+29	Foto minerales	1175	Cabrales	2	2
+29	Foto minerales	1186	Cardeña	2	2
+29	Foto minerales	1202	Cerro de San Pedro	2	2
+29	Foto minerales	1211	Ciempozuelos	2	2
+29	Foto minerales	1214	Comillas	2	2
+29	Foto minerales	1220	El Berrocal	2	2
+29	Foto minerales	1221	El Calerizo	2	2
+29	Foto minerales	1226	El Hoyazo	2	2
+29	Foto minerales	1229	El Perdón	2	2
+29	Foto minerales	1233	Espinavell	2	2
+29	Foto minerales	1235	Estepona	2	2
+29	Foto minerales	1237	Ezcaray	2	2
+29	Foto minerales	1257	Guadix	2	2
+29	Foto minerales	1258	Gualba	2	2
+29	Foto minerales	1262	Herrerías	2	2
+29	Foto minerales	1266	Horcajuelo	2	2
+29	Foto minerales	1267	Hornachuelos	2	2
+29	Foto minerales	1271	Infesto	2	2
+29	Foto minerales	1273	Islas Columbretes	2	2
+29	Foto minerales	1278	La Acebeda	2	2
+29	Foto minerales	1279	La Cabrera	2	2
+29	Foto minerales	1290	Lalín	2	2
+29	Foto minerales	1302	Lorca	2	2
+29	Foto minerales	1324	Miraflores	2	2
+29	Foto minerales	1335	Montseny	2	2
+29	Foto minerales	1350	Oliva de Plasencia	2	2
+29	Foto minerales	1361	Palazuelos de las Cuevas	2	2
+29	Foto minerales	1367	Paredes de Buitrago	2	2
+29	Foto minerales	1377	Plasenzuela	2	2
+29	Foto minerales	1379	Ponferrada	2	2
+29	Foto minerales	1380	Port Lligat	2	2
+29	Foto minerales	1385	Puerto de la Cruz Verde	2	2
+29	Foto minerales	1391	Remolinos	2	2
+29	Foto minerales	1394	Ribes de Freser	2	2
+29	Foto minerales	1398	Riopar	2	2
+29	Foto minerales	1406	Salave	2	2
+29	Foto minerales	1417	Santa Comba	2	2
+29	Foto minerales	1418	Santa Cruz de Mudela	2	2
+29	Foto minerales	1419	Santa Eufemia	2	2
+29	Foto minerales	1424	Serrada de la Fuente	2	2
+29	Foto minerales	1432	Sierra de Béjar	2	2
+29	Foto minerales	1448	Teide	2	2
+29	Foto minerales	1450	Tenerife	2	2
+29	Foto minerales	1461	Trampal	2	2
+29	Foto minerales	1469	Valencia de Alcántara	2	2
+29	Foto minerales	1472	Vallecas	2	2
+29	Foto minerales	1481	Villanueva de Córdoba	2	2
+29	Foto minerales	1485	Villarrubia de Santiago	2	2
+29	Foto minerales	1489	Vimianzo	2	2
+29	Foto minerales	1494	Zalamea la Real	2	2
+29	Foto minerales	1544	MUSEO MINERALOGICO DE COLMENAR VIEJO (MADRID)	2	2
+29	Foto minerales	1710	Galería de Fotos Burguillos del Cerro	2	2
+29	Foto minerales	1737	Navasfrías	2	2
+29	Foto minerales	1741	Galería prueba	2	2
+29	Foto minerales	1778	etiqueta prueba borrar	2	2
+29	Foto minerales	607	Sub-adamantino	1	1
+29	Foto minerales	646	Coraloide	1	1
+29	Foto minerales	734	ANTIMONITA o ESTIBINA	1	1
+29	Foto minerales	741	AUGITA	1	1
+29	Foto minerales	742	AURICALCITA	1	1
+29	Foto minerales	743	AUTUNITA	1	1
+29	Foto minerales	756	BÓRAX	1	1
+29	Foto minerales	769	CERVANTITA	1	1
+29	Foto minerales	771	CHAROITA	1	1
+29	Foto minerales	774	CIRCÓN	1	1
+29	Foto minerales	784	COVELLINA	1	1
+29	Foto minerales	786	CRISOCOLA	1	1
+29	Foto minerales	790	CUMMINGTONITA	1	1
+29	Foto minerales	792	DANBURITA	1	1
+29	Foto minerales	793	DATOLITA	1	1
+29	Foto minerales	799	DRAVITA	1	1
+29	Foto minerales	809	ESPODUMENA	1	1
+29	Foto minerales	813	FENAQUITA	1	1
+29	Foto minerales	814	FERBERITA	1	1
+29	Foto minerales	815	FLOGOPITA	1	1
+29	Foto minerales	821	GLAUBERITA	1	1
+29	Foto minerales	825	GRUNERITA	1	1
+29	Foto minerales	833	HÜBNERITA	1	1
+29	Foto minerales	837	INESITA	1	1
+29	Foto minerales	838	IODARGIRITA	1	1
+29	Foto minerales	839	JADEITA	1	1
+29	Foto minerales	842	KONSBERGITA	1	1
+29	Foto minerales	845	LAZURITA	1	1
+29	Foto minerales	854	MICROCLINA	1	1
+29	Foto minerales	855	MILERITA	1	1
+29	Foto minerales	859	MONACITA	1	1
+29	Foto minerales	861	NATROLITA	1	1
+29	Foto minerales	866	OKENITA	1	1
+29	Foto minerales	872	PENTLANDITA	1	1
+29	Foto minerales	875	PIROFILITA	1	1
+29	Foto minerales	879	ALBITA	1	1
+29	Foto minerales	880	ANORTITA	1	1
+29	Foto minerales	882	PLATINO	1	1
+29	Foto minerales	889	RODONITA	1	1
+29	Foto minerales	901	TANTALITA	1	1
+29	Foto minerales	902	TENNANTITA	1	1
+29	Foto minerales	908	TRONA	1	1
+29	Foto minerales	912	RUBELITA	1	1
+29	Foto minerales	917	VARISCITA	1	1
+29	Foto minerales	921	WAVELLITA	1	1
+29	Foto minerales	925	XILÓPALO	1	1
+29	Foto minerales	967	Noticias Bustarviejo	1	1
+29	Foto minerales	1042	AGENDA 2011 (B)	1	1
+29	Foto minerales	1059	Las Palmas	1	1
+29	Foto minerales	1090	Alava	1	1
+29	Foto minerales	1099	Sección Secundaria(I)	1	1
+29	Foto minerales	1108	Sección Secundaria Museos	1	1
+29	Foto minerales	1113	Adra	1	1
+29	Foto minerales	1114	Alange	1	1
+29	Foto minerales	1117	Alcalá de Henares	1	1
+29	Foto minerales	1118	Alcanadre	1	1
+29	Foto minerales	1119	Alcañiz	1	1
+29	Foto minerales	1120	Alcorlo	1	1
+29	Foto minerales	1121	Alcudia	1	1
+29	Foto minerales	1124	Aller	1	1
+29	Foto minerales	1126	Almodóvar del Campo	1	1
+29	Foto minerales	1130	Ambasaguas	1	1
+29	Foto minerales	1131	Amezqueta	1	1
+29	Foto minerales	1133	Antequera	1	1
+29	Foto minerales	1135	Ardaiz	1	1
+29	Foto minerales	1136	Arnuero	1	1
+29	Foto minerales	1137	Arroyo del Puerco	1	1
+29	Foto minerales	1138	Arta	1	1
+29	Foto minerales	1139	Ateca	1	1
+29	Foto minerales	1140	Aubarca (MENORCA)	1	1
+29	Foto minerales	1142	Azuaga	1	1
+29	Foto minerales	1143	Balaguer	1	1
+29	Foto minerales	1145	Bañolas	1	1
+29	Foto minerales	1146	Barranco de San Juan	1	1
+29	Foto minerales	1148	Bayarque	1	1
+29	Foto minerales	1151	Beasaín	1	1
+29	Foto minerales	1154	Berastegui	1	1
+29	Foto minerales	1156	Betancuria (FUERTEVENTURA)	1	1
+29	Foto minerales	1160	Blanes	1	1
+29	Foto minerales	1162	Bolaños	1	1
+29	Foto minerales	1163	Brañosera	1	1
+29	Foto minerales	1164	Buñol	1	1
+29	Foto minerales	1168	Cabeza del Palo	1	1
+29	Foto minerales	1169	Cabezo de Segura	1	1
+29	Foto minerales	1170	Cabezón de la Sal	1	1
+29	Foto minerales	1173	Cabo de Peñas	1	1
+29	Foto minerales	1178	Calatayud	1	1
+29	Foto minerales	1179	Calera de León	1	1
+29	Foto minerales	1180	Camallera	1	1
+29	Foto minerales	1181	Camañas	1	1
+29	Foto minerales	1182	Campolara	1	1
+29	Foto minerales	1183	Caravaca	1	1
+29	Foto minerales	1184	Carbajales	1	1
+29	Foto minerales	1185	Carballino	1	1
+29	Foto minerales	1190	Carreña de Cabrales	1	1
+29	Foto minerales	1192	Casas de Don Antonio	1	1
+29	Foto minerales	1193	Castillo de los Guardas	1	1
+29	Foto minerales	1194	Castrillo de la Sierra	1	1
+29	Foto minerales	1195	Castropol	1	1
+29	Foto minerales	1196	Castuera	1	1
+29	Foto minerales	1197	Cedeira	1	1
+29	Foto minerales	1198	Cehegín	1	1
+29	Foto minerales	1199	Cerezo de Arriba	1	1
+29	Foto minerales	1201	Cerro de San Blas	1	1
+29	Foto minerales	1203	Cerro del Cristo del Otero	1	1
+29	Foto minerales	1204	Cerro Minado	1	1
+29	Foto minerales	1205	Cervantes	1	1
+29	Foto minerales	1206	Changoa	1	1
+29	Foto minerales	1207	Chantada	1	1
+29	Foto minerales	1208	Chelva	1	1
+29	Foto minerales	1209	Chillón	1	1
+29	Foto minerales	1210	Chovar	1	1
+29	Foto minerales	1212	Colmenar del Arroyo	1	1
+29	Foto minerales	1216	Conquista	1	1
+29	Foto minerales	1217	Coto Wagner	1	1
+29	Foto minerales	1218	Diegoálvaro	1	1
+29	Foto minerales	1219	Dima	1	1
+29	Foto minerales	1224	El Horacajo	1	1
+29	Foto minerales	1230	El Trasquilón	1	1
+29	Foto minerales	1231	Elche de la Sierra	1	1
+29	Foto minerales	1232	Encantada	1	1
+29	Foto minerales	1234	Esquivias	1	1
+29	Foto minerales	1236	Eugui	1	1
+29	Foto minerales	1238	Falset	1	1
+29	Foto minerales	1239	Fontao	1	1
+29	Foto minerales	1240	Fornás	1	1
+29	Foto minerales	1242	Fregenal de la Sierra	1	1
+29	Foto minerales	1243	Fuentenebro	1	1
+29	Foto minerales	1245	Fuentes de Nava	1	1
+29	Foto minerales	1246	Gajanejos	1	1
+29	Foto minerales	1247	Garbanzal	1	1
+29	Foto minerales	1248	Garcirrey	1	1
+29	Foto minerales	1249	Garlitos	1	1
+29	Foto minerales	1250	Garralda	1	1
+29	Foto minerales	1251	Garrucha	1	1
+29	Foto minerales	1253	Golpejas	1	1
+29	Foto minerales	1254	Granada de Riotinto	1	1
+29	Foto minerales	1256	Guadamur	1	1
+29	Foto minerales	1259	Guitiriz	1	1
+29	Foto minerales	1260	Hellín	1	1
+29	Foto minerales	1261	Herrería	1	1
+29	Foto minerales	1264	Hinojosa del Duque	1	1
+29	Foto minerales	1268	Hoyo de Manzanares	1	1
+29	Foto minerales	1269	Igea de Cornago	1	1
+29	Foto minerales	1270	Imón	1	1
+29	Foto minerales	1274	Itrabo	1	1
+29	Foto minerales	1275	Jerez de los Caballeros	1	1
+29	Foto minerales	1277	La Abundancia	1	1
+29	Foto minerales	1280	La Carolina	1	1
+29	Foto minerales	1281	La Collada	1	1
+29	Foto minerales	1282	La Granjuela	1	1
+29	Foto minerales	1283	La Guardia	1	1
+29	Foto minerales	1284	La Haba	1	1
+29	Foto minerales	1285	La Maladeta	1	1
+29	Foto minerales	1286	La Matilla	1	1
+29	Foto minerales	1288	La Veredilla	1	1
+29	Foto minerales	1289	Lage	1	1
+29	Foto minerales	1291	Las Alpujarras	1	1
+29	Foto minerales	1292	Las Médulas	1	1
+29	Foto minerales	1293	Layos	1	1
+29	Foto minerales	1294	Lázaro	1	1
+29	Foto minerales	1295	Libros	1	1
+29	Foto minerales	1297	Llagostera	1	1
+29	Foto minerales	1298	Logrosan	1	1
+29	Foto minerales	1300	Loiriz	1	1
+29	Foto minerales	1301	Lomo de Bas	1	1
+29	Foto minerales	1303	Lornis	1	1
+29	Foto minerales	1304	Los Blázquez	1	1
+29	Foto minerales	1305	Los Chupaderos	1	1
+29	Foto minerales	1306	Los Nogales	1	1
+29	Foto minerales	1307	Los Santos de Maimona	1	1
+29	Foto minerales	1309	Lousame	1	1
+29	Foto minerales	1310	Luarca	1	1
+29	Foto minerales	1311	Lucena	1	1
+29	Foto minerales	1312	Lumbrales	1	1
+29	Foto minerales	1313	Macael	1	1
+29	Foto minerales	1314	Magacela	1	1
+29	Foto minerales	1315	Manzanal	1	1
+29	Foto minerales	1318	Massanet de Cabrenys	1	1
+29	Foto minerales	1320	Meredo	1	1
+29	Foto minerales	1321	Mérida	1	1
+29	Foto minerales	1325	Moeche	1	1
+29	Foto minerales	1326	Molina de Aragón	1	1
+29	Foto minerales	1327	Molvizar	1	1
+29	Foto minerales	1328	Monsagro	1	1
+29	Foto minerales	1329	Montalbán	1	1
+29	Foto minerales	1330	Montánchez	1	1
+29	Foto minerales	1331	Montejo de la Sierra	1	1
+29	Foto minerales	1332	Montenegró	1	1
+29	Foto minerales	1333	Monterrey	1	1
+29	Foto minerales	1334	Monterrubio	1	1
+29	Foto minerales	1336	Montuosa Baja	1	1
+29	Foto minerales	1339	Mutiloa	1	1
+29	Foto minerales	1341	Navalmedio	1	1
+29	Foto minerales	1342	Navas de Jadraque	1	1
+29	Foto minerales	1343	Navas de Ricomalillo	1	1
+29	Foto minerales	1344	Noya	1	1
+29	Foto minerales	1345	Nuria	1	1
+29	Foto minerales	1346	Ojen	1	1
+29	Foto minerales	1347	Ojén	1	1
+29	Foto minerales	1349	Oliva	1	1
+29	Foto minerales	1351	Olivenza	1	1
+29	Foto minerales	1353	Orbaiceta	1	1
+29	Foto minerales	1354	Orihuela	1	1
+29	Foto minerales	1355	Orsavinya	1	1
+29	Foto minerales	1356	Otero de Herreros	1	1
+29	Foto minerales	1357	Oyarzun	1	1
+29	Foto minerales	1358	Padrenda	1	1
+29	Foto minerales	1359	Padul	1	1
+29	Foto minerales	1360	Palamós	1	1
+29	Foto minerales	1362	Pancorbo	1	1
+29	Foto minerales	1363	Papiol	1	1
+29	Foto minerales	1364	Paracuellos de Jarama	1	1
+29	Foto minerales	1365	Paracuellos del Jarama	1	1
+29	Foto minerales	1369	Penouta	1	1
+29	Foto minerales	1372	Peramea	1	1
+29	Foto minerales	1373	Pereña	1	1
+29	Foto minerales	1374	Pesqueira	1	1
+29	Foto minerales	1376	Pineda	1	1
+29	Foto minerales	1381	Pradejón	1	1
+29	Foto minerales	1382	Prádena	1	1
+29	Foto minerales	1383	Puebla de Alcocer	1	1
+29	Foto minerales	1386	Quéntar	1	1
+29	Foto minerales	1387	Quero	1	1
+29	Foto minerales	1388	Quesa	1	1
+29	Foto minerales	1389	Ramallosa	1	1
+29	Foto minerales	1395	Rio Darro	1	1
+29	Foto minerales	1396	Rio Sil	1	1
+29	Foto minerales	1397	Riodeva	1	1
+29	Foto minerales	1400	Ripoll	1	1
+29	Foto minerales	1401	Rodalquilar	1	1
+29	Foto minerales	1402	Rubiales	1	1
+29	Foto minerales	1403	Rubián	1	1
+29	Foto minerales	1404	Rupelo	1	1
+29	Foto minerales	1408	San Cugat del Vallès	1	1
+29	Foto minerales	1409	San Feliú de Buixalleu	1	1
+29	Foto minerales	1410	San Finx	1	1
+29	Foto minerales	1411	San Martín del Pedroso	1	1
+29	Foto minerales	1412	San Pablo de los Montes	1	1
+29	Foto minerales	1413	San Pedro de Rozados	1	1
+29	Foto minerales	1414	San Rafael	1	1
+29	Foto minerales	1415	San Román	1	1
+29	Foto minerales	1416	Sant Pere Martir	1	1
+29	Foto minerales	1420	Santa Marta	1	1
+29	Foto minerales	1421	Santa Marta de Ortigueira	1	1
+29	Foto minerales	1423	Senet	1	1
+29	Foto minerales	1426	Setiles	1	1
+29	Foto minerales	1429	Sierra Cabrera	1	1
+29	Foto minerales	1430	Sierra de Albarracín	1	1
+29	Foto minerales	1431	Sierra de Albarrana	1	1
+29	Foto minerales	1436	Sierra de los Santos	1	1
+29	Foto minerales	1437	Sierra de Segura	1	1
+29	Foto minerales	1438	Sierra Gador	1	1
+29	Foto minerales	1439	Sierra Nevada	1	1
+29	Foto minerales	1440	Silleda	1	1
+29	Foto minerales	1441	Soller	1	1
+29	Foto minerales	1444	Somotín	1	1
+29	Foto minerales	1446	Tapia	1	1
+29	Foto minerales	1447	Tarna	1	1
+29	Foto minerales	1449	Teijeira	1	1
+29	Foto minerales	1452	Tibi	1	1
+29	Foto minerales	1454	Tinguaro	1	1
+29	Foto minerales	1455	Tobed	1	1
+29	Foto minerales	1456	Torrejón de Ardoz	1	1
+29	Foto minerales	1457	Torrelaguna	1	1
+29	Foto minerales	1458	Torrellola	1	1
+29	Foto minerales	1459	Torrevieja	1	1
+29	Foto minerales	1460	Tortuera	1	1
+29	Foto minerales	1462	Tuy	1	1
+29	Foto minerales	1463	Ulldemolins	1	1
+29	Foto minerales	1464	Urnieta	1	1
+29	Foto minerales	1465	Usagre	1	1
+29	Foto minerales	1466	Vácar	1	1
+29	Foto minerales	1467	Valdeflorez	1	1
+29	Foto minerales	1470	Valle de Arán	1	1
+29	Foto minerales	1471	Valle de la Serena	1	1
+29	Foto minerales	1473	Valverde del Camino	1	1
+29	Foto minerales	1474	Venta de Azuel	1	1
+29	Foto minerales	1475	Vera	1	1
+29	Foto minerales	1476	Vergara	1	1
+29	Foto minerales	1477	Villadeciervos	1	1
+29	Foto minerales	1478	Villafeliche	1	1
+29	Foto minerales	1480	Villamiel	1	1
+29	Foto minerales	1482	Villareal	1	1
+29	Foto minerales	1483	Villarín	1	1
+29	Foto minerales	1484	Villarín de Campos	1	1
+29	Foto minerales	1486	Villarta de San Juan	1	1
+29	Foto minerales	1487	Villasbuenas	1	1
+29	Foto minerales	1488	Vimbodí	1	1
+29	Foto minerales	1490	Viñuela	1	1
+29	Foto minerales	1491	Vitigudino	1	1
+29	Foto minerales	1492	Vivero	1	1
+29	Foto minerales	1493	Zafra	1	1
+29	Foto minerales	1495	Zaldúa	1	1
+29	Foto minerales	1496	Zarza de Alange	1	1
+29	Foto minerales	1497	Zarzalejo	1	1
+29	Foto minerales	1499	MUSEO NACIONAL DE CIENCIAS NATURALES	1	1
+29	Foto minerales	1501	MUSEO MUNICIPAL DE GEOLOGIA. (MUSEO MARTORELL)	1	1
+29	Foto minerales	1502	MUSEO MOLLFULLEDA DE MINERALOGIA	1	1
+29	Foto minerales	1507	COLECCION MINERALOGICA DE LA FACULTAD DE CIENCIAS DE GRANADA	1	1
+29	Foto minerales	1508	MUSEO MINERO DE LA UNION	1	1
+29	Foto minerales	1524	MUSEO DE MINERALOGIA DE LA UNIVERSIDAD AUTONOMA DE MADRID	1	1
+29	Foto minerales	1554	Raya naranja	1	1
+29	Foto minerales	1577	Minerales de Bustarviejo (B)	1	1
+29	Foto minerales	1600	ADAMITA	1	1
+29	Foto minerales	1601	LIMONITA	1	1
+29	Foto minerales	1602	AESCHYNITA	1	1
+29	Foto minerales	1603	ALUNÓGENO	1	1
+29	Foto minerales	1700	Recursos -  Menú Bustarviejo Nuevo	1	1
+29	Foto minerales	1744	Minerales	1	1
+29	Foto minerales	1779	Exposición de Meteoritos	1	1
+29	Foto minerales	1781	VARISCITA	1	1
+29	Foto minerales	1782	BAVENITA	1	1
+29	Foto minerales	1784	VONSENITA	1	1
+29	Foto minerales	1785	LÖLLINGITA	1	1
+29	Foto minerales	1801	VILLAMANINITA	1	1
+30	Crónica	482	Cronicas	3	3
+30	Crónica	1604	Últimas Aportaciones	3	3
+30	Crónica	485	Visible	2	2
+30	Crónica	477	Socio	1	1
+30	Crónica	478	Simpatizante	1	1
+30	Crónica	488	Asociaciones	1	1
+30	Crónica	497	Excursiones	1	1
+30	Crónica	562	Asociaciones	1	1
+30	Crónica	869	ORO	1	1
+30	Crónica	940	Extremadura	1	1
+30	Crónica	1082	Cáceres	1	1
+33	Foto de la crónica	485	Visible	2	2
+33	Foto de la crónica	1559	Sección Principal	1	1
+33	Foto de la crónica	1780	Galería de Zamora	1	1
+34	Enlaces	726	ACANTITA	3	3
+34	Enlaces	869	ORO	3	3
+34	Enlaces	729	ANDALUCITA	2	2
+34	Enlaces	730	ANGLESITA	2	2
+34	Enlaces	731	ANHIDRITA	2	2
+34	Enlaces	732	ANKERITA	2	2
+34	Enlaces	734	ANTIMONITA o ESTIBINA	2	2
+34	Enlaces	735	APATITO	2	2
+34	Enlaces	737	ARAGONITO	2	2
+34	Enlaces	738	ARSÉNICO	2	2
+34	Enlaces	739	ARSENOPIRITA	2	2
+34	Enlaces	740	ATACAMITA	2	2
+34	Enlaces	742	AURICALCITA	2	2
+34	Enlaces	743	AUTUNITA	2	2
+34	Enlaces	744	AZUFRE	2	2
+34	Enlaces	745	AZURITA	2	2
+34	Enlaces	746	BARITA o BARITINA	2	2
+34	Enlaces	747	MALAQUITA	2	2
+34	Enlaces	749	BERILO	2	2
+34	Enlaces	750	BIOTITA	2	2
+34	Enlaces	751	BISMUTO	2	2
+34	Enlaces	752	BLENDA o ESFARELITA	2	2
+34	Enlaces	756	BÓRAX	2	2
+34	Enlaces	757	BORNITA	2	2
+34	Enlaces	758	BOURNONITA	2	2
+34	Enlaces	759	CALCANTITA	2	2
+34	Enlaces	760	CALCITA	2	2
+34	Enlaces	762	CALCOPIRITA	2	2
+34	Enlaces	763	CALCOSINA o CALCOCITA	2	2
+34	Enlaces	764	CAOLINITA	2	2
+34	Enlaces	765	CARNALITA	2	2
+34	Enlaces	766	CASITERITA	2	2
+34	Enlaces	767	CELESTINA	2	2
+34	Enlaces	768	CERUSITA	2	2
+34	Enlaces	772	CIANITA o DISTENA	2	2
+34	Enlaces	773	CINABRIO	2	2
+34	Enlaces	774	CIRCÓN	2	2
+34	Enlaces	775	CLINOCLORO	2	2
+34	Enlaces	777	CLORITA	2	2
+34	Enlaces	778	COBALTITA	2	2
+34	Enlaces	779	COBRE	2	2
+34	Enlaces	780	COLEMANITA	2	2
+34	Enlaces	782	CORDIERITA	2	2
+34	Enlaces	783	CORINDÓN	2	2
+34	Enlaces	784	COVELLINA	2	2
+34	Enlaces	785	CRISOBERILO	2	2
+34	Enlaces	786	CRISOCOLA	2	2
+34	Enlaces	787	CROCOITA	2	2
+34	Enlaces	788	CROMITA	2	2
+34	Enlaces	789	CUARZO	2	2
+34	Enlaces	790	CUMMINGTONITA	2	2
+34	Enlaces	791	CUPRITA	2	2
+34	Enlaces	792	DANBURITA	2	2
+34	Enlaces	793	DATOLITA	2	2
+34	Enlaces	794	DIAMANTE	2	2
+34	Enlaces	795	DIOPSIDO	2	2
+34	Enlaces	796	DIOPTASA	2	2
+34	Enlaces	798	DOLOMITA	2	2
+34	Enlaces	799	DRAVITA	2	2
+34	Enlaces	801	ENARGITA	2	2
+34	Enlaces	802	ENSTATITA	2	2
+34	Enlaces	803	EPIDOTA	2	2
+34	Enlaces	804	EPSOMITA	2	2
+34	Enlaces	805	ERITRINA	2	2
+34	Enlaces	807	ESFEROCOBALTITA	2	2
+34	Enlaces	808	ESPINELA	2	2
+34	Enlaces	809	ESPODUMENA	2	2
+34	Enlaces	810	ESTAUROLITA	2	2
+34	Enlaces	815	FLOGOPITA	2	2
+34	Enlaces	816	FLUORITA	2	2
+34	Enlaces	817	FRANKLINITA	2	2
+34	Enlaces	818	FREIESLEBENITA	2	2
+34	Enlaces	819	GALENA	2	2
+34	Enlaces	821	GLAUBERITA	2	2
+34	Enlaces	822	GOETHITA	2	2
+34	Enlaces	823	GRAFITO	2	2
+34	Enlaces	824	GRANATE	2	2
+34	Enlaces	825	GRUNERITA	2	2
+34	Enlaces	826	HALITA	2	2
+34	Enlaces	827	HEDENBERGITA	2	2
+34	Enlaces	828	HEMATITES	2	2
+34	Enlaces	829	HEMIMORFITA	2	2
+34	Enlaces	834	VESUBIANA O IDOCRASA	2	2
+34	Enlaces	835	ILMENITA	2	2
+34	Enlaces	839	JADEITA	2	2
+34	Enlaces	840	JAMESONITA	2	2
+34	Enlaces	845	LAZURITA	2	2
+34	Enlaces	846	LEPIDOLITA	2	2
+34	Enlaces	847	LEUCITA	2	2
+34	Enlaces	848	LINARITA	2	2
+34	Enlaces	849	MAGNESITA	2	2
+34	Enlaces	850	MAGNETITA	2	2
+34	Enlaces	851	MANGANITA	2	2
+34	Enlaces	852	MARCASITA	2	2
+34	Enlaces	853	MERCURIO	2	2
+34	Enlaces	854	MICROCLINA	2	2
+34	Enlaces	855	MILERITA	2	2
+34	Enlaces	856	MIMETITA	2	2
+34	Enlaces	858	MOLIBDENITA	2	2
+34	Enlaces	859	MONACITA	2	2
+34	Enlaces	860	MOSCOVITA	2	2
+34	Enlaces	862	NEFELINA	2	2
+34	Enlaces	863	NIQUELINA	2	2
+34	Enlaces	867	OLIVINO	2	2
+34	Enlaces	868	ÓPALO	2	2
+34	Enlaces	870	OROPIMENTE	2	2
+34	Enlaces	871	ORTOSA	2	2
+34	Enlaces	872	PENTLANDITA	2	2
+34	Enlaces	873	PIRARGIRITA	2	2
+34	Enlaces	874	PIRITA	2	2
+34	Enlaces	875	PIROFILITA	2	2
+34	Enlaces	876	PIROLUSITA	2	2
+34	Enlaces	877	PIROMORFITA	2	2
+34	Enlaces	878	PIRROTINA	2	2
+34	Enlaces	879	ALBITA	2	2
+34	Enlaces	880	ANORTITA	2	2
+34	Enlaces	881	PLATA	2	2
+34	Enlaces	882	PLATINO	2	2
+34	Enlaces	883	PREHNITA	2	2
+34	Enlaces	884	PROUSTITA	2	2
+34	Enlaces	887	REJALGAR	2	2
+34	Enlaces	888	RODOCROSITA	2	2
+34	Enlaces	889	RODONITA	2	2
+34	Enlaces	890	RUTILO	2	2
+34	Enlaces	891	SCHEELITA	2	2
+34	Enlaces	892	SEPIOLITA	2	2
+34	Enlaces	893	SERPENTINA	2	2
+34	Enlaces	894	SIDERITA	2	2
+34	Enlaces	895	SILLIMANITA	2	2
+34	Enlaces	896	SILVINA	2	2
+34	Enlaces	897	SKUTTERUDITA	2	2
+34	Enlaces	898	SMITHSONITA	2	2
+34	Enlaces	899	SODALITA	2	2
+34	Enlaces	900	TALCO	2	2
+34	Enlaces	901	TANTALITA	2	2
+34	Enlaces	902	TENNANTITA	2	2
+34	Enlaces	903	TETRAEDRITA	2	2
+34	Enlaces	904	THENARDITA	2	2
+34	Enlaces	905	TOPACIO	2	2
+34	Enlaces	906	TORBERNITA	2	2
+34	Enlaces	907	TREMOLITA	2	2
+34	Enlaces	908	TRONA	2	2
+34	Enlaces	909	TURMALINA	2	2
+34	Enlaces	910	CHORLO	2	2
+34	Enlaces	911	ELBAITA	2	2
+34	Enlaces	913	TURQUESA	2	2
+34	Enlaces	914	ULEXITA	2	2
+34	Enlaces	915	URANINITA	2	2
+34	Enlaces	916	VANADINITA	2	2
+34	Enlaces	918	VIVIANITA	2	2
+34	Enlaces	919	WOLFRAMITA	2	2
+34	Enlaces	921	WAVELLITA	2	2
+34	Enlaces	922	WERNERITA	2	2
+34	Enlaces	923	WOLLASTONITA	2	2
+34	Enlaces	924	WULFENITA	2	2
+34	Enlaces	926	YESO	2	2
+34	Enlaces	727	ACTINOLITA	1	1
+34	Enlaces	728	ANATASA	1	1
+34	Enlaces	736	APOFILITA	1	1
+34	Enlaces	741	AUGITA	1	1
+34	Enlaces	769	CERVANTITA	1	1
+34	Enlaces	770	CHABACITA	1	1
+34	Enlaces	771	CHAROITA	1	1
+34	Enlaces	812	ESTILBITA	1	1
+34	Enlaces	813	FENAQUITA	1	1
+34	Enlaces	820	GIGANTOLITA	1	1
+34	Enlaces	830	HEULANDITA	1	1
+34	Enlaces	831	HIERRO	1	1
+34	Enlaces	832	HORNBLENDA	1	1
+34	Enlaces	833	HÜBNERITA	1	1
+34	Enlaces	837	INESITA	1	1
+34	Enlaces	838	IODARGIRITA	1	1
+34	Enlaces	842	KONSBERGITA	1	1
+34	Enlaces	843	LAPISLÁZULI	1	1
+34	Enlaces	844	LAUMONITA	1	1
+34	Enlaces	861	NATROLITA	1	1
+34	Enlaces	865	OBSIDIANA	1	1
+34	Enlaces	866	OKENITA	1	1
+34	Enlaces	885	PSILOMELANO	1	1
+34	Enlaces	912	RUBELITA	1	1
+34	Enlaces	920	VOLTAITA	1	1
+34	Enlaces	925	XILÓPALO	1	1
+34	Enlaces	927	ZOISITA	1	1
+35	Escenarios	735	APATITO	1	1
+35	Escenarios	737	ARAGONITO	1	1
+35	Escenarios	760	CALCITA	1	1
+35	Escenarios	783	CORINDÓN	1	1
+35	Escenarios	789	CUARZO	1	1
+35	Escenarios	794	DIAMANTE	1	1
+35	Escenarios	816	FLUORITA	1	1
+35	Escenarios	871	ORTOSA	1	1
+35	Escenarios	900	TALCO	1	1
+35	Escenarios	905	TOPACIO	1	1
+35	Escenarios	926	YESO	1	1
+37	Zonas	926	YESO	2	2
+37	Zonas	747	MALAQUITA	1	1
+37	Zonas	779	COBRE	1	1
+37	Zonas	789	CUARZO	1	1
+37	Zonas	816	FLUORITA	1	1
+37	Zonas	819	GALENA	1	1
+37	Zonas	823	GRAFITO	1	1
+37	Zonas	826	HALITA	1	1
+37	Zonas	828	HEMATITES	1	1
+37	Zonas	892	SEPIOLITA	1	1
+37	Zonas	919	WOLFRAMITA	1	1

@@ -1,0 +1,18 @@
+FilConFiltroEjem	IdFiltro	1	decimal(18,0)	NO	PRI
+FilConFiltroEjem	IdElemento	2	decimal(18,0)	NO	PRI
+FilConFiltroEjem	IdEjemplar	3	decimal(18,0)	NO	PRI
+FilConFiltroEjem	IdUsuario	4	decimal(18,0)	YES	
+FilConFiltroEjem	FechaCreacion	5	datetime(3)	YES	
+FilFiltros	IdFiltro	1	decimal(18,0)	NO	PRI
+FilFiltros	Nombre	2	varchar(255)	YES	
+FilFiltros	Descripcion	3	varchar(4000)	YES	
+FilFiltros	IdUsuario	4	decimal(18,0)	YES	
+FilFiltros	DelEjemplar	5	bigint(20)	NO	
+FilFiltros	ChaEjemplar	6	bigint(20)	NO	
+FilFiltros	ReadEjemplar	7	bigint(20)	NO	
+FilFiltros	PendPublicar	8	bigint(20)	NO	
+FilFiltros	FechaCreacion	9	datetime(3)	YES	
+FilFiltros	Version	10	decimal(18,0)	YES	
+FilFiltros	1217	1217	477	1808
+FilConFiltroEjem	21797	1021	477	1807
+21797	1021	14	2046

@@ -1,0 +1,43 @@
+Noticias	6	481,1102,1567,1595,1694,1758	188
+Destacados	4	483,964,1103,1568	16
+Visible	4	485,1565,1594,1695	1338
+Homenajes	3	493,498,507	0
+Actividades	2	585,1557	3
+Amorfo	2	640,694	42
+Artículos	2	525,540	1
+Asociaciones	2	488,562	39
+Blanco	2	661,1761	279
+Burguillos del Cerro	2	712,1166	53
+Bustarviejo	2	559,1167	167
+CIRCÓN	2	774,1630	4
+CORINDÓN	2	783,1635	9
+COVELLINA	2	784,1636	3
+DIOPSIDO	2	795,1642	6
+Eventos	2	561,1798	7
+Excursiones	2	497,522	37
+Exposiciones	2	575,584	5
+Hiendelaencina	2	545,1263	99
+Jornadas	2	486,702	14
+Logrosan	2	1298,1299	9
+MICROCLINA	2	854,857	4
+Mineral 2.0	2	555,1721	10
+Minglanilla	2	711,1323	9
+Museo	2	700,929	586
+Navasfrías	2	560,1737	151
+Ojen	2	1346,1347	4
+Osa de la Vega fotos municipio	2	1768,1772	17
+Programa	2	504,586	19
+Rosa	2	658,666	97
+Sec Secun	2	1592,1692	1
+Sec Terc 	2	1593,1693	1
+sección principal	2	594,1559	21
+Sección Secundaria	2	1560,1563	45
+Sección terciaria	2	1561,1564	13
+Socio	2	477,577	82
+Talleres	2	506,521	68
+Terroso	2	617,664	87
+Turismo Activo	2	695,1707	6
+VARISCITA	2	917,1781	3
+Visible museos	2	1104,1110	11
+Visitas	2	496,523	10
+WAVELLITA	2	921,1681	4

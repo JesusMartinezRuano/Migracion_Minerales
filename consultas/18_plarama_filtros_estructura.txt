@@ -1,0 +1,1144 @@
+585	TIPO DE USUARIO	6321	0	477	Socio		Socio 	1	1	0
+585	TIPO DE USUARIO	6322	0	478	Simpatizante		Simpatizante 	1	2	0
+586	TIPO DE ORGANIZACIÓN	6650	0	536	Municipios		Municipios 	1	1	0
+586	TIPO DE ORGANIZACIÓN	6727	0	561	Eventos		Eventos 	1	2	0
+586	TIPO DE ORGANIZACIÓN	6728	0	562	Asociaciones		Asociaciones	1	3	0
+586	TIPO DE ORGANIZACIÓN	6732	0	566	Colegios Profesionales		Colegios Profesionales 	1	4	0
+586	TIPO DE ORGANIZACIÓN	6733	0	567	Centros Educativos		Centros Educativos 	1	5	0
+586	TIPO DE ORGANIZACIÓN	8239	0	1583	Museos y Colecciones		Museos y Colecciones 	1	6	0
+588	TIPO DE INFORMACIÓN	6326	0	482	Cronicas		Cronicas	1	1	0
+588	TIPO DE INFORMACIÓN	6468	0	492	Entrevistas		Entrevistas 	1	3	0
+588	TIPO DE INFORMACIÓN	6469	0	493	Homenajes		Homenajes	1	4	0
+588	TIPO DE INFORMACIÓN	6470	0	494	Enlaces de Interés		Enlaces de Interés	1	5	0
+588	TIPO DE INFORMACIÓN	6577	0	524	Revistas		Revistas 	1	6	0
+588	TIPO DE INFORMACIÓN	6578	0	525	Artículos		Artículos 	1	7	0
+588	TIPO DE INFORMACIÓN	6672	0	540	Artículos		Artículos 	1	8	0
+588	TIPO DE INFORMACIÓN	6683	0	543	Usos de los minerales		Usos de los minerales	1	9	0
+588	TIPO DE INFORMACIÓN	6700	0	546	Historia		Historia 	1	10	0
+588	TIPO DE INFORMACIÓN	6701	0	547	Mapas		Mapas	1	11	0
+588	TIPO DE INFORMACIÓN	6735	0	568	Boletín		Boletín 	1	12	0
+588	TIPO DE INFORMACIÓN	6736	0	569	Croquis		Croquis 	1	13	0
+588	TIPO DE INFORMACIÓN	6737	0	570	Reportaje		Reportaje 	1	14	0
+588	TIPO DE INFORMACIÓN	6738	0	571	Vídeos		Vídeos	1	15	0
+588	TIPO DE INFORMACIÓN	6739	0	572	Manuales		Manuales 	1	16	0
+588	TIPO DE INFORMACIÓN	6740	0	573	Galerías Fotográficas		Galerías Fotográficas 	1	17	0
+588	TIPO DE INFORMACIÓN	6751	0	580	Minas		Minas 	1	18	0
+588	TIPO DE INFORMACIÓN	7248	0	714	Servicios		Servicios 	1	19	0
+588	TIPO DE INFORMACIÓN	8417	0	1690	Estudio		Estudio 	1	20	0
+589	SECCIONES ANTIGUAS	6330	0	484	Principal		Principal 	1	1	0
+589	SECCIONES ANTIGUAS	6516	0	503	Portada		Portada	1	2	0
+589	SECCIONES ANTIGUAS	6517	0	504	Programa		Programa 	1	3	0
+589	SECCIONES ANTIGUAS	6652	0	537	Galería de fotos		Galería de fotos 	1	4	0
+589	SECCIONES ANTIGUAS	6894	0	594	sección principal	Recursos que salen en la sección principal de la portada del sic	sección principal 	1	5	0
+589	SECCIONES ANTIGUAS	6895	0	595	Sección segundo nivel	Recursos que salen en la sección principal segundo nivel	Sección segundo nivel 	1	6	0
+589	SECCIONES ANTIGUAS	6896	0	596	Sección tercer nivel	Recursos que salen en la sección principal nivel tercero del sic	Sección tercer nivel	1	7	0
+589	SECCIONES ANTIGUAS	6994	0	695	Turismo Activo		Turismo Activo	1	8	0
+589	SECCIONES ANTIGUAS	7281	0	717	Próximas actividades		Próximas actividades 	1	9	0
+589	SECCIONES ANTIGUAS	7284	0	718	Colecciones Mineras		Colecciones Mineras 	1	10	0
+589	SECCIONES ANTIGUAS	7286	0	720	Noticias Hiendelaencina		Noticias Hiendelaencina 	1	11	0
+589	SECCIONES ANTIGUAS	7287	0	721	Noticias Navasfrias		Noticias Navasfrias 	1	12	0
+589	SECCIONES ANTIGUAS	7291	0	722	Portada INICIO		Portada INICIO 	1	13	0
+589	SECCIONES ANTIGUAS	7292	0	723	Sección Segundo Nivel INICIO		Sección Segundo Nivel INICIO 	1	14	0
+589	SECCIONES ANTIGUAS	7293	0	724	Sección tercer nivel INICIO		Sección tercer nivel INICIO	1	15	0
+589	SECCIONES ANTIGUAS	7550	0	967	Noticias Bustarviejo		Noticias Bustarviejo 	1	16	0
+589	SECCIONES ANTIGUAS	7582	0	1030	Noticias INICIO		Noticias INICIO 	1	17	0
+589	SECCIONES ANTIGUAS	8382	0	1604	Últimas Aportaciones		Últimas Aportaciones 	1	18	0
+590	EVENTOS	6332	0	486	Jornadas		Jornadas	1	1	0
+590	EVENTOS	6471	0	495	Conferencias		Conferencias	1	2	0
+590	EVENTOS	6472	0	496	Visitas		Visitas	1	3	0
+590	EVENTOS	6473	0	497	Excursiones		Excursiones	1	4	0
+590	EVENTOS	6474	0	498	Homenajes		Homenajes	1	5	0
+590	EVENTOS	6533	0	506	Talleres		Talleres 	1	6	0
+590	EVENTOS	6534	0	507	Homenajes		Homenajes 	1	7	0
+590	EVENTOS	6536	0	508	Concurso		Concurso 	1	8	0
+590	EVENTOS	6574	0	521	Talleres		Talleres 	1	9	0
+590	EVENTOS	6575	0	522	Excursiones		Excursiones 	1	10	0
+590	EVENTOS	6576	0	523	Visitas		Visitas 	1	11	0
+590	EVENTOS	6608	0	528	Próximas Excursiones		Próximas Excursiones 	1	12	0
+590	EVENTOS	6741	0	574	Ferias		Ferias 	1	13	0
+590	EVENTOS	6742	0	575	Exposiciones		Exposiciones 	1	14	0
+590	EVENTOS	6818	0	584	Exposiciones		Exposiciones 	1	15	0
+590	EVENTOS	6820	0	585	Actividades		Actividades 	1	16	0
+590	EVENTOS	6863	0	592	Eventos de Evenweb		Eventos de Evenweb	1	17	0
+590	EVENTOS	8842	0	1720	Visitas de Colegios		Visitas de Colegios 	1	18	0
+590	EVENTOS	8860	0	1736	Presentación Municipios		Presentación Municipios 	1	19	0
+591	ENTIDADES	6457	0	488	Asociaciones		Asociaciones	1	1	0
+591	ENTIDADES	6463	0	489	Museos		Museos 	1	2	0
+591	ENTIDADES	6466	0	491	Institutos		Institutos 	1	3	0
+591	ENTIDADES	6478	0	502	Vendedores marzo 2009		Vendedores marzo 2009	1	4	0
+591	ENTIDADES	6686	0	544	Expositores		Expositores 	1	5	0
+591	ENTIDADES	8843	0	1721	Mineral 2.0		Mineral 2.0 	1	6	0
+591	ENTIDADES	8844	0	1722	Cristales Virtuales 3.0		Cristales Virtuales 3.0 	1	7	0
+591	ENTIDADES	8845	0	1723	Museo de Minas		Museo de Minas 	1	8	0
+597	menu expominerales	9088	6826	1779	Exposición de Meteoritos		Exposición de Meteoritos 	1	1	0
+597	menu expominerales	8909	8897	1750	EL MISTERIO DE LOS CRISTALES GIGANTES		EL MISTERIO DE LOS CRISTALES GIGANTES 	1	1	0
+599	menú asociaciones	6654	0	523	Visitas		OTRAS ACTIVIDADES	1	3	1
+599	menú asociaciones	6653	0	537	Galería de fotos		GALERÍA DE FOTOS	1	5	0
+599	menú asociaciones	6597	6586	482	Cronicas		CRÓNICAS	0	2	0
+599	menú asociaciones	6603	6586	525	Artículos		ARTÍCULOS	1	3	2
+599	menú asociaciones	6664	6603	539	Los Minerales en la naturaleza		Los Minerales y los Seres Vivos	1	1	0
+599	menú asociaciones	8421	8419	522	Excursiones		Excursiones 	1	1	0
+600	Repercusión en los medios	6559	0	511	Repercusión		Repercusión 	1	1	0
+600	Repercusión en los medios	8846	0	1724	Prensa Escrita		Prensa Escrita 	1	2	0
+600	Repercusión en los medios	8847	0	1725	Radio		Radio 	1	3	0
+600	Repercusión en los medios	8848	0	1726	TV		TV 	1	4	0
+600	Repercusión en los medios	8849	0	1727	Medios Digitales		Medios Digitales 	1	5	0
+601	PARTICIPANTES	6567	0	517	Colegios		Colegios 	1	4	0
+602	REVISTAS	6599	0	526	Azogue		Azogue 	1	1	0
+602	REVISTAS	6600	0	527	Bocamina		Bocamina 	1	2	0
+602	REVISTAS	6663	0	539	Los Minerales en la naturaleza		Los Minerales en la naturaleza 	1	3	0
+604	ACCIÓN	6640	0	535	Error		Error 	1	1	0
+604	ACCIÓN	6641	0	529	Tareas		Tareas 	1	2	0
+605	ESTADO	6642	0	533	Pendiente		Pendiente 	1	1	0
+605	ESTADO	6643	0	534	Finalizado		Finalizado	1	2	0
+606	Documenos Internos	6655	0	538	Protocolo		Protocolo 	1	1	0
+608	menú	6689	0	544	Expositores		EXPOSITORES	1	1	0
+609	MUNICIPIOS ASOCIADOS	7242	0	712	Burguillos del Cerro		Burguillos del Cerro 	1	1	0
+609	MUNICIPIOS ASOCIADOS	6725	0	559	Bustarviejo		Bustarviejo 	1	2	0
+609	MUNICIPIOS ASOCIADOS	7241	0	713	El Cabaco		El Cabaco	1	3	0
+609	MUNICIPIOS ASOCIADOS	6699	0	545	Hiendelaencina		Hiendelaencina 	1	4	0
+609	MUNICIPIOS ASOCIADOS	7244	0	710	La Nava de Jadraque		La Nava de Jadraque 	1	5	0
+609	MUNICIPIOS ASOCIADOS	6726	0	560	Navasfrías		Navasfrías 	1	6	0
+609	MUNICIPIOS ASOCIADOS	7243	0	711	Minglanilla		Minglanilla 	1	7	0
+609	MUNICIPIOS ASOCIADOS	7257	0	716	Inicio		Inicio 	1	8	0
+609	MUNICIPIOS ASOCIADOS	8925	0	1760	Osa de la Vega		Osa de la Vega 	1	9	0
+611	COMISIONES	6706	0	551	Vocalía Excursiones		Vocalía Excursiones	1	1	0
+611	COMISIONES	6713	0	555	Mineral 2.0		Mineral 2.0	1	2	0
+611	COMISIONES	6714	0	556	Vocalía Económica		Vocalía Económica	1	3	0
+611	COMISIONES	8287	0	1586	Vocalía de Socios		Vocalía de Socios 	1	4	0
+611	COMISIONES	8288	0	1588	Vocalía Captación		Vocalía Captación 	1	5	0
+611	COMISIONES	8289	0	1589	Vocalía Comunicación		Vocalía Comunicación 	1	6	0
+611	COMISIONES	8290	0	1590	Vocalía Organización y Relaciones Institucionales		Vocalía Organización y Relaciones Institucionales 	1	7	0
+614	ESTADO	6708	0	552	Propuesta		Propuesta 	1	1	0
+614	ESTADO	6710	0	553	Aprobado Comisión		Aprobado Comisión 	1	2	0
+614	ESTADO	6709	0	554	Aprobado Junta		Aprobado Junta 	1	3	0
+617	JUNTA DIRECTIVA	8301	8300	581	Acta		Acta 	1	1	0
+619	ASOCIACIONES PARTICIPANTES	6721	0	479	GMM		GMM 	1	1	0
+620	EVENTOS ASOCIADOS	6723	0	557	Expominerales		Expominerales 	1	1	0
+620	EVENTOS ASOCIADOS	6724	0	558	Exponatura		Exponatura 	1	2	0
+621	REFERENCIA HISTÓRICA	6730	0	564	Minera		Minera 	1	2	0
+623	TIPO DE DOCUMENTO	6773	0	581	Acta		Acta 	1	1	0
+623	TIPO DE DOCUMENTO	6776	0	582	fotografía		fotografía 	1	2	0
+623	TIPO DE DOCUMENTO	8306	0	1596	Comunicados		Comunicados 	1	3	0
+625	EXPOMINERALES MARZO 2009	6834	0	586	Programa		Programa 	1	1	0
+625	EXPOMINERALES MARZO 2009	6835	0	587	Total de Actividades		Total de Actividades 	1	2	0
+625	EXPOMINERALES MARZO 2009	6836	0	588	Talleres Marzo 2009		Talleres Marzo 2009 	1	3	0
+625	EXPOMINERALES MARZO 2009	6837	0	589	Visitas Marzo 2009		Visitas Marzo 2009 	1	4	0
+625	EXPOMINERALES MARZO 2009	6838	0	590	Conferencias Marzo 2009		Conferencias Marzo 2009 	1	5	0
+625	EXPOMINERALES MARZO 2009	6841	0	591	Aviso Inscrpciones 2009		Aviso Inscrpciones 2009 	1	6	0
+626	Nombre del mineral	7294	0	726	ACANTITA		ACANTITA 	1	1	0
+626	Nombre del mineral	7295	0	727	ACTINOLITA		ACTINOLITA 	1	2	0
+626	Nombre del mineral	7296	0	728	ANATASA		ANATASA 	1	3	0
+626	Nombre del mineral	7297	0	729	ANDALUCITA		ANDALUCITA 	1	4	0
+626	Nombre del mineral	7298	0	730	ANGLESITA		ANGLESITA 	1	5	0
+626	Nombre del mineral	7299	0	731	ANHIDRITA		ANHIDRITA 	1	6	0
+626	Nombre del mineral	7300	0	732	ANKERITA		ANKERITA 	1	7	0
+626	Nombre del mineral	7302	0	734	ANTIMONITA o ESTIBINA		ANTIMONITA o ESTIBINA	1	9	0
+626	Nombre del mineral	7303	0	735	APATITO		APATITO 	1	10	0
+626	Nombre del mineral	7304	0	736	APOFILITA		APOFILITA 	1	11	0
+626	Nombre del mineral	7305	0	737	ARAGONITO		ARAGONITO 	1	12	0
+626	Nombre del mineral	7306	0	738	ARSÉNICO		ARSÉNICO	1	13	0
+626	Nombre del mineral	7307	0	739	ARSENOPIRITA		ARSENOPIRITA 	1	14	0
+626	Nombre del mineral	7308	0	740	ATACAMITA		ATACAMITA 	1	15	0
+626	Nombre del mineral	7309	0	741	AUGITA		AUGITA 	1	16	0
+626	Nombre del mineral	7310	0	742	AURICALCITA		AURICALCITA 	1	17	0
+626	Nombre del mineral	7311	0	743	AUTUNITA		AUTUNITA 	1	18	0
+626	Nombre del mineral	7312	0	744	AZUFRE		AZUFRE	1	19	0
+626	Nombre del mineral	7313	0	745	AZURITA		AZURITA 	1	20	0
+626	Nombre del mineral	7314	0	746	BARITA o BARITINA		BARITA o BARITINA	1	21	0
+626	Nombre del mineral	7315	0	747	MALAQUITA		MALAQUITA 	1	22	0
+626	Nombre del mineral	7317	0	749	BERILO		BERILO 	1	24	0
+626	Nombre del mineral	7318	0	750	BIOTITA		BIOTITA	1	25	0
+626	Nombre del mineral	7319	0	751	BISMUTO		BISMUTO 	1	26	0
+626	Nombre del mineral	7320	0	752	BLENDA o ESFARELITA		BLENDA o ESFARELITA	1	27	0
+626	Nombre del mineral	7324	0	756	BÓRAX		BÓRAX	1	29	0
+626	Nombre del mineral	7325	0	757	BORNITA		BORNITA 	1	30	0
+626	Nombre del mineral	7326	0	758	BOURNONITA		BOURNONITA 	1	31	0
+626	Nombre del mineral	7327	0	759	CALCANTITA		CALCANTITA 	1	32	0
+626	Nombre del mineral	7328	0	760	CALCITA		CALCITA 	1	33	0
+626	Nombre del mineral	7330	0	762	CALCOPIRITA		CALCOPIRITA 	1	35	0
+626	Nombre del mineral	7331	0	763	CALCOSINA o CALCOCITA		CALCOSINA o CALCOCITA	1	36	0
+626	Nombre del mineral	7332	0	764	CAOLINITA		CAOLINITA 	1	37	0
+626	Nombre del mineral	7333	0	765	CARNALITA		CARNALITA 	1	38	0
+626	Nombre del mineral	7334	0	766	CASITERITA		CASITERITA 	1	39	0
+626	Nombre del mineral	7335	0	767	CELESTINA		CELESTINA 	1	40	0
+626	Nombre del mineral	7336	0	768	CERUSITA		CERUSITA 	1	41	0
+626	Nombre del mineral	7337	0	769	CERVANTITA		CERVANTITA 	1	42	0
+626	Nombre del mineral	7338	0	770	CHABACITA		CHABACITA 	1	43	0
+626	Nombre del mineral	7339	0	771	CHAROITA		CHAROITA 	1	44	0
+626	Nombre del mineral	7340	0	772	CIANITA o DISTENA		CIANITA o DISTENA	1	45	0
+626	Nombre del mineral	7341	0	773	CINABRIO		CINABRIO 	1	46	0
+626	Nombre del mineral	7342	0	774	CIRCÓN		CIRCÓN	1	47	0
+626	Nombre del mineral	7343	0	775	CLINOCLORO		CLINOCLORO 	1	48	0
+626	Nombre del mineral	7345	0	777	CLORITA		CLORITA 	1	50	0
+626	Nombre del mineral	7346	0	778	COBALTITA		COBALTITA	1	51	0
+626	Nombre del mineral	7347	0	779	COBRE		COBRE 	1	52	0
+626	Nombre del mineral	7348	0	780	COLEMANITA		COLEMANITA 	1	53	0
+626	Nombre del mineral	7350	0	782	CORDIERITA		CORDIERITA 	1	55	0
+626	Nombre del mineral	7351	0	783	CORINDÓN		CORINDÓN	1	56	0
+626	Nombre del mineral	7352	0	784	COVELLINA		COVELLINA	1	57	0
+626	Nombre del mineral	7353	0	785	CRISOBERILO		CRISOBERILO 	1	58	0
+626	Nombre del mineral	7354	0	786	CRISOCOLA		CRISOCOLA 	1	59	0
+626	Nombre del mineral	7355	0	787	CROCOITA		CROCOITA 	1	60	0
+626	Nombre del mineral	7356	0	788	CROMITA		CROMITA 	1	61	0
+626	Nombre del mineral	7357	0	789	CUARZO		CUARZO 	1	62	0
+626	Nombre del mineral	7358	0	790	CUMMINGTONITA		CUMMINGTONITA	1	63	0
+626	Nombre del mineral	7359	0	791	CUPRITA		CUPRITA 	1	64	0
+626	Nombre del mineral	7360	0	792	DANBURITA		DANBURITA	1	65	0
+626	Nombre del mineral	7361	0	793	DATOLITA		DATOLITA 	1	66	0
+626	Nombre del mineral	7362	0	794	DIAMANTE		DIAMANTE 	1	67	0
+626	Nombre del mineral	7363	0	795	DIOPSIDO		DIOPSIDO 	1	68	0
+626	Nombre del mineral	7364	0	796	DIOPTASA		DIOPTASA 	1	69	0
+626	Nombre del mineral	7366	0	798	DOLOMITA		DOLOMITA 	1	71	0
+626	Nombre del mineral	7367	0	799	DRAVITA		DRAVITA 	1	72	0
+626	Nombre del mineral	7369	0	801	ENARGITA		ENARGITA 	1	74	0
+626	Nombre del mineral	7370	0	802	ENSTATITA		ENSTATITA 	1	75	0
+626	Nombre del mineral	7371	0	803	EPIDOTA		EPIDOTA 	1	76	0
+626	Nombre del mineral	7372	0	804	EPSOMITA		EPSOMITA 	1	77	0
+626	Nombre del mineral	7373	0	805	ERITRINA		ERITRINA 	1	78	0
+626	Nombre del mineral	7375	0	807	ESFEROCOBALTITA		ESFEROCOBALTITA 	1	79	0
+626	Nombre del mineral	7376	0	808	ESPINELA		ESPINELA 	1	80	0
+626	Nombre del mineral	7377	0	809	ESPODUMENA		ESPODUMENA 	1	81	0
+626	Nombre del mineral	7378	0	810	ESTAUROLITA		ESTAUROLITA 	1	82	0
+626	Nombre del mineral	7380	0	812	ESTILBITA		ESTILBITA 	1	84	0
+626	Nombre del mineral	7381	0	813	FENAQUITA		FENAQUITA 	1	85	0
+626	Nombre del mineral	7382	0	814	FERBERITA		FERBERITA	1	86	0
+626	Nombre del mineral	7383	0	815	FLOGOPITA		FLOGOPITA 	1	87	0
+626	Nombre del mineral	7384	0	816	FLUORITA		FLUORITA 	1	88	0
+626	Nombre del mineral	7385	0	817	FRANKLINITA		FRANKLINITA 	1	89	0
+626	Nombre del mineral	7386	0	818	FREIESLEBENITA		FREIESLEBENITA	1	90	0
+626	Nombre del mineral	7387	0	819	GALENA		GALENA 	1	91	0
+626	Nombre del mineral	7388	0	820	GIGANTOLITA		GIGANTOLITA 	1	92	0
+626	Nombre del mineral	7389	0	821	GLAUBERITA		GLAUBERITA 	1	93	0
+626	Nombre del mineral	7390	0	822	GOETHITA		GOETHITA 	1	94	0
+626	Nombre del mineral	7391	0	823	GRAFITO		GRAFITO 	1	95	0
+626	Nombre del mineral	7392	0	824	GRANATE		GRANATE 	1	96	0
+626	Nombre del mineral	7393	0	825	GRUNERITA		GRUNERITA 	1	97	0
+626	Nombre del mineral	7394	0	826	HALITA		HALITA 	1	98	0
+626	Nombre del mineral	7395	0	827	HEDENBERGITA		HEDENBERGITA	1	99	0
+626	Nombre del mineral	7396	0	828	HEMATITES		HEMATITES 	1	100	0
+626	Nombre del mineral	7397	0	829	HEMIMORFITA		HEMIMORFITA 	1	101	0
+626	Nombre del mineral	7398	0	830	HEULANDITA		HEULANDITA 	1	102	0
+626	Nombre del mineral	7399	0	831	HIERRO		HIERRO 	1	103	0
+626	Nombre del mineral	7400	0	832	HORNBLENDA		HORNBLENDA 	1	104	0
+626	Nombre del mineral	7401	0	833	HÜBNERITA		HÜBNERITA	1	105	0
+626	Nombre del mineral	7402	0	834	VESUBIANA O IDOCRASA		VESUBIANA O IDOCRASA	1	106	0
+626	Nombre del mineral	7403	0	835	ILMENITA		ILMENITA 	1	107	0
+626	Nombre del mineral	7408	0	837	INESITA		INESITA 	1	108	0
+626	Nombre del mineral	7409	0	838	IODARGIRITA		IODARGIRITA 	1	109	0
+626	Nombre del mineral	7410	0	839	JADEITA		JADEITA 	1	110	0
+626	Nombre del mineral	7411	0	840	JAMESONITA		JAMESONITA 	1	111	0
+626	Nombre del mineral	7413	0	842	KONSBERGITA		KONSBERGITA 	1	113	0
+626	Nombre del mineral	7414	0	843	LAPISLÁZULI		LAPISLÁZULI	1	114	0
+626	Nombre del mineral	7415	0	844	LAUMONITA		LAUMONITA 	1	115	0
+626	Nombre del mineral	7416	0	845	LAZURITA		LAZURITA 	1	116	0
+626	Nombre del mineral	7417	0	846	LEPIDOLITA		LEPIDOLITA 	1	117	0
+626	Nombre del mineral	7418	0	847	LEUCITA		LEUCITA 	1	118	0
+626	Nombre del mineral	7419	0	848	LINARITA		LINARITA 	1	119	0
+626	Nombre del mineral	7420	0	849	MAGNESITA		MAGNESITA 	1	120	0
+626	Nombre del mineral	7421	0	850	MAGNETITA		MAGNETITA 	1	121	0
+626	Nombre del mineral	7422	0	851	MANGANITA		MANGANITA 	1	122	0
+626	Nombre del mineral	7423	0	852	MARCASITA		MARCASITA 	1	123	0
+626	Nombre del mineral	7424	0	853	MERCURIO		MERCURIO 	1	124	0
+626	Nombre del mineral	7425	0	854	MICROCLINA		MICROCLINA 	1	125	0
+626	Nombre del mineral	7426	0	855	MILERITA		MILERITA	1	126	0
+626	Nombre del mineral	7427	0	856	MIMETITA		MIMETITA	1	127	0
+626	Nombre del mineral	7428	0	858	MOLIBDENITA		MOLIBDENITA 	1	128	0
+626	Nombre del mineral	7429	0	859	MONACITA		MONACITA 	1	129	0
+626	Nombre del mineral	7430	0	860	MOSCOVITA		MOSCOVITA	1	130	0
+626	Nombre del mineral	7431	0	861	NATROLITA		NATROLITA 	1	131	0
+626	Nombre del mineral	7432	0	862	NEFELINA		NEFELINA 	1	132	0
+626	Nombre del mineral	7433	0	863	NIQUELINA		NIQUELINA 	1	133	0
+626	Nombre del mineral	7435	0	865	OBSIDIANA		OBSIDIANA 	1	135	0
+626	Nombre del mineral	7436	0	866	OKENITA		OKENITA 	1	136	0
+626	Nombre del mineral	7437	0	867	OLIVINO		OLIVINO 	1	137	0
+626	Nombre del mineral	7438	0	868	ÓPALO		ÓPALO	1	138	0
+626	Nombre del mineral	7439	0	869	ORO		ORO 	1	139	0
+626	Nombre del mineral	7440	0	870	OROPIMENTE		OROPIMENTE 	1	140	0
+626	Nombre del mineral	7441	0	871	ORTOSA		ORTOSA 	1	141	0
+626	Nombre del mineral	7442	0	872	PENTLANDITA		PENTLANDITA 	1	142	0
+626	Nombre del mineral	7443	0	873	PIRARGIRITA		PIRARGIRITA 	1	143	0
+626	Nombre del mineral	7444	0	874	PIRITA		PIRITA 	1	144	0
+626	Nombre del mineral	7445	0	875	PIROFILITA		PIROFILITA 	1	145	0
+626	Nombre del mineral	7446	0	876	PIROLUSITA		PIROLUSITA 	1	146	0
+626	Nombre del mineral	7447	0	877	PIROMORFITA		PIROMORFITA 	1	147	0
+626	Nombre del mineral	7448	0	878	PIRROTINA		PIRROTINA 	1	148	0
+626	Nombre del mineral	7449	0	879	ALBITA		ALBITA	1	149	0
+626	Nombre del mineral	7450	0	880	ANORTITA		ANORTITA	1	150	0
+626	Nombre del mineral	7451	0	881	PLATA		PLATA 	1	151	0
+626	Nombre del mineral	7452	0	882	PLATINO		PLATINO 	1	152	0
+626	Nombre del mineral	7453	0	883	PREHNITA		PREHNITA 	1	153	0
+626	Nombre del mineral	7454	0	884	PROUSTITA		PROUSTITA 	1	154	0
+626	Nombre del mineral	7455	0	885	PSILOMELANO		PSILOMELANO	1	155	0
+626	Nombre del mineral	7457	0	887	REJALGAR		REJALGAR 	1	157	0
+626	Nombre del mineral	7458	0	888	RODOCROSITA		RODOCROSITA 	1	158	0
+626	Nombre del mineral	7459	0	889	RODONITA		RODONITA 	1	159	0
+626	Nombre del mineral	7460	0	890	RUTILO		RUTILO 	1	160	0
+626	Nombre del mineral	7461	0	891	SCHEELITA		SCHEELITA 	1	161	0
+626	Nombre del mineral	7462	0	892	SEPIOLITA		SEPIOLITA 	1	162	0
+626	Nombre del mineral	7463	0	893	SERPENTINA		SERPENTINA 	1	163	0
+626	Nombre del mineral	7464	0	894	SIDERITA		SIDERITA 	1	164	0
+626	Nombre del mineral	7465	0	895	SILLIMANITA		SILLIMANITA 	1	165	0
+626	Nombre del mineral	7466	0	896	SILVINA		SILVINA 	1	166	0
+626	Nombre del mineral	7467	0	897	SKUTTERUDITA		SKUTTERUDITA 	1	167	0
+626	Nombre del mineral	7468	0	898	SMITHSONITA		SMITHSONITA 	1	168	0
+626	Nombre del mineral	7469	0	899	SODALITA		SODALITA 	1	169	0
+626	Nombre del mineral	7470	0	900	TALCO		TALCO 	1	170	0
+626	Nombre del mineral	7471	0	901	TANTALITA		TANTALITA 	1	171	0
+626	Nombre del mineral	7472	0	902	TENNANTITA		TENNANTITA 	1	172	0
+626	Nombre del mineral	7473	0	903	TETRAEDRITA		TETRAEDRITA 	1	173	0
+626	Nombre del mineral	7474	0	904	THENARDITA		THENARDITA 	1	174	0
+626	Nombre del mineral	7475	0	905	TOPACIO		TOPACIO 	1	175	0
+626	Nombre del mineral	7476	0	906	TORBERNITA		TORBERNITA 	1	176	0
+626	Nombre del mineral	7477	0	907	TREMOLITA		TREMOLITA 	1	177	0
+626	Nombre del mineral	7478	0	908	TRONA		TRONA 	1	178	0
+626	Nombre del mineral	7479	0	909	TURMALINA		TURMALINA 	1	179	0
+626	Nombre del mineral	7480	0	910	CHORLO		CHORLO	1	180	0
+626	Nombre del mineral	7481	0	911	ELBAITA		ELBAITA	1	181	0
+626	Nombre del mineral	7482	0	912	RUBELITA		RUBELITA	1	182	0
+626	Nombre del mineral	7483	0	913	TURQUESA		TURQUESA 	1	183	0
+626	Nombre del mineral	7484	0	914	ULEXITA		ULEXITA 	1	184	0
+626	Nombre del mineral	7485	0	915	URANINITA		URANINITA 	1	185	0
+626	Nombre del mineral	7486	0	916	VANADINITA		VANADINITA 	1	186	0
+626	Nombre del mineral	7487	0	918	VIVIANITA		VIVIANITA 	1	187	0
+626	Nombre del mineral	7488	0	919	WOLFRAMITA		WOLFRAMITA	1	188	0
+626	Nombre del mineral	7489	0	920	VOLTAITA		VOLTAITA 	1	189	0
+626	Nombre del mineral	7490	0	921	WAVELLITA		WAVELLITA	1	190	0
+626	Nombre del mineral	7491	0	922	WERNERITA		WERNERITA 	1	191	0
+626	Nombre del mineral	7492	0	923	WOLLASTONITA		WOLLASTONITA 	1	192	0
+626	Nombre del mineral	7493	0	924	WULFENITA		WULFENITA 	1	193	0
+626	Nombre del mineral	7494	0	925	XILÓPALO		XILÓPALO	1	194	0
+626	Nombre del mineral	7495	0	926	YESO		YESO 	1	195	0
+626	Nombre del mineral	7496	0	927	ZOISITA		ZOISITA 	1	196	0
+626	Nombre del mineral	8376	0	1600	ADAMITA		ADAMITA 	1	197	0
+626	Nombre del mineral	8377	0	1601	LIMONITA		LIMONITA 	1	198	0
+626	Nombre del mineral	8378	0	1602	AESCHYNITA		AESCHYNITA 	1	199	0
+626	Nombre del mineral	8379	0	1603	ALUNÓGENO		ALUNÓGENO 	1	200	0
+626	Nombre del mineral	9100	0	1781	VARISCITA		VARISCITA 	1	201	0
+626	Nombre del mineral	9111	0	1782	BAVENITA		BAVENITA 	1	202	0
+626	Nombre del mineral	9113	0	1784	VONSENITA		VONSENITA 	1	204	0
+626	Nombre del mineral	9114	0	1785	LÖLLINGITA		LÖLLINGITA 	1	205	0
+626	Nombre del mineral	9135	0	1788	GERMANIO		GERMANIO 	1	208	0
+626	Nombre del mineral	9136	0	1789	STOLZITA		STOLZITA 	1	209	0
+626	Nombre del mineral	9155	0	1801	VILLAMANINITA		VILLAMANINITA 	1	210	0
+627	Color	6955	0	627	Azul		Azul 	1	1	0
+627	Color	6956	0	624	Naranja		Naranja 	1	2	0
+627	Color	6957	0	626	Verde		Verde 	1	3	0
+627	Color	6958	0	659	Negro		Negro 	1	4	0
+627	Color	6959	0	660	Gris		Gris 	1	5	0
+627	Color	6960	0	661	Blanco		Blanco 	1	6	0
+627	Color	6961	0	662	Amarillo		Amarillo 	1	7	0
+627	Color	6962	0	663	Pardo		Pardo 	1	8	0
+627	Color	6964	0	665	Rojo		Rojo 	1	9	0
+627	Color	6965	0	666	Rosa		Rosa 	1	10	0
+627	Color	6970	0	671	Incoloro		Incoloro 	1	11	0
+627	Color	6981	0	682	Castaño		Castaño 	1	12	0
+627	Color	8926	0	1761	Blanco		Blanco 	1	13	0
+628	Brillo	6906	0	608	Vitreo		Vitreo 	1	1	0
+628	Brillo	6905	0	607	Sub-adamantino		Sub-adamantino 	1	2	0
+628	Brillo	6904	0	606	Adamantino		Adamantino 	1	3	0
+628	Brillo	6907	0	609	Sub-vitreo		Sub-vitreo 	1	4	0
+628	Brillo	6908	0	610	resinoso		resinoso 	1	5	0
+628	Brillo	6909	0	611	Ceroso		Ceroso 	1	6	0
+628	Brillo	6910	0	612	Graso		Graso 	1	7	0
+628	Brillo	6911	0	613	Sedoso		Sedoso 	1	8	0
+628	Brillo	6912	0	614	Perlado		Perlado 	1	9	0
+628	Brillo	6913	0	615	Metalico		Metalico 	1	10	0
+628	Brillo	6914	0	616	Sub-metalico		Sub-metalico 	1	11	0
+628	Brillo	6915	0	621	Sin brillo		Sin brillo 	1	12	0
+628	Brillo	6916	0	617	Terroso		Terroso 	1	13	0
+628	Brillo	6977	0	678	Resplandeciente		Resplandeciente 	1	14	0
+628	Brillo	6979	0	680	Grasiento		Grasiento 	1	15	0
+628	Brillo	6982	0	683	Reluciente		Reluciente 	1	16	0
+628	Brillo	6986	0	687	Arcilloso		Arcilloso 	1	17	0
+628	Brillo	6989	0	690	Mate		Mate 	1	18	0
+629	Transparencia	6917	0	618	Transparente		Transparente 	1	1	0
+629	Transparencia	6918	0	619	Translucido		Translucido 	1	2	0
+629	Transparencia	6919	0	620	Opaco		Opaco 	1	3	0
+629	Transparencia	6980	0	681	Subtransparente		Subtransparente 	1	4	0
+629	Transparencia	6984	0	685	Subtranslucido		Subtranslucido 	1	5	0
+630	Raya	6920	0	622	Raya Blanca		Raya Blanca	1	1	0
+630	Raya	6921	0	623	Raya Amarilla		Raya Amarilla	1	2	0
+630	Raya	6922	0	625	Raya Parda		Raya Parda	1	3	0
+630	Raya	6924	0	628	Raya Roja		Raya Roja	1	4	0
+630	Raya	6927	0	630	Raya Negra		Raya Negra	1	5	0
+630	Raya	6928	0	631	Raya Gris		Raya Gris	1	6	0
+630	Raya	6966	0	667	Raya Incolora		Raya Incolora	1	7	0
+630	Raya	6985	0	686	Raya Castaña		Raya Castaña	1	8	0
+630	Raya	8125	0	1552	Raya Azul		Raya Azul 	1	9	0
+630	Raya	8126	0	1553	Raya verde		Raya verde 	1	10	0
+630	Raya	8127	0	1554	Raya naranja		Raya naranja 	1	11	0
+631	Sistema cristalino	6929	0	633	Cúbico		Cúbico	1	1	0
+631	Sistema cristalino	6930	0	634	Ortorrombico		Ortorrombico 	1	2	0
+631	Sistema cristalino	6931	0	635	Hexagonal		Hexagonal 	1	3	0
+631	Sistema cristalino	6932	0	636	Trigonal		Trigonal 	1	4	0
+631	Sistema cristalino	6933	0	637	Tetragonal		Tetragonal 	1	5	0
+631	Sistema cristalino	6934	0	638	Monoclinico		Monoclinico 	1	6	0
+631	Sistema cristalino	6935	0	639	Triclinico		Triclinico 	1	7	0
+631	Sistema cristalino	6936	0	640	Amorfo		Amorfo 	1	8	0
+631	Sistema cristalino	8375	0	1599	Rómbico		Rómbico 	1	9	0
+632	Hábito	6937	0	641	Fibroso		Fibroso 	1	1	0
+632	Hábito	6938	0	642	Acicular		Acicular 	1	2	0
+632	Hábito	6939	0	643	Tabular		Tabular 	1	3	0
+632	Hábito	6940	0	644	Hojoso		Hojoso 	1	4	0
+632	Hábito	6941	0	645	Prismatico		Prismatico 	1	5	0
+632	Hábito	6942	0	646	Coraloide		Coraloide 	1	6	0
+632	Hábito	6943	0	647	Arborescente		Arborescente 	1	7	0
+632	Hábito	6944	0	648	Dendritico		Dendritico 	1	8	0
+632	Hábito	6945	0	649	Reticulado		Reticulado 	1	9	0
+632	Hábito	6946	0	650	Foliado		Foliado 	1	10	0
+632	Hábito	6947	0	651	Geoda		Geoda 	1	11	0
+632	Hábito	6948	0	652	Drusa		Drusa 	1	12	0
+632	Hábito	6949	0	653	Radiado		Radiado 	1	13	0
+632	Hábito	6950	0	654	Masivo		Masivo 	1	14	0
+632	Hábito	6951	0	655	Globular		Globular 	1	15	0
+632	Hábito	6952	0	656	Botroidal		Botroidal 	1	16	0
+632	Hábito	6953	0	657	Bandeado		Bandeado 	1	17	0
+632	Hábito	6954	0	658	Rosa		Rosa 	1	18	0
+632	Hábito	6963	0	664	Terroso		Terroso 	1	19	0
+632	Hábito	6967	0	668	Reniforme		Reniforme 	1	20	0
+632	Hábito	6968	0	669	Columnar		Columnar 	1	21	0
+632	Hábito	6969	0	670	Estalactítico		Estalactítico 	1	22	0
+632	Hábito	6971	0	672	Macizo		Macizo 	1	23	0
+632	Hábito	6972	0	673	Granular		Granular 	1	24	0
+632	Hábito	6973	0	674	Escamoso		Escamoso 	1	25	0
+632	Hábito	6974	0	675	Cristalizado		Cristalizado 	1	26	0
+632	Hábito	6975	0	676	Maclado		Maclado 	1	27	0
+632	Hábito	6976	0	677	Criptocristalino		Criptocristalino 	1	28	0
+632	Hábito	6978	0	679	Compacto		Compacto 	1	29	0
+632	Hábito	6983	0	684	Pepitas		Pepitas 	1	30	0
+632	Hábito	6987	0	688	Laminar		Laminar 	1	31	0
+632	Hábito	6988	0	689	Oseo		Oseo 	1	32	0
+632	Hábito	6990	0	691	Esferolitico		Esferolitico 	1	33	0
+632	Hábito	6991	0	692	Capilar		Capilar 	1	34	0
+632	Hábito	6992	0	693	Mamilar		Mamilar 	1	35	0
+632	Hábito	6993	0	694	Amorfo		Amorfo 	1	36	0
+633	Colección	7002	0	697	COLECCIÓN ELDUAYEN		EL COLECCIÓN ELDUAYEN	1	1	0
+633	Colección	7008	0	698	EL Museo Don Felipe de Borbon y Grecia		EL Museo Don Felipe de Borbon y Grecia	1	2	0
+633	Colección	7038	0	699	COLECCIÓN MANUEL DE TORRES		EL COLECCIÓN MANUEL DE TORRES	1	3	0
+634	Indice	8150	7652	1551	Documentación		Documentación 	1	1	0
+634	Indice	8124	7652	702	Jornadas		Jornadas 	1	2	0
+634	Indice	7655	7652	700	Museo		Museo 	1	3	0
+634	Indice	8122	7652	719	Monumento		Monumento	1	4	0
+634	Indice	8153	7652	1570	Seguridad		Seguridad 	1	5	0
+634	Indice	8157	7652	1572	Musealización Interior		Musealización Interior 	1	6	0
+634	Indice	8158	7652	1571	Musealización Exterior		Musealización Exterior 	1	7	0
+636	Menu Bustarviejo	8171	0	1569	INVESTIGACIÓN Y RELACIONES UNIVERSITARIAS		INVESTIGACIÓN Y RELACIONES UNIVERSITARIAS 	1	4	6
+638	SOSTENIBILIDAD	7231	0	700	Museo		Museo 	1	1	0
+638	SOSTENIBILIDAD	7232	0	701	Oficina de turismo		Oficina de turismo 	1	2	0
+638	SOSTENIBILIDAD	7233	0	702	Jornadas		Jornadas 	1	3	0
+638	SOSTENIBILIDAD	7234	0	703	Centro de interpretación		Centro de interpretación 	1	4	0
+638	SOSTENIBILIDAD	7235	0	704	Albergue		Albergue 	1	5	0
+638	SOSTENIBILIDAD	7236	0	705	Accesos		Accesos 	1	6	0
+638	SOSTENIBILIDAD	7237	0	706	Galerias		Galerias 	1	7	0
+638	SOSTENIBILIDAD	7238	0	707	Visitas guiadas		Visitas guiadas 	1	8	0
+638	SOSTENIBILIDAD	7239	0	708	Divulgación		Divulgación	1	9	0
+638	SOSTENIBILIDAD	7240	0	709	Colecciones		Colecciones 	1	10	0
+638	SOSTENIBILIDAD	7285	0	719	Monumento		Monumento 	1	11	0
+638	SOSTENIBILIDAD	7405	0	836	Grupo de Accion Local		Grupo de Accion Local 	1	12	0
+638	SOSTENIBILIDAD	8120	0	1551	Documentación		Catalogación 	1	13	0
+638	SOSTENIBILIDAD	8151	0	1551	Documentación		Documentación 	1	14	0
+638	SOSTENIBILIDAD	8152	0	1570	Seguridad		Seguridad 	1	15	0
+638	SOSTENIBILIDAD	8154	0	1571	Musealización Exterior		Musealización exterior 	1	16	0
+638	SOSTENIBILIDAD	8155	0	1572	Musealización Interior		Musealización Interior 	1	17	0
+640	Población	7497	0	928	Andalucía		Andalucía 	1	1	8
+640	Población	7500	0	931	Aragón		Aragón 	1	2	3
+640	Población	7501	0	932	Asturias		Asturias 	1	3	19
+640	Población	7502	0	933	Illes Baleares		Illes Baleares 	1	4	5
+640	Población	7503	0	934	Canarias		Canarias 	1	5	2
+640	Población	7504	0	935	Cantabria		Cantabria 	1	6	6
+640	Población	7505	0	936	Castilla - La Mancha		Castilla - La Mancha 	1	7	5
+640	Población	7506	0	937	Castilla y León		Castilla y León 	1	8	9
+640	Población	7507	0	938	Cataluña		Cataluña 	1	9	4
+640	Población	7508	0	939	Comunidad Valenciana		Comunidad Valenciana 	1	10	3
+640	Población	7509	0	940	Extremadura		Extremadura 	1	11	2
+640	Población	7510	0	941	Galicia		Galicia 	1	12	4
+640	Población	7511	0	942	La Rioja		La Rioja 	1	13	7
+640	Población	7512	0	943	Comunidad de Madrid		Comunidad de Madrid 	1	14	28
+640	Población	7513	0	944	Región de Murcia		Región de Murcia 	1	15	11
+640	Población	7514	0	945	Navarra		Navarra 	1	16	7
+640	Población	7515	0	946	País Vasco		País Vasco 	1	17	3
+640	Población	7516	0	947	Melilla		Melilla 	1	18	0
+640	Población	7517	0	948	Ceuta		Ceuta 	1	19	0
+640	Población	7521	7497	952	Sevilla		Sevilla 	1	1	6
+640	Población	7520	7497	951	Málaga		Málaga 	1	2	10
+640	Población	7519	7497	950	Cádiz		Cádiz 	1	3	1
+640	Población	7518	7497	949	Almería	Sierra del Aguilón	Almería	1	4	15
+640	Población	7522	7497	953	Cordoba		Cordoba 	1	5	14
+640	Población	7525	7497	956	Jaén		Jaén 	1	6	4
+640	Población	7523	7497	954	Granada		Granada 	1	7	11
+640	Población	7524	7497	955	Huelva		Huelva 	1	8	7
+640	Población	7528	7500	959	Zaragoza		Zaragoza 	1	1	6
+640	Población	7527	7500	958	Teruel		Teruel 	1	2	6
+640	Población	7526	7500	957	Huesca		Huesca 	1	3	5
+640	Población	7672	7501	1124	Aller	Aller	Aller	1	1	0
+640	Población	7673	7501	1155	Berbes	Berbes	Berbes	1	2	0
+640	Población	7674	7501	1161	Boal	Boal	Boal	1	3	0
+640	Población	7675	7501	1173	Cabo de Peñas	Cabo de Peñas	Cabo de Peñas	1	4	0
+640	Población	7676	7501	1175	Cabrales	Cabrales	Cabrales	1	5	0
+640	Población	7677	7501	1190	Carreña de Cabrales	Carreña de Cabrales	Carreña de Cabrales	1	6	0
+640	Población	7678	7501	1195	Castropol	Castropol	Castropol	1	7	0
+640	Población	7679	7501	1271	Infesto	Infesto	Infesto	1	8	0
+640	Población	7680	7501	1272	Infiesto	Infiesto	Infiesto	1	9	0
+640	Población	7681	7501	1281	La Collada	La Collada	La Collada	1	10	0
+640	Población	7682	7501	1310	Luarca	Luarca	Luarca	1	11	0
+640	Población	7683	7501	1320	Meredo	Meredo	Meredo	1	12	0
+640	Población	7684	7501	1322	Mieres	Mieres	Mieres	1	13	0
+640	Población	7685	7501	1371	Peñamellera	Peñamellera	Peñamellera	1	14	0
+640	Población	7686	7501	1378	Pola de Lena	Pola de Lena	Pola de Lena	1	15	0
+640	Población	7687	7501	1393	Ribadesella	Ribadesella	Ribadesella	1	16	0
+640	Población	7688	7501	1406	Salave	Salave	Salave	1	17	0
+640	Población	7689	7501	1446	Tapia	Tapia	Tapia	1	18	0
+640	Población	7690	7501	1447	Tarna	Tarna	Tarna	1	19	0
+640	Población	7691	7502	1138	Arta	Arta	Arta	1	1	0
+640	Población	7692	7502	1140	Aubarca (MENORCA)	Aubarca (MENORCA)	Aubarca (MENORCA)	1	2	0
+640	Población	7693	7502	1166	Burguillos del Cerro	Burguillos del Cerro	Burguillos del Cerro	1	3	0
+640	Población	7694	7502	1284	La Haba	La Haba	La Haba	1	4	0
+640	Población	7695	7502	1441	Soller	Soller	Soller	1	5	0
+640	Población	7606	7503	1060	Santa C. de Tenerife		Santa C. de Tenerife 	1	1	4
+640	Población	7605	7503	1059	Las Palmas		Las Palmas 	1	2	1
+640	Población	7696	7504	1123	Aliva	Aliva	Aliva	1	1	0
+640	Población	7697	7504	1136	Arnuero	Arnuero	Arnuero	1	2	0
+640	Población	7698	7504	1170	Cabezón de la Sal	Cabezón de la Sal	Cabezón de la Sal	1	3	0
+640	Población	7699	7504	1214	Comillas	Comillas	Comillas	1	4	0
+640	Población	7700	7504	1390	Reinosa	Reinosa	Reinosa	1	5	0
+640	Población	7701	7504	1392	Reocín	Reocín	Reocín	1	6	0
+640	Población	7607	7505	1061	Toledo		Toledo 	1	1	7
+640	Población	7608	7505	1062	Guadalajara		Guadalajara 	1	2	10
+640	Población	7609	7505	1063	Cuenca 		Cuenca  	1	3	2
+640	Población	7610	7505	1064	Ciudad Real		Ciudad Real 	1	4	14
+640	Población	7611	7505	1065	Albacete		Albacete 	1	5	3
+640	Población	7620	7506	1074	Zamora		Zamora 	1	1	8
+640	Población	7619	7506	1073	Valladolid		Valladolid 	1	2	0
+640	Población	7618	7506	1072	Soria 		Soria  	1	3	0
+640	Población	7614	7506	1068	Segovia		Segovia 	1	4	4
+640	Población	7613	7506	1067	Burgos		Burgos 	1	5	8
+640	Población	7612	7506	1066	Ávila		Ávila 	1	6	2
+640	Población	7615	7506	1069	León 		León  	1	7	6
+640	Población	7616	7506	1070	Palencia		Palencia 	1	8	3
+640	Población	7617	7506	1071	Salamanca		Salamanca 	1	9	14
+640	Población	7621	7507	1075	Tarragona		Tarragona 	1	1	5
+640	Población	7622	7507	1076	Lleida 		Lleida  	1	2	4
+640	Población	7623	7507	1077	Girona		Girona 	1	3	15
+640	Población	7624	7507	1078	Barcelona 		Barcelona  	1	4	12
+640	Población	7625	7508	1079	Valencia 		Valencia  	1	1	3
+640	Población	7626	7508	1080	Castellón 		Castellón  	1	2	3
+640	Población	7627	7508	1081	Alicante 		Alicante  	1	3	4
+640	Población	7628	7509	1082	Cáceres		Cáceres 	1	1	18
+640	Población	7629	7509	1083	Badajoz		Badajoz 	1	2	20
+640	Población	7632	7510	1086	A Coruña		A Coruña 	1	1	13
+640	Población	7631	7510	1085	Lugo		Lugo 	1	2	9
+640	Población	7630	7510	1084	Pontevedra		Pontevedra 	1	3	8
+640	Población	7633	7510	1087	Ourense		Ourense 	1	4	10
+640	Población	7702	7511	1118	Alcanadre	Alcanadre	Alcanadre	1	1	0
+640	Población	7703	7511	1122	Alfaro	Alfaro	Alfaro	1	2	0
+640	Población	7704	7511	1130	Ambasaguas	Ambasaguas	Ambasaguas	1	3	0
+640	Población	7705	7511	1237	Ezcaray	Ezcaray	Ezcaray	1	4	0
+640	Población	7706	7511	1269	Igea de Cornago	Igea de Cornago	Igea de Cornago	1	5	0
+640	Población	7707	7511	1340	Navajún	Navajún	Navajún	1	6	0
+640	Población	7708	7511	1381	Pradejón	Pradejón	Pradejón	1	7	0
+640	Población	7709	7512	1117	Alcalá de Henares	Alcalá de Henares	Alcalá de Henares	1	1	0
+640	Población	7710	7512	1134	Aranjuez	Aranjuez	Aranjuez	1	2	0
+640	Población	7711	7512	1167	Bustarviejo	Bustarviejo	Bustarviejo	1	3	0
+640	Población	7712	7512	1202	Cerro de San Pedro	Cerro de San Pedro	Cerro de San Pedro	1	4	0
+640	Población	7713	7512	1211	Ciempozuelos	Ciempozuelos	Ciempozuelos	1	5	0
+640	Población	7714	7512	1212	Colmenar del Arroyo	Colmenar del Arroyo	Colmenar del Arroyo	1	6	0
+640	Población	7715	7512	1213	Colmenar Viejo	Colmenar Viejo	Colmenar Viejo	1	7	0
+640	Población	7716	7512	1222	El Cardoso	El Cardoso	El Cardoso	1	8	0
+640	Población	7717	7512	1223	El Escorial	El Escorial	El Escorial	1	9	0
+640	Población	7718	7512	1265	Horcajo de la Sierra	Horcajo de la Sierra	Horcajo de la Sierra	1	10	0
+640	Población	7719	7512	1266	Horcajuelo	Horcajuelo	Horcajuelo	1	11	0
+640	Población	7720	7512	1268	Hoyo de Manzanares	Hoyo de Manzanares	Hoyo de Manzanares	1	12	0
+640	Población	7721	7512	1278	La Acebeda	La Acebeda	La Acebeda	1	13	0
+640	Población	7722	7512	1279	La Cabrera	La Cabrera	La Cabrera	1	14	0
+640	Población	7723	7512	1324	Miraflores	Miraflores	Miraflores	1	15	0
+640	Población	7724	7512	1331	Montejo de la Sierra	Montejo de la Sierra	Montejo de la Sierra	1	16	0
+640	Población	7725	7512	1364	Paracuellos de Jarama	Paracuellos de Jarama	Paracuellos de Jarama	1	17	0
+640	Población	7726	7512	1365	Paracuellos del Jarama	Paracuellos del Jarama	Paracuellos del Jarama	1	18	0
+640	Población	7727	7512	1367	Paredes de Buitrago	Paredes de Buitrago	Paredes de Buitrago	1	19	0
+640	Población	7728	7512	1382	Prádena	Prádena	Prádena	1	20	0
+640	Población	7729	7512	1385	Puerto de la Cruz Verde	Puerto de la Cruz Verde	Puerto de la Cruz Verde	1	21	0
+640	Población	7730	7512	1424	Serrada de la Fuente	Serrada de la Fuente	Serrada de la Fuente	1	22	0
+640	Población	7731	7512	1433	Sierra de Guadarrama	Sierra de Guadarrama	Sierra de Guadarrama	1	23	0
+640	Población	7732	7512	1443	Somosierra	Somosierra	Somosierra	1	24	0
+640	Población	7733	7512	1456	Torrejón de Ardoz	Torrejón de Ardoz	Torrejón de Ardoz	1	25	0
+640	Población	7734	7512	1457	Torrelaguna	Torrelaguna	Torrelaguna	1	26	0
+640	Población	7735	7512	1472	Vallecas	Vallecas	Vallecas	1	27	0
+640	Población	7736	7512	1497	Zarzalejo	Zarzalejo	Zarzalejo	1	28	0
+640	Población	7737	7513	1183	Caravaca	Caravaca	Caravaca	1	1	0
+640	Población	7738	7513	1191	Cartagena	Cartagena	Cartagena	1	2	0
+640	Población	7739	7513	1198	Cehegín	Cehegín	Cehegín	1	3	0
+640	Población	7740	7513	1204	Cerro Minado	Cerro Minado	Cerro Minado	1	4	0
+640	Población	7741	7513	1241	Fortuna	Fortuna	Fortuna	1	5	0
+640	Población	7742	7513	1247	Garbanzal	Garbanzal	Garbanzal	1	6	0
+640	Población	7743	7513	1276	Jumilla	Jumilla	Jumilla	1	7	0
+640	Población	7744	7513	1287	La Unión	La Unión	La Unión	1	8	0
+640	Población	7745	7513	1301	Lomo de Bas	Lomo de Bas	Lomo de Bas	1	9	0
+640	Población	7746	7513	1302	Lorca	Lorca	Lorca	1	10	0
+640	Población	7747	7513	1319	Mazarrón	Mazarrón	Mazarrón	1	11	0
+640	Población	7748	7514	1135	Ardaiz	Ardaiz	Ardaiz	1	1	0
+640	Población	7749	7514	1206	Changoa	Changoa	Changoa	1	2	0
+640	Población	7750	7514	1229	El Perdón	El Perdón	El Perdón	1	3	0
+640	Población	7751	7514	1236	Eugui	Eugui	Eugui	1	4	0
+640	Población	7752	7514	1250	Garralda	Garralda	Garralda	1	5	0
+640	Población	7753	7514	1336	Montuosa Baja	Montuosa Baja	Montuosa Baja	1	6	0
+640	Población	7754	7514	1353	Orbaiceta	Orbaiceta	Orbaiceta	1	7	0
+640	Población	7635	7515	1089	Guizpuzcoa 		Guizpuzcoa  	1	1	7
+640	Población	7637	7515	1090	Alava		Alava 	1	2	1
+640	Población	7638	7515	1088	Vizcaya		Vizcaya 	1	3	4
+640	Población	7755	7518	1113	Adra	Adra	Adra	1	1	0
+640	Población	7756	7518	1148	Bayarque	Bayarque	Bayarque	1	2	0
+640	Población	7757	7518	1172	Cabo de Gata	Cabo de Gata	Cabo de Gata	1	3	0
+640	Población	7758	7518	1226	El Hoyazo	El Hoyazo	El Hoyazo	1	4	0
+640	Población	7759	7518	1251	Garrucha	Garrucha	Garrucha	1	5	0
+640	Población	7760	7518	1262	Herrerías	Herrerías	Herrerías	1	6	0
+640	Población	7761	7518	1313	Macael	Macael	Macael	1	7	0
+640	Población	7762	7518	1332	Montenegró	Montenegró	Montenegró	1	8	0
+640	Población	7763	7518	1401	Rodalquilar	Rodalquilar	Rodalquilar	1	9	0
+640	Población	7764	7518	1428	Sierra Almagrera	Sierra Almagrera	Sierra Almagrera	1	10	0
+640	Población	7765	7518	1429	Sierra Cabrera	Sierra Cabrera	Sierra Cabrera	1	11	0
+640	Población	7766	7518	1435	Sierra de los Filabres	Sierra de los Filabres	Sierra de los Filabres	1	12	0
+640	Población	7767	7518	1438	Sierra Gador	Sierra Gador	Sierra Gador	1	13	0
+640	Población	7768	7518	1444	Somotín	Somotín	Somotín	1	14	0
+640	Población	7769	7518	1475	Vera	Vera	Vera	1	15	0
+640	Población	7770	7519	1215	Conil	Conil	Conil	1	1	0
+640	Población	7771	7520	1129	Alora	Alora	Alora	1	1	0
+640	Población	7772	7520	1133	Antequera	Antequera	Antequera	1	2	0
+640	Población	7773	7520	1189	Carratraca	Carratraca	Carratraca	1	3	0
+640	Población	7774	7520	1235	Estepona	Estepona	Estepona	1	4	0
+640	Población	7775	7520	1316	Marbella	Marbella	Marbella	1	5	0
+640	Población	7776	7520	1317	Maro	Maro	Maro	1	6	0
+640	Población	7777	7520	1346	Ojen	Ojen	Ojen	1	7	0
+640	Población	7778	7520	1347	Ojén	Ojén	Ojén	1	8	0
+640	Población	7779	7520	1425	Serranía de Ronda	Serranía de Ronda	Serranía de Ronda	1	9	0
+640	Población	7780	7520	1490	Viñuela	Viñuela	Viñuela	1	10	0
+640	Población	7781	7521	1141	Aznalcollar	Aznalcollar	Aznalcollar	1	1	0
+640	Población	7782	7521	1193	Castillo de los Guardas	Castillo de los Guardas	Castillo de los Guardas	1	2	0
+640	Población	7783	7521	1228	El Pedroso	El Pedroso	El Pedroso	1	3	0
+640	Población	7784	7521	1255	Guadalcanal	Guadalcanal	Guadalcanal	1	4	0
+640	Población	7785	7521	1337	Morón	Morón	Morón	1	5	0
+640	Población	7786	7521	1370	Peñaflor	Peñaflor	Peñaflor	1	6	0
+640	Población	7787	7522	1186	Cardeña	Cardeña	Cardeña	1	1	0
+640	Población	7788	7522	1216	Conquista	Conquista	Conquista	1	2	0
+640	Población	7789	7522	1244	Fuenteovejuna	Fuenteovejuna	Fuenteovejuna	1	3	0
+640	Población	7790	7522	1264	Hinojosa del Duque	Hinojosa del Duque	Hinojosa del Duque	1	4	0
+640	Población	7791	7522	1267	Hornachuelos	Hornachuelos	Hornachuelos	1	5	0
+640	Población	7792	7522	1282	La Granjuela	La Granjuela	La Granjuela	1	6	0
+640	Población	7793	7522	1304	Los Blázquez	Los Blázquez	Los Blázquez	1	7	0
+640	Población	7794	7522	1419	Santa Eufemia	Santa Eufemia	Santa Eufemia	1	8	0
+640	Población	7795	7522	1427	Sierra Albarrana	Sierra Albarrana	Sierra Albarrana	1	9	0
+640	Población	7796	7522	1431	Sierra de Albarrana	Sierra de Albarrana	Sierra de Albarrana	1	10	0
+640	Población	7797	7522	1436	Sierra de los Santos	Sierra de los Santos	Sierra de los Santos	1	11	0
+640	Población	7798	7522	1466	Vácar	Vácar	Vácar	1	12	0
+640	Población	7799	7522	1474	Venta de Azuel	Venta de Azuel	Venta de Azuel	1	13	0
+640	Población	7800	7522	1481	Villanueva de Córdoba	Villanueva de Córdoba	Villanueva de Córdoba	1	14	0
+640	Población	9017	7523	1773	Albuñuelas		Albuñuelas 	1	1	0
+640	Población	7801	7523	1146	Barranco de San Juan	Barranco de San Juan	Barranco de San Juan	1	2	0
+640	Población	7802	7523	1149	Baza	Baza	Baza	1	3	0
+640	Población	7803	7523	1257	Guadix	Guadix	Guadix	1	4	0
+640	Población	7804	7523	1274	Itrabo	Itrabo	Itrabo	1	5	0
+640	Población	7805	7523	1291	Las Alpujarras	Las Alpujarras	Las Alpujarras	1	6	0
+640	Población	7806	7523	1327	Molvizar	Molvizar	Molvizar	1	7	0
+640	Población	7807	7523	1338	Motril	Motril	Motril	1	8	0
+640	Población	7808	7523	1359	Padul	Padul	Padul	1	9	0
+640	Población	7809	7523	1386	Quéntar	Quéntar	Quéntar	1	10	0
+640	Población	7810	7523	1395	Rio Darro	Rio Darro	Rio Darro	1	11	0
+640	Población	7811	7524	1127	Almonaster	Almonaster	Almonaster	1	1	0
+640	Población	7812	7524	1177	Cala	Cala	Cala	1	2	0
+640	Población	7813	7524	1254	Granada de Riotinto	Granada de Riotinto	Granada de Riotinto	1	3	0
+640	Población	7814	7524	1399	Riotinto	Riotinto	Riotinto	1	4	0
+640	Población	7815	7524	1451	Tharsis	Tharsis	Tharsis	1	5	0
+640	Población	7816	7524	1473	Valverde del Camino	Valverde del Camino	Valverde del Camino	1	6	0
+640	Población	7817	7524	1494	Zalamea la Real	Zalamea la Real	Zalamea la Real	1	7	0
+640	Población	7818	7525	1132	Andújar	Andújar	Andújar	1	1	0
+640	Población	7819	7525	1280	La Carolina	La Carolina	La Carolina	1	2	0
+640	Población	7820	7525	1296	Linares	Linares	Linares	1	3	0
+640	Población	7821	7525	1437	Sierra de Segura	Sierra de Segura	Sierra de Segura	1	4	0
+640	Población	7822	7526	1159	Bisarri	Bisarri	Bisarri	1	1	0
+640	Población	7823	7526	1252	Gistain	Gistain	Gistain	1	2	0
+640	Población	7824	7526	1285	La Maladeta	La Maladeta	La Maladeta	1	3	0
+640	Población	7825	7526	1407	Sallent	Sallent	Sallent	1	4	0
+640	Población	7826	7526	1451	Tharsis	Tharsis	Tharsis	1	5	0
+640	Población	7827	7527	1119	Alcañiz	Alcañiz	Alcañiz	1	1	0
+640	Población	7828	7527	1181	Camañas	Camañas	Camañas	1	2	0
+640	Población	7829	7527	1295	Libros	Libros	Libros	1	3	0
+640	Población	7830	7527	1348	Ojos Negros	Ojos Negros	Ojos Negros	1	4	0
+640	Población	7831	7527	1397	Riodeva	Riodeva	Riodeva	1	5	0
+640	Población	7832	7527	1430	Sierra de Albarracín	Sierra de Albarracín	Sierra de Albarracín	1	6	0
+640	Población	7833	7528	1139	Ateca	Ateca	Ateca	1	1	0
+640	Población	7834	7528	1158	Biel	Biel	Biel	1	2	0
+640	Población	7835	7528	1178	Calatayud	Calatayud	Calatayud	1	3	0
+640	Población	7836	7528	1391	Remolinos	Remolinos	Remolinos	1	4	0
+640	Población	7837	7528	1455	Tobed	Tobed	Tobed	1	5	0
+640	Población	7838	7528	1478	Villafeliche	Villafeliche	Villafeliche	1	6	0
+640	Población	7839	7605	1156	Betancuria (FUERTEVENTURA)	Betancuria (FUERTEVENTURA)	Betancuria (FUERTEVENTURA)	1	1	0
+640	Población	7840	7606	1305	Los Chupaderos	Los Chupaderos	Los Chupaderos	1	1	0
+640	Población	7841	7606	1448	Teide	Teide	Teide	1	2	0
+640	Población	7842	7606	1450	Tenerife	Tenerife	Tenerife	1	3	0
+640	Población	7843	7606	1454	Tinguaro	Tinguaro	Tinguaro	1	4	0
+640	Población	7844	7607	1234	Esquivias	Esquivias	Esquivias	1	1	0
+640	Población	7845	7607	1256	Guadamur	Guadamur	Guadamur	1	2	0
+640	Población	7846	7607	1293	Layos	Layos	Layos	1	3	0
+640	Población	7847	7607	1329	Montalbán	Montalbán	Montalbán	1	4	0
+640	Población	7848	7607	1343	Navas de Ricomalillo	Navas de Ricomalillo	Navas de Ricomalillo	1	5	0
+640	Población	7849	7607	1412	San Pablo de los Montes	San Pablo de los Montes	San Pablo de los Montes	1	6	0
+640	Población	7850	7607	1485	Villarrubia de Santiago	Villarrubia de Santiago	Villarrubia de Santiago	1	7	0
+640	Población	7851	7608	1120	Alcorlo	Alcorlo	Alcorlo	1	1	0
+640	Población	7852	7608	1222	El Cardoso	El Cardoso	El Cardoso	1	2	0
+640	Población	7853	7608	1246	Gajanejos	Gajanejos	Gajanejos	1	3	0
+640	Población	7854	7608	1263	Hiendelaencina	Hiendelaencina	Hiendelaencina	1	4	0
+640	Población	7855	7608	1270	Imón	Imón	Imón	1	5	0
+640	Población	7856	7608	1326	Molina de Aragón	Molina de Aragón	Molina de Aragón	1	6	0
+640	Población	7857	7608	1342	Navas de Jadraque	Navas de Jadraque	Navas de Jadraque	1	7	0
+640	Población	7858	7608	1366	Pardos	Pardos	Pardos	1	8	0
+640	Población	7859	7608	1426	Setiles	Setiles	Setiles	1	9	0
+640	Población	7860	7608	1460	Tortuera	Tortuera	Tortuera	1	10	0
+640	Población	7861	7609	1157	Beteta	Beteta	Beteta	1	1	0
+640	Población	7862	7609	1323	Minglanilla	Minglanilla	Minglanilla	1	2	0
+640	Población	7863	7610	1121	Alcudia	Alcudia	Alcudia	1	1	0
+640	Población	7864	7610	1125	Almadén	Almadén	Almadén	1	2	0
+640	Población	7865	7610	1126	Almodóvar del Campo	Almodóvar del Campo	Almodóvar del Campo	1	3	0
+640	Población	7866	7610	1128	Almuradiel	Almuradiel	Almuradiel	1	4	0
+640	Población	7867	7610	1168	Cabeza del Palo	Cabeza del Palo	Cabeza del Palo	1	5	0
+640	Población	7868	7610	1169	Cabezo de Segura	Cabezo de Segura	Cabezo de Segura	1	6	0
+640	Población	7869	7610	1209	Chillón	Chillón	Chillón	1	7	0
+640	Población	7870	7610	1224	El Horacajo	El Horacajo	El Horacajo	1	8	0
+640	Población	7871	7610	1225	El Horcajo	El Horcajo	El Horcajo	1	9	0
+640	Población	7872	7610	1288	La Veredilla	La Veredilla	La Veredilla	1	10	0
+640	Población	7873	7610	1341	Navalmedio	Navalmedio	Navalmedio	1	11	0
+640	Población	7874	7610	1387	Quero	Quero	Quero	1	12	0
+640	Población	7875	7610	1418	Santa Cruz de Mudela	Santa Cruz de Mudela	Santa Cruz de Mudela	1	13	0
+640	Población	7876	7610	1486	Villarta de San Juan	Villarta de San Juan	Villarta de San Juan	1	14	0
+640	Población	7877	7611	1231	Elche de la Sierra	Elche de la Sierra	Elche de la Sierra	1	1	0
+640	Población	7878	7611	1260	Hellín	Hellín	Hellín	1	2	0
+640	Población	7879	7611	1398	Riopar	Riopar	Riopar	1	3	0
+640	Población	7880	7612	1218	Diegoálvaro	Diegoálvaro	Diegoálvaro	1	1	0
+640	Población	7881	7612	1368	Peguerinos	Peguerinos	Peguerinos	1	2	0
+640	Población	7882	7613	1153	Belorado	Belorado	Belorado	1	1	0
+640	Población	7883	7613	1182	Campolara	Campolara	Campolara	1	2	0
+640	Población	7884	7613	1194	Castrillo de la Sierra	Castrillo de la Sierra	Castrillo de la Sierra	1	3	0
+640	Población	7885	7613	1200	Cerezo del Rio Tirón	Cerezo del Rio Tirón	Cerezo del Rio Tirón	1	4	0
+640	Población	7886	7613	1243	Fuentenebro	Fuentenebro	Fuentenebro	1	5	0
+640	Población	7887	7613	1334	Monterrubio	Monterrubio	Monterrubio	1	6	0
+640	Población	7888	7613	1362	Pancorbo	Pancorbo	Pancorbo	1	7	0
+640	Población	7889	7613	1404	Rupelo	Rupelo	Rupelo	1	8	0
+640	Población	7890	7614	1199	Cerezo de Arriba	Cerezo de Arriba	Cerezo de Arriba	1	1	0
+640	Población	7891	7614	1227	El Muyo	El Muyo	El Muyo	1	2	0
+640	Población	7892	7614	1356	Otero de Herreros	Otero de Herreros	Otero de Herreros	1	3	0
+640	Población	7893	7614	1414	San Rafael	San Rafael	San Rafael	1	4	0
+640	Población	7894	7615	1188	Cármenes	Cármenes	Cármenes	1	1	0
+640	Población	7895	7615	1217	Coto Wagner	Coto Wagner	Coto Wagner	1	2	0
+640	Población	7896	7615	1292	Las Médulas	Las Médulas	Las Médulas	1	3	0
+640	Población	7897	7615	1379	Ponferrada	Ponferrada	Ponferrada	1	4	0
+640	Población	7898	7615	1384	Puebla de Lillo	Puebla de Lillo	Puebla de Lillo	1	5	0
+640	Población	7899	7615	1479	Villamanín	Villamanín	Villamanín	1	6	0
+640	Población	7900	7616	1163	Brañosera	Brañosera	Brañosera	1	1	0
+640	Población	7901	7616	1203	Cerro del Cristo del Otero	Cerro del Cristo del Otero	Cerro del Cristo del Otero	1	2	0
+640	Población	7902	7616	1245	Fuentes de Nava	Fuentes de Nava	Fuentes de Nava	1	3	0
+640	Población	7903	7617	1147	Barruecopardo	Barruecopardo	Barruecopardo	1	1	0
+640	Población	7904	7617	1248	Garcirrey	Garcirrey	Garcirrey	1	2	0
+640	Población	7905	7617	1253	Golpejas	Golpejas	Golpejas	1	3	0
+640	Población	7906	7617	1312	Lumbrales	Lumbrales	Lumbrales	1	4	0
+640	Población	7907	7617	1328	Monsagro	Monsagro	Monsagro	1	5	0
+640	Población	8876	7617	1737	Navasfrías		Navasfrías 	1	6	0
+640	Población	7908	7617	1373	Pereña	Pereña	Pereña	1	7	0
+640	Población	7909	7617	1405	Saelices el Chico	Saelices el Chico	Saelices el Chico	1	8	0
+640	Población	7910	7617	1413	San Pedro de Rozados	San Pedro de Rozados	San Pedro de Rozados	1	9	0
+640	Población	7911	7617	1432	Sierra de Béjar	Sierra de Béjar	Sierra de Béjar	1	10	0
+640	Población	7912	7617	1461	Trampal	Trampal	Trampal	1	11	0
+640	Población	7913	7617	1468	Valdemierque	Valdemierque	Valdemierque	1	12	0
+640	Población	7914	7617	1487	Villasbuenas	Villasbuenas	Villasbuenas	1	13	0
+640	Población	7915	7617	1491	Vitigudino	Vitigudino	Vitigudino	1	14	0
+640	Población	7916	7620	1184	Carbajales	Carbajales	Carbajales	1	1	0
+640	Población	7917	7620	1308	Losacio	Losacio	Losacio	1	2	0
+640	Población	7918	7620	1315	Manzanal	Manzanal	Manzanal	1	3	0
+640	Población	7919	7620	1361	Palazuelos de las Cuevas	Palazuelos de las Cuevas	Palazuelos de las Cuevas	1	4	0
+640	Población	7920	7620	1411	San Martín del Pedroso	San Martín del Pedroso	San Martín del Pedroso	1	5	0
+640	Población	7921	7620	1415	San Román	San Román	San Román	1	6	0
+640	Población	7922	7620	1477	Villadeciervos	Villadeciervos	Villadeciervos	1	7	0
+640	Población	7923	7620	1484	Villarín de Campos	Villarín de Campos	Villarín de Campos	1	8	0
+640	Población	7924	7621	1152	Bellmunt	Bellmunt	Bellmunt	1	1	0
+640	Población	7925	7621	1238	Falset	Falset	Falset	1	2	0
+640	Población	7926	7621	1458	Torrellola	Torrellola	Torrellola	1	3	0
+640	Población	7927	7621	1463	Ulldemolins	Ulldemolins	Ulldemolins	1	4	0
+640	Población	7928	7621	1488	Vimbodí	Vimbodí	Vimbodí	1	5	0
+640	Población	7929	7622	1143	Balaguer	Balaguer	Balaguer	1	1	0
+640	Población	7930	7622	1372	Peramea	Peramea	Peramea	1	2	0
+640	Población	7931	7622	1423	Senet	Senet	Senet	1	3	0
+640	Población	7932	7622	1470	Valle de Arán	Valle de Arán	Valle de Arán	1	4	0
+640	Población	7933	7623	1145	Bañolas	Bañolas	Bañolas	1	1	0
+640	Población	7934	7623	1160	Blanes	Blanes	Blanes	1	2	0
+640	Población	7935	7623	1171	Cabo de Creus	Cabo de Creus	Cabo de Creus	1	3	0
+640	Población	7936	7623	1176	Cadaqués	Cadaqués	Cadaqués	1	4	0
+640	Población	7937	7623	1180	Camallera	Camallera	Camallera	1	5	0
+640	Población	7938	7623	1233	Espinavell	Espinavell	Espinavell	1	6	0
+640	Población	7939	7623	1297	Llagostera	Llagostera	Llagostera	1	7	0
+640	Población	7940	7623	1318	Massanet de Cabrenys	Massanet de Cabrenys	Massanet de Cabrenys	1	8	0
+640	Población	7941	7623	1345	Nuria	Nuria	Nuria	1	9	0
+640	Población	7942	7623	1352	Olot	Olot	Olot	1	10	0
+640	Población	7943	7623	1360	Palamós	Palamós	Palamós	1	11	0
+640	Población	7944	7623	1380	Port Lligat	Port Lligat	Port Lligat	1	12	0
+640	Población	7945	7623	1394	Ribes de Freser	Ribes de Freser	Ribes de Freser	1	13	0
+640	Población	7946	7623	1400	Ripoll	Ripoll	Ripoll	1	14	0
+640	Población	7947	7623	1409	San Feliú de Buixalleu	San Feliú de Buixalleu	San Feliú de Buixalleu	1	15	0
+640	Población	7948	7624	1144	Balsareny	Balsareny	Balsareny	1	1	0
+640	Población	7949	7624	1187	Cardona	Cardona	Cardona	1	2	0
+640	Población	7950	7624	1258	Gualba	Gualba	Gualba	1	3	0
+640	Población	7951	7624	1335	Montseny	Montseny	Montseny	1	4	0
+640	Población	7952	7624	1355	Orsavinya	Orsavinya	Orsavinya	1	5	0
+640	Población	7953	7624	1363	Papiol	Papiol	Papiol	1	6	0
+640	Población	7954	7624	1376	Pineda	Pineda	Pineda	1	7	0
+640	Población	7955	7624	1407	Sallent	Sallent	Sallent	1	8	0
+640	Población	7956	7624	1408	San Cugat del Vallès	San Cugat del Vallès	San Cugat del Vallès	1	9	0
+640	Población	7957	7624	1416	Sant Pere Martir	Sant Pere Martir	Sant Pere Martir	1	10	0
+640	Población	7958	7624	1445	Suria	Suria	Suria	1	11	0
+640	Población	7959	7624	1453	Tibidabo	Tibidabo	Tibidabo	1	12	0
+640	Población	7960	7625	1164	Buñol	Buñol	Buñol	1	1	0
+640	Población	7961	7625	1208	Chelva	Chelva	Chelva	1	2	0
+640	Población	7962	7625	1388	Quesa	Quesa	Quesa	1	3	0
+640	Población	7963	7626	1210	Chovar	Chovar	Chovar	1	1	0
+640	Población	7964	7626	1273	Islas Columbretes	Islas Columbretes	Islas Columbretes	1	2	0
+640	Población	7965	7626	1311	Lucena	Lucena	Lucena	1	3	0
+640	Población	7966	7627	1354	Orihuela	Orihuela	Orihuela	1	1	0
+640	Población	7967	7627	1375	Petrel	Petrel	Petrel	1	2	0
+640	Población	7968	7627	1452	Tibi	Tibi	Tibi	1	3	0
+640	Población	7969	7627	1459	Torrevieja	Torrevieja	Torrevieja	1	4	0
+640	Población	7970	7628	1115	Albalá	Albalá	Albalá	1	1	0
+640	Población	7971	7628	1137	Arroyo del Puerco	Arroyo del Puerco	Arroyo del Puerco	1	2	0
+640	Población	7972	7628	1192	Casas de Don Antonio	Casas de Don Antonio	Casas de Don Antonio	1	3	0
+640	Población	7973	7628	1201	Cerro de San Blas	Cerro de San Blas	Cerro de San Blas	1	4	0
+640	Población	7974	7628	1221	El Calerizo	El Calerizo	El Calerizo	1	5	0
+640	Población	7975	7628	1230	El Trasquilón	El Trasquilón	El Trasquilón	1	6	0
+640	Población	7976	7628	1277	La Abundancia	La Abundancia	La Abundancia	1	7	0
+640	Población	7977	7628	1286	La Matilla	La Matilla	La Matilla	1	8	0
+640	Población	7978	7628	1298	Logrosan	Logrosan	Logrosan	1	9	0
+640	Población	7979	7628	1299	Logrosán	Logrosán	Logrosán	1	10	0
+640	Población	7980	7628	1330	Montánchez	Montánchez	Montánchez	1	11	0
+640	Población	7981	7628	1350	Oliva de Plasencia	Oliva de Plasencia	Oliva de Plasencia	1	12	0
+640	Población	7982	7628	1377	Plasenzuela	Plasenzuela	Plasenzuela	1	13	0
+640	Población	7983	7628	1383	Puebla de Alcocer	Puebla de Alcocer	Puebla de Alcocer	1	14	0
+640	Población	7984	7628	1439	Sierra Nevada	Sierra Nevada	Sierra Nevada	1	15	0
+640	Población	7985	7628	1467	Valdeflorez	Valdeflorez	Valdeflorez	1	16	0
+640	Población	7986	7628	1469	Valencia de Alcántara	Valencia de Alcántara	Valencia de Alcántara	1	17	0
+640	Población	7987	7628	1480	Villamiel	Villamiel	Villamiel	1	18	0
+640	Población	7988	7629	1114	Alange	Alange	Alange	1	1	0
+640	Población	7989	7629	1116	Alburquerque	Alburquerque	Alburquerque	1	2	0
+640	Población	7990	7629	1142	Azuaga	Azuaga	Azuaga	1	3	0
+640	Población	7992	7629	1166	Burguillos del Cerro	Burguillos del Cerro	Burguillos del Cerro	1	4	0
+640	Población	7993	7629	1179	Calera de León	Calera de León	Calera de León	1	5	0
+640	Población	7994	7629	1196	Castuera	Castuera	Castuera	1	6	0
+640	Población	7995	7629	1220	El Berrocal	El Berrocal	El Berrocal	1	7	0
+640	Población	7996	7629	1242	Fregenal de la Sierra	Fregenal de la Sierra	Fregenal de la Sierra	1	8	0
+640	Población	7997	7629	1249	Garlitos	Garlitos	Garlitos	1	9	0
+640	Población	7998	7629	1275	Jerez de los Caballeros	Jerez de los Caballeros	Jerez de los Caballeros	1	10	0
+640	Población	7999	7629	1307	Los Santos de Maimona	Los Santos de Maimona	Los Santos de Maimona	1	11	0
+640	Población	8000	7629	1314	Magacela	Magacela	Magacela	1	12	0
+640	Población	8001	7629	1321	Mérida	Mérida	Mérida	1	13	0
+640	Población	8002	7629	1349	Oliva	Oliva	Oliva	1	14	0
+640	Población	8003	7629	1351	Olivenza	Olivenza	Olivenza	1	15	0
+640	Población	8004	7629	1420	Santa Marta	Santa Marta	Santa Marta	1	16	0
+640	Población	8005	7629	1465	Usagre	Usagre	Usagre	1	17	0
+640	Población	8006	7629	1471	Valle de la Serena	Valle de la Serena	Valle de la Serena	1	18	0
+640	Población	8007	7629	1493	Zafra	Zafra	Zafra	1	19	0
+640	Población	8008	7629	1496	Zarza de Alange	Zarza de Alange	Zarza de Alange	1	20	0
+640	Población	8009	7630	1232	Encantada	Encantada	Encantada	1	1	0
+640	Población	8010	7630	1283	La Guardia	La Guardia	La Guardia	1	2	0
+640	Población	8011	7630	1290	Lalín	Lalín	Lalín	1	3	0
+640	Población	8012	7630	1294	Lázaro	Lázaro	Lázaro	1	4	0
+640	Población	8013	7630	1389	Ramallosa	Ramallosa	Ramallosa	1	5	0
+640	Población	8014	7630	1396	Rio Sil	Rio Sil	Rio Sil	1	6	0
+640	Población	8015	7630	1440	Silleda	Silleda	Silleda	1	7	0
+640	Población	8016	7630	1462	Tuy	Tuy	Tuy	1	8	0
+640	Población	8017	7631	1205	Cervantes	Cervantes	Cervantes	1	1	0
+640	Población	8018	7631	1207	Chantada	Chantada	Chantada	1	2	0
+640	Población	8019	7631	1259	Guitiriz	Guitiriz	Guitiriz	1	3	0
+640	Población	8020	7631	1300	Loiriz	Loiriz	Loiriz	1	4	0
+640	Población	8021	7631	1306	Los Nogales	Los Nogales	Los Nogales	1	5	0
+640	Población	8022	7631	1402	Rubiales	Rubiales	Rubiales	1	6	0
+640	Población	8023	7631	1403	Rubián	Rubián	Rubián	1	7	0
+640	Población	8024	7631	1483	Villarín	Villarín	Villarín	1	8	0
+640	Población	8025	7631	1492	Vivero	Vivero	Vivero	1	9	0
+640	Población	8026	7632	1174	Cabo Ortegal	Cabo Ortegal	Cabo Ortegal	1	1	0
+640	Población	8027	7632	1197	Cedeira	Cedeira	Cedeira	1	2	0
+640	Población	8028	7632	1240	Fornás	Fornás	Fornás	1	3	0
+640	Población	8029	7632	1289	Lage	Lage	Lage	1	4	0
+640	Población	8030	7632	1309	Lousame	Lousame	Lousame	1	5	0
+640	Población	8031	7632	1325	Moeche	Moeche	Moeche	1	6	0
+640	Población	8032	7632	1344	Noya	Noya	Noya	1	7	0
+640	Población	8033	7632	1410	San Finx	San Finx	San Finx	1	8	0
+640	Población	8034	7632	1417	Santa Comba	Santa Comba	Santa Comba	1	9	0
+640	Población	8035	7632	1421	Santa Marta de Ortigueira	Santa Marta de Ortigueira	Santa Marta de Ortigueira	1	10	0
+640	Población	8036	7632	1422	Santiago de Compostela	Santiago de Compostela	Santiago de Compostela	1	11	0
+640	Población	8037	7632	1434	Sierra de la Capelada	Sierra de la Capelada	Sierra de la Capelada	1	12	0
+640	Población	8038	7632	1489	Vimianzo	Vimianzo	Vimianzo	1	13	0
+640	Población	8039	7633	1150	Beariz	Beariz	Beariz	1	1	0
+640	Población	8040	7633	1162	Bolaños	Bolaños	Bolaños	1	2	0
+640	Población	8041	7633	1185	Carballino	Carballino	Carballino	1	3	0
+640	Población	8042	7633	1239	Fontao	Fontao	Fontao	1	4	0
+640	Población	8043	7633	1303	Lornis	Lornis	Lornis	1	5	0
+640	Población	8044	7633	1333	Monterrey	Monterrey	Monterrey	1	6	0
+640	Población	8045	7633	1358	Padrenda	Padrenda	Padrenda	1	7	0
+640	Población	8046	7633	1369	Penouta	Penouta	Penouta	1	8	0
+640	Población	8047	7633	1374	Pesqueira	Pesqueira	Pesqueira	1	9	0
+640	Población	8048	7633	1449	Teijeira	Teijeira	Teijeira	1	10	0
+640	Población	8049	7635	1131	Amezqueta	Amezqueta	Amezqueta	1	1	0
+640	Población	8050	7635	1151	Beasaín	Beasaín	Beasaín	1	2	0
+640	Población	8051	7635	1154	Berastegui	Berastegui	Berastegui	1	3	0
+640	Población	8052	7635	1339	Mutiloa	Mutiloa	Mutiloa	1	4	0
+640	Población	8053	7635	1357	Oyarzun	Oyarzun	Oyarzun	1	5	0
+640	Población	8054	7635	1464	Urnieta	Urnieta	Urnieta	1	6	0
+640	Población	8055	7635	1476	Vergara	Vergara	Vergara	1	7	0
+640	Población	8056	7637	1482	Villareal	Villareal	Villareal	1	1	0
+640	Población	8057	7638	1219	Dima	Dima	Dima	1	1	0
+640	Población	8058	7638	1261	Herrería	Herrería	Herrería	1	2	0
+640	Población	8059	7638	1442	Somorrostro	Somorrostro	Somorrostro	1	3	0
+640	Población	8060	7638	1495	Zaldúa	Zaldúa	Zaldúa	1	4	0
+641	Origen de la foto	7498	0	929	Museo		Museo 	1	1	0
+641	Origen de la foto	7499	0	930	Particular		Particular 	1	2	0
+645	Clasificación	7558	0	975	Arseniato		Arseniato	1	1	0
+645	Clasificación	7559	0	977	Arseniuro		Arseniuro	1	2	0
+645	Clasificación	7560	0	978	Borato		Borato	1	3	0
+645	Clasificación	7561	0	979	Carbonato		Carbonato	1	4	0
+645	Clasificación	7562	0	983	Ciclosilicato		Ciclosilicato	1	5	0
+645	Clasificación	7563	0	985	Cromato		Cromato	1	6	0
+645	Clasificación	7564	0	988	Elemento Nativo		Elemento Nativo	1	7	0
+645	Clasificación	7565	0	989	Filosilicato		Filosilicato	1	8	0
+645	Clasificación	7566	0	995	Fosfato		Fosfato	1	9	0
+645	Clasificación	7567	0	999	Haluro		Haluro	1	10	0
+645	Clasificación	7568	0	1000	Hidróxido		Hidróxido	1	11	0
+645	Clasificación	7569	0	1004	Inosilicato		Inosilicato	1	12	0
+645	Clasificación	7570	0	1005	Molibdato		Molibdato	1	13	0
+645	Clasificación	7571	0	1006	Nesosilicato		Nesosilicato	1	14	0
+645	Clasificación	7572	0	1011	Nitrato		Nitrato	1	15	0
+645	Clasificación	7573	0	1012	Oxido		Oxido	1	16	0
+645	Clasificación	7574	0	1016	Silicato		Silicato	1	17	0
+645	Clasificación	7575	0	1017	Sorosilicato		Sorosilicato	1	18	0
+645	Clasificación	7576	0	1019	Sulfato		Sulfato	1	19	0
+645	Clasificación	7577	0	1021	Sulfosal		Sulfosal	1	20	0
+645	Clasificación	7578	0	1022	Sulfuro		Sulfuro	1	21	0
+645	Clasificación	7579	0	1027	Tectosilicato		Tectosilicato	1	22	0
+645	Clasificación	7580	0	1028	Vanadato		Vanadato	1	23	0
+645	Clasificación	7581	0	1029	Wolframato		Wolframato	1	24	0
+647	SECCIONES NAVASFRÍAS	7586	0	1031	Sección Principal (N)		Sección Principal (N) 	1	1	0
+647	SECCIONES NAVASFRÍAS	7587	0	1032	Sección Secundaria (N)		Sección Secundaria (N) 	1	2	0
+647	SECCIONES NAVASFRÍAS	7588	0	1033	Sección Terciaria (N)		Sección Terciaria (N) 	1	3	0
+647	SECCIONES NAVASFRÍAS	7583	0	1055	Alto Águeda (N)		Alto Águeda (N) 	1	4	0
+647	SECCIONES NAVASFRÍAS	7584	0	1054	Destacados (N)		Destacados (N) 	1	5	0
+647	SECCIONES NAVASFRÍAS	7585	0	1034	Noticias (N)		Noticias (N) 	1	6	0
+647	SECCIONES NAVASFRÍAS	7639	0	1056	Turismo activo (N)		Turismo activo (N) 	1	7	0
+648	SECCIONES HIENDELAENCINA	7590	0	1035	Sección Principal (H)		Sección Principal (H) 	1	1	0
+648	SECCIONES HIENDELAENCINA	7591	0	1036	Sección Secundaria (H)		Sección Secundaria (H) 	1	2	0
+648	SECCIONES HIENDELAENCINA	7592	0	1037	Sección Terciaria (H)		Sección Terciaria (H) 	1	3	0
+648	SECCIONES HIENDELAENCINA	7593	0	1057	Turismo activo (H)		Turismo activo (H) 	1	4	0
+648	SECCIONES HIENDELAENCINA	7589	0	1038	Noticias (H)		Noticias (H) 	1	5	0
+648	SECCIONES HIENDELAENCINA	7598	0	1058	Destacados (H)		Destacados (H) 	1	6	0
+648	SECCIONES HIENDELAENCINA	7642	0	1091	Colecciones mineras (H)		Colecciones mineras (H) 	1	7	0
+649	SECCIONES BUSTARVIEJO	7595	0	1039	Sección Principal (B)		Sección Principal (B) 	1	1	0
+649	SECCIONES BUSTARVIEJO	7596	0	1040	Sección Secundaria (B)		Sección Secundaria (B) 	1	2	0
+649	SECCIONES BUSTARVIEJO	7597	0	1041	Sección Terciaria (B)		Sección Terciaria (B) 	1	3	0
+649	SECCIONES BUSTARVIEJO	7594	0	1042	AGENDA 2011 (B)		AGENDA 2010 (B)	1	4	0
+649	SECCIONES BUSTARVIEJO	8147	0	1569	INVESTIGACIÓN Y RELACIONES UNIVERSITARIAS		Convenios 	1	5	0
+649	SECCIONES BUSTARVIEJO	8180	0	1576	ACTE (B)		ACTE (B) 	1	6	0
+649	SECCIONES BUSTARVIEJO	8181	0	1577	Minerales de Bustarviejo (B)		Minerales de Bustarviejo (B) 	1	7	0
+650	SECCIONES PORTADA MUNICIPIOS	7601	0	1047	Sección Principal (P)		Sección Principal (P) 	1	1	0
+650	SECCIONES PORTADA MUNICIPIOS	7602	0	1048	Sección Secundaria (P)		Sección Secundaria (P) 	1	2	0
+650	SECCIONES PORTADA MUNICIPIOS	7603	0	1049	Sección Terciaria (P)		Sección Terciaria (P) 	1	3	0
+650	SECCIONES PORTADA MUNICIPIOS	7599	0	1051	Destacados (P)		Destacados (P) 	1	4	0
+650	SECCIONES PORTADA MUNICIPIOS	7600	0	1050	Noticias (P)		Noticias (P) 	1	5	0
+650	SECCIONES PORTADA MUNICIPIOS	7604	0	1053	Turismo activo (P)		Turismo activo (P) 	1	6	0
+650	SECCIONES PORTADA MUNICIPIOS	7640	0	1052	Próximas actividades (P)		Próximas actividades (P) 	1	7	0
+650	SECCIONES PORTADA MUNICIPIOS	8891	0	1749	Galerias Fotográficas (Navasfrías)		Galerias Fotográficas (Navasfrías)	1	8	0
+650	SECCIONES PORTADA MUNICIPIOS	8923	0	1759	Galerías Fotográficas (Osa de la Vega)		Galerías Fotográficas (Osa de la Vega) 	1	9	0
+651	SECCIONES MINGLANILLA	7643	0	1043	Sección Principal (M)		Sección Principal (M) 	1	1	0
+651	SECCIONES MINGLANILLA	7644	0	1044	Sección Secundaria (M)		Sección Secundaria (M) 	1	2	0
+651	SECCIONES MINGLANILLA	7645	0	1045	Sección Terciaria (M)		Sección Terciaria (M) 	1	3	0
+651	SECCIONES MINGLANILLA	7650	0	1096	Noticias (M)		Noticias (M) 	1	4	0
+652	SECCIONES BURGUILLOS DEL CERRO	7646	0	1092	Sección Principal (BC)		Sección Principal (BC) 	1	1	0
+652	SECCIONES BURGUILLOS DEL CERRO	7647	0	1093	Sección Secundaria (BC)		Sección Secundaria (BC) 	1	2	0
+652	SECCIONES BURGUILLOS DEL CERRO	7648	0	1094	Sección Terciaria (BC)		Sección Terciaria (BC) 	1	3	0
+652	SECCIONES BURGUILLOS DEL CERRO	7649	0	1095	Noticias (BC)		Noticias (BC) 	1	4	0
+652	SECCIONES BURGUILLOS DEL CERRO	8762	0	1707	Turismo Activo		Turismo Activo 	1	5	0
+652	SECCIONES BURGUILLOS DEL CERRO	8763	0	1708	Minerales de Burguillos		Minerales de Burguillos 	1	6	0
+653	Menu Inicio	8211	0	698	EL Museo Don Felipe de Borbon y Grecia		EL Museo Don Felipe de Borbon y Grecia 	1	1	0
+654	Inicio	7658	0	1098	Sección Principal(I)		Sección Principal(I) 	1	1	0
+654	Inicio	7659	0	1099	Sección Secundaria(I)		Sección Secundaria(I) 	1	2	0
+654	Inicio	7660	0	1100	Sección Terciaria(I)		Sección Terciaria(I) 	1	3	0
+654	Inicio	7661	0	1102	Noticias		Noticias 	1	4	0
+654	Inicio	7662	0	1103	Destacados		Destacados 	1	5	0
+655	Menu Museos	8213	0	697	COLECCIÓN ELDUAYEN		PRUEBA COLECCIÓN ELDUAYEN	1	1	0
+656	SIC Museo 	7664	0	1107	Sección Principal Museos		Sección Principal Museos 	1	1	0
+656	SIC Museo 	7665	0	1108	Sección Secundaria Museos		Sección Secundaria Museos 	1	2	0
+656	SIC Museo 	7666	0	1109	Sección Terciaria Museos		Sección Terciaria Museos 	1	3	0
+656	SIC Museo 	7667	0	1110	Visible Museos		Visible Museos 	1	4	0
+656	SIC Museo 	7668	0	1111	Destacados Museos		Destacados Museos 	1	5	0
+656	SIC Museo 	7669	0	1112	Noticias Museos		Noticias Museos 	1	6	0
+656	SIC Museo 	8236	0	1580	Mineral de la semana		Mineral de la semana 	1	7	0
+656	SIC Museo 	8237	0	1581	Colección del mes		Colección del mes 	1	8	0
+656	SIC Museo 	8238	0	1582	Sabías que:		Sabías que: 	1	9	0
+657	Museos y colecciones	8117	0	698	EL Museo Don Felipe de Borbon y Grecia		EL Museo Don Felipe de Borbon y Grecia 	1	1	0
+657	Museos y colecciones	8118	0	697	COLECCIÓN ELDUAYEN		COLECCIÓN ELDUAYEN	1	2	0
+657	Museos y colecciones	8061	0	1498	MUSEO HISTORICO-MINERO D.FELIPE DE BORBON Y GRECIA	La mitad izquierda del Museo se dedica a minerales y la otra a fósiles. Los minerales se ordenan según la sistemática de H.Strunz (1978), o bien por "menas". Existen otras vitrinas como la de ejemplares excepcionales o las de la Colección Elduayen.	MUSEO HISTORICO-MINERO D.FELIPE DE BORBON Y GRECIA	1	3	0
+657	Museos y colecciones	8062	0	1499	MUSEO NACIONAL DE CIENCIAS NATURALES	El Museo posee dos plantas de una gran exposición, donde simplificadamente se muestra el origen del Universo, de la Tierra y de la Vida, la Evolución de las especies fósiles y la Mineralogía.	MUSEO NACIONAL DE CIENCIAS NATURALES	1	4	0
+657	Museos y colecciones	8063	0	1500	MUSEO GEOMINERO	El museo ocupa una amplia sala con más de 7.000 muestras de minerales, clasificados por afinidades químicas y por menas, y 10.000 fósiles. Expone, además, muestras de los principales recursos minerales españoles así como la Colección Melgar.	MUSEO GEOMINERO	1	5	0
+657	Museos y colecciones	8064	0	1501	MUSEO MUNICIPAL DE GEOLOGIA. (MUSEO MARTORELL)	El Museo está dividido en dos grandes salas de exposición, la de Mineralogía y Petrología, y la de Paleontología. Contiene unos 13.000 minerales entre los que se encuentra la colección de D.José Cervelló i Bach entre otras.	MUSEO MUNICIPAL DE GEOLOGIA. (MUSEO MARTORELL)	1	6	0
+657	Museos y colecciones	8065	0	1502	MUSEO MOLLFULLEDA DE MINERALOGIA	El local de exposición consta de dos salas; la primera dedicada a los minerales catalanes, mientras que la segunda exhibe la colección sistemática de Mineralogía.	MUSEO MOLLFULLEDA DE MINERALOGIA	1	7	0
+657	Museos y colecciones	8066	0	1503	MUSEO DE GEOLOGIA DE SANT CELONI	El Museo se encuentra en un antiguo edificio señorial del siglo XI, hoy Casade la Cultura, donde se exponen unos 500 ejemplares en los que predominan piezas de grandes dimensiones, agrupadas en una colección sistemática y otra de minerales catalanes.	MUSEO DE GEOLOGIA DE SANT CELONI	1	8	0
+657	Museos y colecciones	8067	0	1504	MUSEO DE GEOLOGIA DE VILOBI	El Museo dispone de dos salas; en la primera destacan yesos españoles y extranjeros y en la segunda existe una gran vitrina adosada con fósiles de Cataluña.	MUSEO DE GEOLOGIA DE VILOBI	1	9	0
+657	Museos y colecciones	8068	0	1505	MUSEO DE CIENCIAS NATURALES DE LA UNIVERSIDAD DE SEVILLA	La sala de exposición alberga varias colecciones de minerales, fósiles, rocas y conchas. Una vitrina está exclusivamente dedicada a la mina de Riotinto, con minerales que en ella se han obtenido, fotografías y planos antiguos.	MUSEO DE CIENCIAS NATURALES DE LA UNIVERSIDAD DE SEVILLA	1	10	0
+657	Museos y colecciones	8069	0	1506	LABORATORIO DE HISTORIA NATURAL DEL COLEGIO "EL SALVADOR"	Este gabinete, además de la sección de Mineralogía, posee una colección de Paleontología y Zoología. La colección de minerales se compone de unos 800 ejemplares, procedentes fundamentalmente de la recolección en campo en los alrededores de Bilbao.	LABORATORIO DE HISTORIA NATURAL DEL COLEGIO "EL SALVADOR"	1	11	0
+657	Museos y colecciones	8119	0	699	COLECCIÓN MANUEL DE TORRES		COLECCIÓN MANUEL DE TORRES	1	12	0
+657	Museos y colecciones	8070	0	1507	COLECCION MINERALOGICA DE LA FACULTAD DE CIENCIAS DE GRANADA	La mayor parte de los minerales expuestos procede de recolección, intercambio y donaciones. Se exhiben en una colección sistemática, así como en vitrinas específicas de minerales de la provincia de Granada, minerales orgánicos, industriales, etc.	COLECCION MINERALOGICA DE LA FACULTAD DE CIENCIAS DE GRANADA	1	13	0
+657	Museos y colecciones	8071	0	1508	MUSEO MINERO DE LA UNION	La exposición se divide en tres secciones: Arqueología, Etnología y Mineralogía. La sección de mineralogía está dedicada casi exclusivamente a ejemplares procedentes de La Unión, y está ordenada siguiendo aproximadamente la sistemática de Strunz.	MUSEO MINERO DE LA UNION	1	14	0
+657	Museos y colecciones	8072	0	1509	MUSEO DE MINERALOGIA DE LA FACULTAD DE CIENCIAS DE MURCIA	El Museo consta de una única sala donde se expone una colección, exclusivamente mineralógica, de minerales representativos de la mineralogía regional.	MUSEO DE MINERALOGIA DE LA FACULTAD DE CIENCIAS DE MURCIA	1	15	0
+657	Museos y colecciones	8073	0	1510	MUSEO DE CIENCIAS NATURALES DE LA SALLE-SON RAPINYA	Como en los restantes Museos de la Orden, se exhiben colecciones de insectos, aves, conchas, fósiles, plantas y minerales. La colección de minerales está formada por cerca de mil ejemplares ordenados según la sistemática de Strunz.	MUSEO DE CIENCIAS NATURALES DE LA SALLE-SON RAPINYA	1	16	0
+657	Museos y colecciones	8074	0	1511	MUSEO DE CIENCIAS NATURALES LA SALLE-HERMANO LEON	Se expone en este Museo un conjunto de colecciones, de Zoología, Botánica, Mineralogía, Petrología y Paleontología, de un valor didactico notable. Agrupa 3.200 ejemplares de minerales y rocas, destacando muchos minerales de Valencia y Aragón.	MUSEO DE CIENCIAS NATURALES LA SALLE-HERMANO LEON	1	17	0
+657	Museos y colecciones	8075	0	1512	MUSEO DE CIENCIAS NATURALES DE LA SALLE-TERUEL	Como en los demás museos de la orden se agrupan diferentes colecciones de ciencias naturales. Se guardan unos 1.500 ejemplares de minerales, procedentes, en su mayor parte, de minas y yacimientos aragoneses.	MUSEO DE CIENCIAS NATURALES DE LA SALLE-TERUEL	1	18	0
+657	Museos y colecciones	8076	0	1513	MUSEO HISTORICO-MINERO FRANCISCO PABLO HOLGADO	En este Museo se exponen unos 400 minerales, además de rocas, fósiles y numerosos instrumentos o útiles relacionados con la minería. Merece mención aparte una curiosa colección de cinabrios de numerosas localidades españolas y extranjeras.	MUSEO HISTORICO-MINERO FRANCISCO PABLO HOLGADO	1	19	0
+657	Museos y colecciones	8077	0	1514	MUSEO DE LA GRUTA DE LAS MARAVILLAS	La colección consta de 900 minerales además de fósiles y fragmentos de estalactita. Se ordenan según una clasificación sistemática y por provincias, pudiéndose observar un mayor número de ejemplares de Huelva, y de estalactitas de la propia cueva.	MUSEO DE LA GRUTA DE LAS MARAVILLAS	1	20	0
+657	Museos y colecciones	8078	0	1515	MUSEO DE HISTORIA NATURAL DEL COLEGIO "LICEO CASTILLA"	El Museo está dividido en cuatro secciones: Mineralogía, Zoología, Biología y Física. La colección mineralógica tiene un enfoque eminentemente didáctico, con unos quinientos ejemplares, abarcando las especies más comunes.	MUSEO DE HISTORIA NATURAL DEL COLEGIO "LICEO CASTILLA"	1	21	0
+657	Museos y colecciones	8079	0	1516	MUSEO DE CIENCIAS NATURALES "EL CARMEN"	El Museo distribuye sus colecciones de Ciencias Naturales en tres plantas. En la segunda planta se expone la Sección de Geología que agrupa las colecciones de minerales, unos 2.000 ejemplares, fósiles y rocas, con un criterio didáctico.	MUSEO DE CIENCIAS NATURALES "EL CARMEN"	1	22	0
+657	Museos y colecciones	8080	0	1517	MUSEO DE LA NATURALEZA Y EL HOMBRE	La Colección de Mineralogía es una de las más completas del Museo, destacando la Colección de rocas volcánicas del archipiélago, la de carbonatos minerales de las Canarias, sílice y silicatos Canarios, además de la colección sistemática.	MUSEO DE LA NATURALEZA Y EL HOMBRE	1	23	0
+657	Museos y colecciones	8081	0	1518	MUSEO VICENTE SOS BAYNAT	La colección de D.Vicente Sos es la mejor representación existente de minerales, rocas, fósiles, datos geológicos y mineros de Extremadura.	MUSEO VICENTE SOS BAYNAT	1	24	0
+657	Museos y colecciones	8082	0	1519	MUSEO DE HISTORIA NATURAL "LUIS IGLESIAS"	La sección de Geología ocupa una de las tres salas en que está dividido el Museo. Contiene varias colecciones de mineralogía, como la "Colección Viqueira", con más de 800 ejemplares, la "Colección Galicia" o la "Colección América".	MUSEO DE HISTORIA NATURAL "LUIS IGLESIAS"	1	25	0
+657	Museos y colecciones	8083	0	1520	MUSEO DE CIENCIAS NATURALES DE ALAVA	En la primera planta del Museo, la sala dedicada a Geología, se agrupan colecciones de minerales, rocas, fósiles e información de la geología en general. Expone una colección sistemática, una colección de minerales del País Vasco, etc.	MUSEO DE CIENCIAS NATURALES DE ALAVA	1	26	0
+657	Museos y colecciones	8084	0	1521	MUSEO MINERALOGICO DE VALVERDE DEL CAMINO	En la sala de exposición se exponen minerales clasificados con diversos criterios: químico, regional, de utilidad industrial; además de fósiles, dioramas, utensilios antropológicos e históricos.	MUSEO MINERALOGICO DE VALVERDE DEL CAMINO	1	27	0
+657	Museos y colecciones	8085	0	1522	MUSEO DE CIENCIAS NATURALES DEL REAL COLEGIO "ALFONSO XII"	El Museo tiene dos salas principales y un laboratorio. En la Sección de Geología se dispone de una colección de minerales, de rocas y de fósiles.	MUSEO DE CIENCIAS NATURALES DEL REAL COLEGIO "ALFONSO XII"	1	28	0
+657	Museos y colecciones	8086	0	1523	MUSEO DE GEOLOGIA VALENTI MASACHS	Los minerales expuestos se disponen en vitrinas de ordenación sistemática y en otras monográficas (minerales de Cataluña, sales potásicas, minerales de Panasqueira, de Almadén y de La Unión)	MUSEO DE GEOLOGIA VALENTI MASACHS	1	29	0
+657	Museos y colecciones	8087	0	1524	MUSEO DE MINERALOGIA DE LA UNIVERSIDAD AUTONOMA DE MADRID	En la sala de Mineralogía, que se usa como complemento de las clases de Mineralogía, se exponen 400 ejemplares nacionales y extranjeros notables.	MUSEO DE MINERALOGIA DE LA UNIVERSIDAD AUTONOMA DE MADRID	1	30	0
+657	Museos y colecciones	8088	0	1525	MUSEO ESCOLAR DE LA HISTORIA GEOLOGICA DE LA PROVINCIA DE BURGOS	Museo enfocado a mostrar las características geológicas de la provincia de Burgos y se trata por tanto de un Museo de caracter eminentemente local y didáctico. Presenta una Sección de minerales y rocas, otra de fósiles y otra de fisiografía.	MUSEO ESCOLAR DE LA HISTORIA GEOLOGICA DE LA PROVINCIA DE BURGOS	1	31	0
+657	Museos y colecciones	8089	0	1526	MUSEO ALFONSO GARCIA CERVIGON	La colección se compone de unos 500 ejemplares, expuestos con criterio sistemático de Strunz. Se prevee crear progresivamente una doble exposición, por una parte de geología general y por otra de temas locales y específicos.	MUSEO ALFONSO GARCIA CERVIGON	1	32	0
+657	Museos y colecciones	8090	0	1527	SALA DE MINERALOGIA Y PETROLOGIA "PROFESOR CARLOS DIAZ G. MAURIÑO"	Colección de 1.500 minerales, entre los que se encuentran 1.100 especies diferentes, de algunas de las cuales sólo se conocen cuatro o cinco ejemplares en todo el mundo. Se han añadido además 200 tipos de rocas, recogidos la mayoría en Córdoba.	SALA DE MINERALOGIA Y PETROLOGIA "PROFESOR CARLOS DIAZ G. MAURIÑO"	1	33	0
+657	Museos y colecciones	8091	0	1528	COLECCION DEL INSTITUTO GEMOLOGICO ESPAÑOL	El Instituto Gemológico Español posee una gran colección de gemas, sobre todo especies raras, de tamaño grande, que presenten notables cualidades de perfección, transparencia, limpieza o propiedades ópticas.	COLECCION DEL INSTITUTO GEMOLOGICO ESPAÑOL	1	34	0
+657	Museos y colecciones	8092	0	1529	COLECCION EMILIANO CALVO	NULL	COLECCION EMILIANO CALVO	1	35	0
+657	Museos y colecciones	8093	0	1530	COLECCION MARTIN OLIETE	NULL	COLECCION MARTIN OLIETE	1	36	0
+657	Museos y colecciones	8094	0	1531	COLECCION CARLOS PRIETO PARAMIO	NULL	COLECCION CARLOS PRIETO PARAMIO	1	37	0
+657	Museos y colecciones	8095	0	1532	COLECCION GONZALO LEAL	NULL	COLECCION GONZALO LEAL	1	38	0
+657	Museos y colecciones	8096	0	1533	COLECCION JOSE MANUEL SANCHIS	NULL	COLECCION JOSE MANUEL SANCHIS	1	39	0
+657	Museos y colecciones	8097	0	1534	COLECCION ENRIC LLORENS	NULL	COLECCION ENRIC LLORENS	1	40	0
+657	Museos y colecciones	8098	0	1535	COLECCION ENRIQUE KUCERA	NULL	COLECCION ENRIQUE KUCERA	1	41	0
+657	Museos y colecciones	8099	0	1536	COLECCION ANGEL HERNANDEZ	NULL	COLECCION ANGEL HERNANDEZ	1	42	0
+657	Museos y colecciones	8100	0	1537	COLECCION SANTIAGO JIMENEZ	NULL	COLECCION SANTIAGO JIMENEZ	1	43	0
+657	Museos y colecciones	8101	0	1538	COLECCION ISMAEL SOLAZ	NULL	COLECCION ISMAEL SOLAZ	1	44	0
+657	Museos y colecciones	8102	0	1539	COLECCION GONZALEZ TANAGO	NULL	COLECCION GONZALEZ TANAGO	1	45	0
+657	Museos y colecciones	8103	0	1540	COLECCION JOSE JUAN SOLER	NULL	COLECCION JOSE JUAN SOLER	1	46	0
+657	Museos y colecciones	8104	0	1541	COLECCION BENJAMIN CALVO	NULL	COLECCION BENJAMIN CALVO	1	47	0
+657	Museos y colecciones	8105	0	1542	COLECCION JOAN VIÑALS	NULL	COLECCION JOAN VIÑALS	1	48	0
+657	Museos y colecciones	8106	0	1543	COLECCION JULIO MARTIN	NULL	COLECCION JULIO MARTIN	1	49	0
+657	Museos y colecciones	8107	0	1544	MUSEO MINERALOGICO DE COLMENAR VIEJO (MADRID)	Es un proyecto sin concretar	MUSEO MINERALOGICO DE COLMENAR VIEJO (MADRID)	1	50	0
+657	Museos y colecciones	8108	0	1545	COLECCION MIGUEL CALVO	NULL	COLECCION MIGUEL CALVO	1	51	0
+657	Museos y colecciones	8109	0	1546	COLECCION JOSE MIGUEL CAVIA	NULL	COLECCION JOSE MIGUEL CAVIA	1	52	0
+657	Museos y colecciones	8110	0	1547	COLECCION JOSE MARIA BRERA	NULL	COLECCION JOSE MARIA BRERA	1	53	0
+657	Museos y colecciones	8111	0	1548	COLECCION LUIS LOZANO	NULL	COLECCION LUIS LOZANO	1	54	0
+657	Museos y colecciones	8112	0	1549	MUSEO DE CIENCIAS NATURALES LA SALLE-PONT DÍNCA	Se exponen en este Museo, con caracter didactico, diversas colecciones de ciencias naturales, tales como una colección de aves, insectos, fósiles, así como una colección de minerales, clasificada sistemáticamente según Strunz.	MUSEO DE CIENCIAS NATURALES LA SALLE-PONT DÍNCA	1	55	0
+657	Museos y colecciones	8113	0	1550	COLECCION DE MINERALOGIA DE LA FACULTAD DE GEOLOGIA DE OVIEDO	Se exponen diversos ejemplares de minerales en vitrinas situadas en la entrada y en las diferentes plantas de la facultad.	COLECCION DE MINERALOGIA DE LA FACULTAD DE GEOLOGIA DE OVIEDO	1	56	0
+659	GESTIÓN ESCAPARATE	8134	0	1557	Actividades		Actividades 	1	1	0
+659	GESTIÓN ESCAPARATE	8135	0	1558	Proximo evento		Proximo evento	1	2	0
+659	GESTIÓN ESCAPARATE	8136	0	1559	Sección Principal		Sección Principal 	1	3	0
+659	GESTIÓN ESCAPARATE	8137	0	1560	Sección Secundaria		Sección Secundaria 	1	4	0
+659	GESTIÓN ESCAPARATE	8138	0	1561	Sección terciaria		Sección terciaria 	1	5	0
+659	GESTIÓN ESCAPARATE	8857	0	485	Visible		Visible 	1	6	0
+659	GESTIÓN ESCAPARATE	8858	0	481	Noticias		Noticias 	1	7	0
+660	Menu NoticiasMinas	8394	8405	1598	Galeria Fotos		Entrega Diplomas CEPSA	1	1	0
+660	Menu NoticiasMinas	8406	8405	1606	Feria del Libro 2010		Feria del Libro 2010 	1	2	0
+660	Menu NoticiasMinas	8408	8405	1607	Premios Club Deportivo		Premios Club Deportivo 	1	3	0
+660	Menu NoticiasMinas	8837	8405	1715	Mercadillo de Intercambio		Mercadillo de Intercambio 	1	4	0
+660	Menu NoticiasMinas	8839	8405	1717	Club de Moria		Club de Juegos de Rol y Simulación	0	5	0
+661	SIC Noticias Minas	8139	0	1562	Sección Primaria		Sección Primaria 	1	1	0
+661	SIC Noticias Minas	8140	0	1563	Sección Secundaria		Sección Secundaria 	1	2	0
+661	SIC Noticias Minas	8141	0	1564	Sección Terciaria		Sección Terciaria 	1	3	0
+661	SIC Noticias Minas	8142	0	1565	Visible		Visible 	1	4	0
+661	SIC Noticias Minas	8143	0	1566	Últimas Noticias		Últimas Noticias 	1	5	0
+661	SIC Noticias Minas	8144	0	1567	Noticias		Noticias 	1	6	0
+661	SIC Noticias Minas	8145	0	1568	Destacados		Destacados 	1	7	0
+661	SIC Noticias Minas	8349	0	1598	Galeria Fotos		Galeria Fotos 	1	8	0
+663	Vistosidad del Mineral	8178	0	1574	Excepcional	Excepcional	Excepcional 	1	1	0
+663	Vistosidad del Mineral	8179	0	1575	Común	Común	Común 	1	2	0
+666	COLECCIONES VIRTUALES	8244	0	1585	CV Hiendelaencina		CV Hiendelaencina 	1	1	0
+667	Sección Privada (INTRANET)	8291	0	1591	Sec Princ		Sec Princ 	1	1	0
+667	Sección Privada (INTRANET)	8292	0	1592	Sec Secun		Sec Secun 	1	2	0
+667	Sección Privada (INTRANET)	8293	0	1593	Sec Terc 		Sec Terc  	1	3	0
+667	Sección Privada (INTRANET)	8294	0	1594	Visible		Visible 	1	4	0
+667	Sección Privada (INTRANET)	8295	0	1595	Noticias		Noticias 	1	5	0
+668	EXCURSIONES ANUALES	8392	0	1605	excursiones 2010		excursion 2010 	1	1	0
+669	Menu Galerías Fotos	8401	0	1598	Galeria Fotos		Galeria Fotos 	1	1	0
+669	Menu Galerías Fotos	8404	0	1606	Feria del Libro 2010		Feria del Libro 2010 	1	2	0
+670	Galerías Fotográficas	8403	0	1606	Feria del Libro 2010		Feria del Libro 2010 	1	1	0
+670	Galerías Fotográficas	8407	0	1607	Premios Club Deportivo		Premios Club Deportivo 	1	2	0
+670	Galerías Fotográficas	8836	0	1715	Mercadillo de Intercambio		Mercadillo de Intercambio 	1	3	0
+670	Galerías Fotográficas	8838	0	1717	Club de Moria		Club de Moria 	1	4	0
+671	PARA BORRAR	8416	0	1689	Informe		Informe 	1	1	0
+673	Cristales 3.0	8429	0	1691	SecPrin		SecPrin 	1	1	0
+673	Cristales 3.0	8430	0	1692	Sec Secun		Sec Secun 	1	2	0
+673	Cristales 3.0	8431	0	1693	Sec Terc		Sec Terc 	1	3	0
+673	Cristales 3.0	8432	0	1694	Noticias		Noticias 	1	4	0
+673	Cristales 3.0	8433	0	1695	Visible		Visible 	1	5	0
+674	Menu Inicio Nuevo	8982	8870	1764	Galería Hiendelaencina (Nueva)		Patrimonio minero	1	2	0
+674	Menu Inicio Nuevo	8978	8935	1762	Galería Bustarviejo (Nueva)		Galería fotográfica	1	4	0
+674	Menu Inicio Nuevo	9013	8937	1772	Osa de la Vega fotos municipio		Galería fotográfica	1	4	0
+674	Menu Inicio Nuevo	9010	8938	1770	Mineral 2.0 en Navasfrías		"Mineral 2.0" visita el municipio	1	3	0
+674	Menu Inicio Nuevo	9015	8938	1771	Navasfrias Nueva Galería		Galería fotográfica	1	4	0
+674	Menu Inicio Nuevo	8989	8941	1765	Bustarviejo en la ETSIM		Fotografías	1	4	0
+674	Menu Inicio Nuevo	8997	8946	1767	Osa de la Vega en la ETSIM		Fotografías	1	5	0
+674	Menu Inicio Nuevo	8999	8947	1768	Osa de la Vega fotos municipio		Mina "La Condenada"	1	1	0
+674	Menu Inicio Nuevo	8991	8952	1766	Navasfrías en la ETSIM		Fotografías	1	4	0
+676	Menú Navasfrías Nuevo	8806	0	1709	Galería Fotos de Navasfrías		GALERÍA DE FOTOS	1	5	3
+676	Menú Navasfrías Nuevo	9110	8806	1709	Galería Fotos de Navasfrías		Fotos del Municipio	0	1	0
+676	Menú Navasfrías Nuevo	8884	8806	1742	Río Rubios		Río Rubios 	1	2	0
+678	Menú Bustarviejo Nuevo	8824	0	1714	GALERÍA DE IMÁGENES DE BUSTARVIEJO		GALERÍA DE IMÁGENES DE BUSTARVIEJO 	1	7	0
+680	Menú Hiendelaencina Nuevo	8825	0	1712	GALERÍA DE IMÁGENES DE HIENDELAENCINA		GALERÍA DE IMÁGENES DE HIENDELAENCINA 	1	7	0
+681	Menú Burguillos del Cerro Nuevo	8816	0	1710	Galería de Fotos Burguillos del Cerro		GALERÍA DE FOTOS	1	6	0
+686	GALERÍA FOTOGRÁFICA	8766	0	1709	Galería Fotos de Navasfrías		Galería Fotos de Navasfrías 	1	1	0
+686	GALERÍA FOTOGRÁFICA	8799	0	1710	Galería de Fotos Burguillos del Cerro		Galería de Fotos Burguillos del Cerro 	1	2	0
+686	GALERÍA FOTOGRÁFICA	8818	0	1712	GALERÍA DE IMÁGENES DE HIENDELAENCINA		GALERÍA DE IMÁGENES DE HIENDELAENCINA 	1	3	0
+686	GALERÍA FOTOGRÁFICA	8821	0	1714	GALERÍA DE IMÁGENES DE BUSTARVIEJO		GALERÍA DE IMÁGENES DE BUSTARVIEJO 	1	4	0
+686	GALERÍA FOTOGRÁFICA	8883	0	1742	Río Rubios		Río Rubios 	1	5	0
+686	GALERÍA FOTOGRÁFICA	8885	0	1743	Río Águeda		Río Águeda 	1	6	0
+686	GALERÍA FOTOGRÁFICA	8886	0	1744	Minerales		Minerales 	1	7	0
+686	GALERÍA FOTOGRÁFICA	8887	0	1745	Naturaleza		Naturaleza 	1	8	0
+686	GALERÍA FOTOGRÁFICA	8888	0	1746	Antiguas casas mineras		Antiguas casas mineras 	1	9	0
+686	GALERÍA FOTOGRÁFICA	8889	0	1747	Galerias (Minas)		Galerias (Minas) 	1	10	0
+686	GALERÍA FOTOGRÁFICA	8890	0	1748	Senderismo		Senderismo 	1	11	0
+686	GALERÍA FOTOGRÁFICA	8916	0	1752	Minería y Arqueología		Minería y Arqueología 	1	12	0
+686	GALERÍA FOTOGRÁFICA	8917	0	1753	Historia de Osa		Historia de Osa 	1	13	0
+686	GALERÍA FOTOGRÁFICA	8918	0	1754	Osa, gente y costumbres		Osa, gente y costumbres 	1	14	0
+686	GALERÍA FOTOGRÁFICA	8927	0	1762	Galería Bustarviejo (Nueva)		Galería Bustarviejo (Nueva) 	1	15	0
+686	GALERÍA FOTOGRÁFICA	8979	0	1763	Galeria Navasfrías (Nueva)		Galeria Navasfrías (Nueva) 	1	16	0
+686	GALERÍA FOTOGRÁFICA	8988	0	1765	Bustarviejo en la ETSIM		Bustarviejo en la ETSIM 	1	17	0
+686	GALERÍA FOTOGRÁFICA	8990	0	1766	Navasfrías en la ETSIM		Navasfrías en la ETSIM 	1	18	0
+686	GALERÍA FOTOGRÁFICA	8995	0	1767	Osa de la Vega en la ETSIM		Osa de la Vega en la ETSIM 	1	19	0
+686	GALERÍA FOTOGRÁFICA	8998	0	1768	Osa de la Vega fotos municipio		Osa de la Vega fotos municipio 	1	20	0
+686	GALERÍA FOTOGRÁFICA	9005	0	1769	Navasfrías fotos ETSIM		Navasfrías fotos ETSIM 	1	21	0
+686	GALERÍA FOTOGRÁFICA	9008	0	1770	Mineral 2.0 en Navasfrías		Mineral 2.0 en Navasfrías 	1	22	0
+686	GALERÍA FOTOGRÁFICA	9011	0	1771	Navasfrias Nueva Galería		Navasfrias Nueva Galería 	1	23	0
+686	GALERÍA FOTOGRÁFICA	9012	0	1772	Osa de la Vega fotos municipio		Osa de la Vega fotos municipio 	1	24	0
+689	GALERIAS FOTOGRÁFICAS	8853	0	1731	Talleres Expominerales 2010		Talleres Expominerales 2010 	1	1	0
+689	GALERIAS FOTOGRÁFICAS	8854	0	1732	Visita a la Mina		Visita a la Mina 	1	2	0
+689	GALERIAS FOTOGRÁFICAS	8855	0	1733	Planetario		Planetario 	1	3	0
+689	GALERIAS FOTOGRÁFICAS	8856	0	1734	Presentación		Presentación 	1	4	0
+689	GALERIAS FOTOGRÁFICAS	8900	0	1750	EL MISTERIO DE LOS CRISTALES GIGANTES		EL MISTERIO DE LOS CRISTALES GIGANTES	1	5	0
+689	GALERIAS FOTOGRÁFICAS	8910	0	1751	Presentación Navasfrías		Presentación Navasfrías 	1	6	0
+690	BUSCADORES	8877	0	1738	Mindat		Mindat 	1	1	0
+690	BUSCADORES	8878	0	1739	Cristamine		Cristamine 	1	2	0
+691	SECCIONES OSA DE LA VEGA	8919	0	1755	Sección Principal (O.V)		Sección Principal (O.V) 	1	1	0
+691	SECCIONES OSA DE LA VEGA	8920	0	1756	Sección Secundaria (O.V)		Sección Secundaria (O.V) 	1	2	0
+691	SECCIONES OSA DE LA VEGA	8921	0	1757	Sección Terciaria (O.V)		Sección Terciaria (O.V) 	1	3	0
+691	SECCIONES OSA DE LA VEGA	8922	0	1758	Noticias 		Noticias  	1	4	0
+692	EXPOMINERALES 2009	9087	0	1779	Exposición de Meteoritos		Exposición de Meteoritos 	1	1	0
+693	GALERIAS FOTOGRAFICAS	9098	0	1780	Galería de Zamora		Galería de Zamora 	1	1	0
+694	Web CCCM	9137	0	1790	Visible CCCM		Visible CCCM 	1	1	0
+694	Web CCCM	9138	0	1791	Der 1 CCCM		Der 1 CCCM	1	2	0
+694	Web CCCM	9139	0	1792	Der 2 CCCM		Der 2 CCCM 	1	3	0
+694	Web CCCM	9140	0	1793	Der 3 CCCM		Der 3 CCCM 	1	4	0
+694	Web CCCM	9144	0	1797	Der 4 CCCM		Der 4 CCCM 	1	5	0
+694	Web CCCM	9141	0	1794	Central 1 CCCM		Central 1 CCCM 	1	6	0
+694	Web CCCM	9142	0	1795	Central 2 CCCM		Central 2 CCCM 	1	7	0
+694	Web CCCM	9143	0	1796	Central 3 CCCM		Central 3 CCCM 	1	8	0
+696	\tTIPO DE ORGANIZACIÓN	9148	0	1798	Eventos		Eventos 	1	1	0
+697	EXPOMINERALES	9149	0	1799	Expominerales 2013		Expominerales 2013 	1	1	0
+698	MUNICIPIOS RIOJANOS	9150	0	1800	Historia de La Rioja		Historia de La Rioja 	1	1	0
+699	LEÓN	9157	0	1802	Municipio Minero León		Municipio Minero León	1	1	0
+699	LEÓN	9158	0	1804	Minerales de León		Minerales de León 	1	2	0
+699	LEÓN	9159	0	1805	Historia de León		Historia de León 	1	3	0
+700	MADRID	9162	0	1806	Municipio Minero Madrid		Municipio Minero Madrid 	1	1	0
+700	MADRID	9163	0	1807	Historia de Madrid		Historia de Madrid 	1	2	0
+700	MADRID	9164	0	1808	Minerales de Madrid		Minerales de Madrid 	1	3	0

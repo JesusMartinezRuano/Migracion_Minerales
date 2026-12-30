@@ -1,0 +1,1144 @@
+585	TIPO DE USUARIO	6321	0	1	1	477	Socio	917	2008-10-02 10:53:09.540	4	1980	1980	0	2	4	26:Contenido Web | 30:Crónica
+585	TIPO DE USUARIO	6322	0	2	1	478	Simpatizante	917	2008-10-02 10:53:23.787	4	1980	1980	0	2	5	26:Contenido Web | 30:Crónica
+586	TIPO DE ORGANIZACIÓN	6650	0	1	1	536	Municipios	917	2009-03-22 18:28:52.697	8	8	8	0	2	16	26:Contenido Web | 29:Foto minerales
+586	TIPO DE ORGANIZACIÓN	6727	0	2	1	561	Eventos	1151	2009-04-23 09:20:47.153	40	40	40	0	1	7	26:Contenido Web
+586	TIPO DE ORGANIZACIÓN	6728	0	3	1	562	Asociaciones	1151	2009-04-23 09:21:09.947	8	8	8	0	2	14	26:Contenido Web | 30:Crónica
+586	TIPO DE ORGANIZACIÓN	6732	0	4	1	566	Colegios Profesionales	1151	2009-04-23 09:35:16.043	8	8	8	0	0	0	NULL
+586	TIPO DE ORGANIZACIÓN	6733	0	5	1	567	Centros Educativos	1151	2009-04-23 09:35:35.337	8	8	8	0	1	1	26:Contenido Web
+586	TIPO DE ORGANIZACIÓN	8239	0	6	1	1583	Museos y Colecciones	917	2010-02-27 21:21:39.773	0	8	8	0	1	6	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6326	0	1	1	482	Cronicas	1151	2008-10-31 13:21:33.203	0	1724	1724	8	2	43	26:Contenido Web | 30:Crónica
+588	TIPO DE INFORMACIÓN	6468	0	3	1	492	Entrevistas	1151	2009-01-13 12:03:24.977	0	264	264	0	0	0	NULL
+588	TIPO DE INFORMACIÓN	6469	0	4	1	493	Homenajes	1151	2009-01-13 12:03:39.053	0	264	264	0	0	0	NULL
+588	TIPO DE INFORMACIÓN	6470	0	5	1	494	Enlaces de Interés	1151	2009-01-13 12:04:00.477	0	264	264	0	1	7	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6577	0	6	1	524	Revistas	1151	2009-03-18 08:47:18.307	48	376	376	0	1	3	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6578	0	7	1	525	Artículos	1151	2009-03-18 08:47:32.667	48	376	376	0	0	0	NULL
+588	TIPO DE INFORMACIÓN	6672	0	8	1	540	Artículos	1151	2009-04-17 11:40:54.673	8	8	8	0	1	1	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6683	0	9	1	543	Usos de los minerales	917	2009-04-21 01:58:17.453	8	8	8	0	1	2	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6700	0	10	1	546	Historia	1151	2009-04-22 13:51:15.720	40	40	40	0	1	19	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6701	0	11	1	547	Mapas	1151	2009-04-22 14:12:33.987	40	40	40	0	1	5	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6735	0	12	1	568	Boletín	1151	2009-04-23 09:56:50.850	40	40	40	0	0	0	NULL
+588	TIPO DE INFORMACIÓN	6736	0	13	1	569	Croquis	1151	2009-04-23 09:58:07.147	40	40	40	0	1	3	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6737	0	14	1	570	Reportaje	1151	2009-04-23 10:00:23.510	40	40	40	0	2	12	26:Contenido Web | 29:Foto minerales
+588	TIPO DE INFORMACIÓN	6738	0	15	1	571	Vídeos	1151	2009-04-23 10:01:42.323	40	40	40	0	1	2	26:Contenido Web
+588	TIPO DE INFORMACIÓN	6739	0	16	1	572	Manuales	1151	2009-04-23 10:01:58.350	8	8	8	0	0	0	NULL
+588	TIPO DE INFORMACIÓN	6740	0	17	1	573	Galerías Fotográficas	1151	2009-04-23 10:03:18.460	40	40	40	0	2	78	26:Contenido Web | 29:Foto minerales
+588	TIPO DE INFORMACIÓN	6751	0	18	1	580	Minas	1151	2009-04-27 10:42:10.670	40	40	40	0	1	13	26:Contenido Web
+588	TIPO DE INFORMACIÓN	7248	0	19	1	714	Servicios	1151	2009-10-14 14:16:00.540	32	32	32	0	1	6	26:Contenido Web
+588	TIPO DE INFORMACIÓN	8417	0	20	1	1690	Estudio	917	2010-06-25 19:40:30.873	0	16	16	0	1	1	26:Contenido Web
+589	SECCIONES ANTIGUAS	6330	0	1	1	484	Principal	1151	2008-10-31 13:33:45.140	0	6076	6076	0	2	15	26:Contenido Web | 27:Eventos
+589	SECCIONES ANTIGUAS	6516	0	2	1	503	Portada	1151	2009-01-20 12:58:52.780	256	4352	4352	0	1	5	26:Contenido Web
+589	SECCIONES ANTIGUAS	6517	0	3	1	504	Programa	1151	2009-01-20 13:42:51.937	0	256	256	0	2	18	3:Recursos didácticos | 26:Contenido Web
+589	SECCIONES ANTIGUAS	6652	0	4	1	537	Galería de fotos	1151	2009-03-26 09:42:26.067	48	376	376	0	2	17	26:Contenido Web | 29:Foto minerales
+589	SECCIONES ANTIGUAS	6894	0	5	1	594	sección principal	916	2009-07-14 15:13:57.277	2040	6136	6136	0	2	19	3:Recursos didácticos | 26:Contenido Web
+589	SECCIONES ANTIGUAS	6895	0	6	1	595	Sección segundo nivel	916	2009-07-14 15:14:31.183	2040	6136	6136	0	2	23	3:Recursos didácticos | 26:Contenido Web
+589	SECCIONES ANTIGUAS	6896	0	7	1	596	Sección tercer nivel	916	2009-07-14 15:15:11.493	2040	2040	2040	0	2	15	3:Recursos didácticos | 26:Contenido Web
+589	SECCIONES ANTIGUAS	6994	0	8	1	695	Turismo Activo	1927	2009-08-13 10:27:49.170	0	32	32	0	1	6	26:Contenido Web
+589	SECCIONES ANTIGUAS	7281	0	9	1	717	Próximas actividades	917	2009-10-23 17:48:52.263	32	32864	32864	0	2	4	3:Recursos didácticos | 26:Contenido Web
+589	SECCIONES ANTIGUAS	7284	0	10	1	718	Colecciones Mineras	1151	2009-10-29 13:15:35.807	0	32	32	0	1	6	26:Contenido Web
+589	SECCIONES ANTIGUAS	7286	0	11	1	720	Noticias Hiendelaencina	916	2009-10-30 12:08:46.523	32	32	32	0	1	6	26:Contenido Web
+589	SECCIONES ANTIGUAS	7287	0	12	1	721	Noticias Navasfrias	916	2009-10-30 12:09:10.103	32	32	32	0	1	16	26:Contenido Web
+589	SECCIONES ANTIGUAS	7291	0	13	1	722	Portada INICIO	1363	2009-11-02 10:54:39.960	32	32	32	0	0	0	NULL
+589	SECCIONES ANTIGUAS	7292	0	14	1	723	Sección Segundo Nivel INICIO	1363	2009-11-02 10:55:18.820	32	32	32	0	1	2	26:Contenido Web
+589	SECCIONES ANTIGUAS	7293	0	15	1	724	Sección tercer nivel INICIO	1363	2009-11-02 10:55:50.290	32	32	32	0	1	2	26:Contenido Web
+589	SECCIONES ANTIGUAS	7550	0	16	1	967	Noticias Bustarviejo	916	2010-01-14 10:57:30.740	32	32	32	0	2	2	26:Contenido Web | 29:Foto minerales
+589	SECCIONES ANTIGUAS	7582	0	17	1	1030	Noticias INICIO	1363	2010-01-15 12:38:09.880	32	32	32	0	1	3	26:Contenido Web
+589	SECCIONES ANTIGUAS	8382	0	18	1	1604	Últimas Aportaciones	916	2010-06-02 09:47:53.107	16	16	16	0	2	6	26:Contenido Web | 30:Crónica
+590	EVENTOS	6332	0	1	1	486	Jornadas	917	2008-11-11 12:52:09.380	0	1980	1980	0	1	8	26:Contenido Web
+590	EVENTOS	6471	0	2	1	495	Conferencias	1151	2009-01-13 12:05:08.930	256	264	264	0	1	8	26:Contenido Web
+590	EVENTOS	6472	0	3	1	496	Visitas	1151	2009-01-13 12:05:24.383	0	264	264	0	2	5	26:Contenido Web | 27:Eventos
+590	EVENTOS	6473	0	4	1	497	Excursiones	1151	2009-01-13 12:05:40.320	0	8	8	0	2	16	26:Contenido Web | 30:Crónica
+590	EVENTOS	6474	0	5	1	498	Homenajes	1151	2009-01-13 12:05:55.900	0	8	8	0	0	0	NULL
+590	EVENTOS	6533	0	6	1	506	Talleres	1151	2009-01-22 08:20:37.643	0	256	256	0	3	65	3:Recursos didácticos | 26:Contenido Web | 27:Eventos
+590	EVENTOS	6534	0	7	1	507	Homenajes	1151	2009-01-22 08:20:59.253	0	256	256	0	0	0	NULL
+590	EVENTOS	6536	0	8	1	508	Concurso	1151	2009-01-23 08:59:25.237	0	256	256	0	1	1	26:Contenido Web
+590	EVENTOS	6574	0	9	1	521	Talleres	1151	2009-03-18 08:46:28.510	16	16	16	0	1	3	27:Eventos
+590	EVENTOS	6575	0	10	1	522	Excursiones	1151	2009-03-18 08:46:43.027	48	48	48	0	2	21	26:Contenido Web | 27:Eventos
+590	EVENTOS	6576	0	11	1	523	Visitas	1151	2009-03-18 08:46:57.463	16	16	16	0	2	5	26:Contenido Web | 27:Eventos
+590	EVENTOS	6608	0	12	1	528	Próximas Excursiones	1151	2009-03-20 13:00:48.400	16	16	16	0	1	1	26:Contenido Web
+590	EVENTOS	6741	0	13	1	574	Ferias	1151	2009-04-23 10:19:15.190	8	8	8	0	1	1	3:Recursos didácticos
+590	EVENTOS	6742	0	14	1	575	Exposiciones	1151	2009-04-23 10:19:35.623	40	40	40	0	1	1	26:Contenido Web
+590	EVENTOS	6818	0	15	1	584	Exposiciones	1151	2009-06-18 10:07:56.423	256	256	256	0	1	4	26:Contenido Web
+590	EVENTOS	6820	0	16	1	585	Actividades	1151	2009-06-18 10:31:50.110	256	256	256	0	1	1	26:Contenido Web
+590	EVENTOS	6863	0	17	1	592	Eventos de Evenweb	1151	2009-06-25 13:49:31.950	256	256	256	0	2	18	3:Recursos didácticos | 26:Contenido Web
+590	EVENTOS	8842	0	18	1	1720	Visitas de Colegios	2596	2010-10-25 14:03:55.223	256	256	256	0	0	0	NULL
+590	EVENTOS	8860	0	19	1	1736	Presentación Municipios	2596	2010-10-26 11:30:57.600	0	256	256	0	1	4	26:Contenido Web
+591	ENTIDADES	6457	0	1	1	488	Asociaciones	1151	2009-01-12 10:53:35.087	0	1980	1980	0	3	25	3:Recursos didácticos | 26:Contenido Web | 30:Crónica
+591	ENTIDADES	6463	0	2	1	489	Museos	1151	2009-01-13 10:02:27.023	0	8	8	0	2	32	3:Recursos didácticos | 29:Foto minerales
+591	ENTIDADES	6466	0	3	1	491	Institutos	1151	2009-01-13 11:38:33.507	0	8	8	0	2	3	3:Recursos didácticos | 26:Contenido Web
+591	ENTIDADES	6478	0	4	1	502	Vendedores marzo 2009	1151	2009-01-14 08:55:35.383	0	256	256	0	1	24	26:Contenido Web
+591	ENTIDADES	6686	0	5	1	544	Expositores	1151	2009-04-21 10:29:38.017	128	128	128	0	1	44	26:Contenido Web
+591	ENTIDADES	8843	0	6	1	1721	Mineral 2.0	2596	2010-10-25 14:06:02.587	256	256	256	0	1	9	26:Contenido Web
+591	ENTIDADES	8844	0	7	1	1722	Cristales Virtuales 3.0	2596	2010-10-25 14:06:22.893	256	256	256	0	1	7	26:Contenido Web
+591	ENTIDADES	8845	0	8	1	1723	Museo de Minas	2596	2010-10-25 14:06:47.133	256	256	256	0	1	10	26:Contenido Web
+597	menu expominerales	9088	6826	1	1	1779	Exposición de Meteoritos	1151	2011-10-13 18:55:18.187	256	256	256	0	1	1	29:Foto minerales
+597	menu expominerales	8909	8897	1	1	1750	EL MISTERIO DE LOS CRISTALES GIGANTES	2596	2010-11-11 13:40:48.307	256	256	256	0	1	7	29:Foto minerales
+599	menú asociaciones	6654	0	3	1	523	Visitas	1151	2009-03-18 08:46:57.463	16	16	16	0	2	5	26:Contenido Web | 27:Eventos
+599	menú asociaciones	6653	0	5	1	537	Galería de fotos	1151	2009-03-26 09:42:26.067	48	376	376	0	2	17	26:Contenido Web | 29:Foto minerales
+599	menú asociaciones	6597	6586	2	0	482	Cronicas	1151	2008-10-31 13:21:33.203	0	1724	1724	8	2	43	26:Contenido Web | 30:Crónica
+599	menú asociaciones	6603	6586	3	1	525	Artículos	1151	2009-03-18 08:47:32.667	48	376	376	0	0	0	NULL
+599	menú asociaciones	6664	6603	1	1	539	Los Minerales en la naturaleza	1151	2009-04-02 13:50:49.047	16	16	16	0	1	1	26:Contenido Web
+599	menú asociaciones	8421	8419	1	1	522	Excursiones	1151	2009-03-18 08:46:43.027	48	48	48	0	2	21	26:Contenido Web | 27:Eventos
+600	Repercusión en los medios	6559	0	1	1	511	Repercusión	1151	2009-02-19 10:38:14.870	256	256	256	0	1	55	26:Contenido Web
+600	Repercusión en los medios	8846	0	2	1	1724	Prensa Escrita	2596	2010-10-25 14:09:21.203	256	256	256	0	0	0	NULL
+600	Repercusión en los medios	8847	0	3	1	1725	Radio	2596	2010-10-25 14:09:36.137	256	256	256	0	0	0	NULL
+600	Repercusión en los medios	8848	0	4	1	1726	TV	2596	2010-10-25 14:09:52.347	256	256	256	0	0	0	NULL
+600	Repercusión en los medios	8849	0	5	1	1727	Medios Digitales	2596	2010-10-25 14:10:15.633	256	256	256	0	0	0	NULL
+601	PARTICIPANTES	6567	0	4	1	517	Colegios	1151	2009-03-11 10:56:10.407	256	256	256	0	0	0	NULL
+602	REVISTAS	6599	0	1	1	526	Azogue	1151	2009-03-20 09:38:13.133	16	376	376	0	1	3	26:Contenido Web
+602	REVISTAS	6600	0	2	1	527	Bocamina	1151	2009-03-20 09:38:34.837	16	376	376	0	0	0	NULL
+602	REVISTAS	6663	0	3	1	539	Los Minerales en la naturaleza	1151	2009-04-02 13:50:49.047	16	16	16	0	1	1	26:Contenido Web
+604	ACCIÓN	6640	0	1	1	535	Error	917	2009-03-22 13:05:52.760	8	8	8	0	1	2	26:Contenido Web
+604	ACCIÓN	6641	0	2	1	529	Tareas	917	2009-03-22 11:58:05.010	0	0	8	0	2	6	24:Tareas | 26:Contenido Web
+605	ESTADO	6642	0	1	1	533	Pendiente	917	2009-03-22 12:02:36.617	8	4120	4120	0	1	12	26:Contenido Web
+605	ESTADO	6643	0	2	1	534	Finalizado	917	2009-03-22 12:15:32.413	8	4120	4120	0	1	11	26:Contenido Web
+606	Documenos Internos	6655	0	1	1	538	Protocolo	917	2009-03-27 01:34:36.347	16	2064	2064	0	1	10	26:Contenido Web
+608	menú	6689	0	1	1	544	Expositores	1151	2009-04-21 10:29:38.017	128	128	128	0	1	44	26:Contenido Web
+609	MUNICIPIOS ASOCIADOS	7242	0	1	1	712	Burguillos del Cerro	917	2009-10-14 01:38:46.057	4128	4128	4128	0	2	35	26:Contenido Web | 29:Foto minerales
+609	MUNICIPIOS ASOCIADOS	6725	0	2	1	559	Bustarviejo	1151	2009-04-23 09:19:52.757	4136	4136	4136	0	2	149	26:Contenido Web | 29:Foto minerales
+609	MUNICIPIOS ASOCIADOS	7241	0	3	1	713	El Cabaco	917	2009-10-14 01:38:57.320	4128	4128	4128	0	0	0	NULL
+609	MUNICIPIOS ASOCIADOS	6699	0	4	1	545	Hiendelaencina	1151	2009-04-22 13:43:56.487	4136	4136	4136	0	2	71	26:Contenido Web | 29:Foto minerales
+609	MUNICIPIOS ASOCIADOS	7244	0	5	1	710	La Nava de Jadraque	917	2009-10-14 01:38:18.430	4128	4128	4128	0	0	0	NULL
+609	MUNICIPIOS ASOCIADOS	6726	0	6	1	560	Navasfrías	1151	2009-04-23 09:20:11.847	4136	4136	4136	0	2	147	26:Contenido Web | 29:Foto minerales
+609	MUNICIPIOS ASOCIADOS	7243	0	7	1	711	Minglanilla	917	2009-10-14 01:38:32.273	4128	4128	4128	0	1	1	26:Contenido Web
+609	MUNICIPIOS ASOCIADOS	7257	0	8	1	716	Inicio	916	2009-10-16 11:22:19.300	32	32	32	0	1	15	26:Contenido Web
+609	MUNICIPIOS ASOCIADOS	8925	0	9	1	1760	Osa de la Vega	2596	2010-11-30 10:13:42.873	0	32	32	0	2	41	26:Contenido Web | 29:Foto minerales
+611	COMISIONES	6706	0	1	1	551	Vocalía Excursiones	917	2009-04-22 17:51:11.423	0	2048	2048	0	4	15	13:Foro | 15:Avisos | 24:Tareas | 26:Contenido Web
+611	COMISIONES	6713	0	2	1	555	Mineral 2.0	917	2009-04-23 01:22:36.690	0	2048	2048	0	1	1	13:Foro
+611	COMISIONES	6714	0	3	1	556	Vocalía Económica	917	2009-04-23 01:23:15.720	0	2048	2048	0	1	1	13:Foro
+611	COMISIONES	8287	0	4	1	1586	Vocalía de Socios	917	2010-04-15 17:58:50.117	0	2048	2048	0	1	1	26:Contenido Web
+611	COMISIONES	8288	0	5	1	1588	Vocalía Captación	917	2010-04-15 18:00:02.180	0	2048	2048	0	1	1	26:Contenido Web
+611	COMISIONES	8289	0	6	1	1589	Vocalía Comunicación	917	2010-04-15 18:00:27.197	0	2048	2048	0	1	1	26:Contenido Web
+611	COMISIONES	8290	0	7	1	1590	Vocalía Organización y Relaciones Institucionales	917	2010-04-15 18:01:17.713	0	2048	2048	0	1	1	26:Contenido Web
+614	ESTADO	6708	0	1	1	552	Propuesta	917	2009-04-22 18:36:02.453	0	2048	2048	0	2	2	15:Avisos | 26:Contenido Web
+614	ESTADO	6710	0	2	1	553	Aprobado Comisión	917	2009-04-22 18:36:21.797	0	2048	2048	0	0	0	NULL
+614	ESTADO	6709	0	3	1	554	Aprobado Junta	917	2009-04-22 18:36:42.093	0	2048	2048	0	2	3	24:Tareas | 26:Contenido Web
+617	JUNTA DIRECTIVA	8301	8300	1	1	581	Acta	917	2009-04-30 21:05:41.853	0	2048	2048	0	2	4	24:Tareas | 26:Contenido Web
+619	ASOCIACIONES PARTICIPANTES	6721	0	1	1	479	GMM	917	2008-10-02 10:53:43.897	4	1980	1980	0	2	27	26:Contenido Web | 27:Eventos
+620	EVENTOS ASOCIADOS	6723	0	1	1	557	Expominerales	1151	2009-04-23 09:18:44.817	8	8	8	0	1	9	26:Contenido Web
+620	EVENTOS ASOCIADOS	6724	0	2	1	558	Exponatura	1151	2009-04-23 09:19:03.750	8	8	8	0	0	0	NULL
+621	REFERENCIA HISTÓRICA	6730	0	2	1	564	Minera	1151	2009-04-23 09:26:45.740	40	40	40	0	1	11	26:Contenido Web
+623	TIPO DE DOCUMENTO	6773	0	1	1	581	Acta	917	2009-04-30 21:05:41.853	0	2048	2048	0	2	4	24:Tareas | 26:Contenido Web
+623	TIPO DE DOCUMENTO	6776	0	2	1	582	fotografía	917	2009-04-30 21:14:47.200	0	2048	2048	0	1	1	26:Contenido Web
+623	TIPO DE DOCUMENTO	8306	0	3	1	1596	Comunicados	917	2010-04-16 19:18:52.820	0	0	2048	0	1	1	26:Contenido Web
+625	EXPOMINERALES MARZO 2009	6834	0	1	1	586	Programa	1151	2009-06-18 17:25:03.707	256	256	256	0	1	1	26:Contenido Web
+625	EXPOMINERALES MARZO 2009	6835	0	2	1	587	Total de Actividades	1151	2009-06-18 17:29:59.173	256	256	256	0	1	10	26:Contenido Web
+625	EXPOMINERALES MARZO 2009	6836	0	3	1	588	Talleres Marzo 2009	1151	2009-06-18 17:30:37.127	256	256	256	0	1	6	26:Contenido Web
+625	EXPOMINERALES MARZO 2009	6837	0	4	1	589	Visitas Marzo 2009	1151	2009-06-18 17:30:54.160	256	256	256	0	1	4	26:Contenido Web
+625	EXPOMINERALES MARZO 2009	6838	0	5	1	590	Conferencias Marzo 2009	1151	2009-06-18 17:31:09.817	256	256	256	0	0	0	NULL
+625	EXPOMINERALES MARZO 2009	6841	0	6	1	591	Aviso Inscrpciones 2009	1151	2009-06-18 18:12:44.110	256	256	256	0	1	1	26:Contenido Web
+626	Nombre del mineral	7294	0	1	1	726	ACANTITA	1151	2009-12-16 08:46:15.827	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7295	0	2	1	727	ACTINOLITA	1151	2009-12-16 08:46:49.483	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7296	0	3	1	728	ANATASA	1151	2009-12-16 08:49:04.437	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7297	0	4	1	729	ANDALUCITA	1151	2009-12-16 08:50:04.500	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7298	0	5	1	730	ANGLESITA	1151	2009-12-16 08:50:59.500	10	10	10	0	4	7	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7299	0	6	1	731	ANHIDRITA	1151	2009-12-16 08:51:53.827	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7300	0	7	1	732	ANKERITA	1151	2009-12-16 08:52:43.280	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7302	0	9	1	734	ANTIMONITA o ESTIBINA	1151	2009-12-16 08:54:08.827	10	10	10	0	3	4	26:Contenido Web | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7303	0	10	1	735	APATITO	1151	2009-12-16 08:54:42.153	10	10	10	0	5	12	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7304	0	11	1	736	APOFILITA	1151	2009-12-16 08:57:10.750	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7305	0	12	1	737	ARAGONITO	1151	2009-12-16 08:58:14.560	10	10	10	0	5	26	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7306	0	13	1	738	ARSÉNICO	1151	2009-12-16 08:59:06.233	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7307	0	14	1	739	ARSENOPIRITA	1151	2009-12-16 08:59:52.623	10	10	10	0	4	9	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7308	0	15	1	740	ATACAMITA	1151	2009-12-16 09:00:54.140	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7309	0	16	1	741	AUGITA	1151	2009-12-16 09:01:48.013	10	10	10	0	3	3	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7310	0	17	1	742	AURICALCITA	1151	2009-12-16 09:02:20.043	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7311	0	18	1	743	AUTUNITA	1151	2009-12-16 09:02:55.310	10	10	10	0	4	5	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7312	0	19	1	744	AZUFRE	1151	2009-12-16 09:03:26.233	10	10	10	0	4	14	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7313	0	20	1	745	AZURITA	1151	2009-12-16 09:04:56.750	10	10	10	0	4	19	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7314	0	21	1	746	BARITA o BARITINA	1151	2009-12-16 09:06:35.827	10	10	10	0	4	17	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7315	0	22	1	747	MALAQUITA	1151	2009-12-16 09:07:07.403	10	10	10	0	5	20	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7317	0	24	1	749	BERILO	1151	2009-12-16 09:09:29.670	10	10	10	0	4	11	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7318	0	25	1	750	BIOTITA	1151	2009-12-16 09:11:02.467	10	10	10	0	4	10	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7319	0	26	1	751	BISMUTO	1151	2009-12-16 09:11:30.513	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7320	0	27	1	752	BLENDA o ESFARELITA	1151	2009-12-16 09:12:28.043	10	10	10	0	4	28	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7324	0	29	1	756	BÓRAX	1151	2009-12-16 09:17:11.030	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7325	0	30	1	757	BORNITA	1151	2009-12-16 09:17:51.077	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7326	0	31	1	758	BOURNONITA	1151	2009-12-16 09:18:38.857	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7327	0	32	1	759	CALCANTITA	1151	2009-12-16 09:20:50.420	10	10	10	0	4	8	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7328	0	33	1	760	CALCITA	1151	2009-12-16 09:21:28.373	10	10	10	0	5	52	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7330	0	35	1	762	CALCOPIRITA	1151	2009-12-16 09:28:02.250	10	10	10	0	4	14	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7331	0	36	1	763	CALCOSINA o CALCOCITA	1151	2009-12-16 09:29:28.983	10	10	10	0	4	8	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7332	0	37	1	764	CAOLINITA	1151	2009-12-16 09:30:41.513	10	10	10	0	4	7	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7333	0	38	1	765	CARNALITA	1151	2009-12-16 09:31:40.827	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7334	0	39	1	766	CASITERITA	1151	2009-12-16 09:32:13.467	10	10	10	0	4	15	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7335	0	40	1	767	CELESTINA	1151	2009-12-16 09:35:23.013	10	10	10	0	4	10	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7336	0	41	1	768	CERUSITA	1151	2009-12-16 09:36:32.437	10	10	10	0	4	12	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7337	0	42	1	769	CERVANTITA	1151	2009-12-16 09:37:22.170	10	10	10	0	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7338	0	43	1	770	CHABACITA	1151	2009-12-16 09:38:00.890	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7339	0	44	1	771	CHAROITA	1151	2009-12-16 09:39:17.780	10	10	10	0	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7340	0	45	1	772	CIANITA o DISTENA	1151	2009-12-16 09:39:53.890	10	10	10	0	3	7	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7341	0	46	1	773	CINABRIO	1151	2009-12-16 09:40:29.700	10	10	10	0	3	15	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7342	0	47	1	774	CIRCÓN	1151	2009-12-16 09:44:13.013	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7343	0	48	1	775	CLINOCLORO	1151	2009-12-16 09:44:41.733	10	10	10	0	2	4	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7345	0	50	1	777	CLORITA	1151	2009-12-16 09:46:10.123	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7346	0	51	1	778	COBALTITA	1151	2009-12-16 09:46:54.763	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7347	0	52	1	779	COBRE	1151	2009-12-16 09:47:48.950	10	10	10	0	5	20	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7348	0	53	1	780	COLEMANITA	1151	2009-12-16 09:51:18.670	10	10	10	0	2	4	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7350	0	55	1	782	CORDIERITA	1151	2009-12-16 09:52:53.123	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7351	0	56	1	783	CORINDÓN	1151	2009-12-16 09:54:28.717	10	10	10	0	4	9	28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7352	0	57	1	784	COVELLINA	1151	2009-12-16 09:56:10.607	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7353	0	58	1	785	CRISOBERILO	1151	2009-12-16 09:56:51.733	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7354	0	59	1	786	CRISOCOLA	1151	2009-12-16 09:57:26.000	10	10	10	0	4	7	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7355	0	60	1	787	CROCOITA	1151	2009-12-16 09:57:59.590	10	10	10	0	3	8	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7356	0	61	1	788	CROMITA	1151	2009-12-16 09:59:32.530	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7357	0	62	1	789	CUARZO	1151	2009-12-16 10:00:47.217	10	10	10	0	6	87	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios | 37:Zonas
+626	Nombre del mineral	7358	0	63	1	790	CUMMINGTONITA	1151	2009-12-16 10:10:23.030	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7359	0	64	1	791	CUPRITA	1151	2009-12-16 10:10:58.327	10	10	10	0	4	6	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7360	0	65	1	792	DANBURITA	1151	2009-12-16 10:12:02.390	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7361	0	66	1	793	DATOLITA	1151	2009-12-16 10:12:29.890	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7362	0	67	1	794	DIAMANTE	1151	2009-12-16 10:13:10.780	10	10	10	0	4	6	28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7363	0	68	1	795	DIOPSIDO	1151	2009-12-16 10:14:18.890	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7364	0	69	1	796	DIOPTASA	1151	2009-12-16 10:15:28.403	10	10	10	0	3	10	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7366	0	71	1	798	DOLOMITA	1151	2009-12-16 10:17:34.687	10	10	10	0	4	10	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7367	0	72	1	799	DRAVITA	1151	2009-12-16 10:20:05.577	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7369	0	74	1	801	ENARGITA	1151	2009-12-16 10:21:24.590	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7370	0	75	1	802	ENSTATITA	1151	2009-12-16 10:22:25.437	10	10	10	0	2	4	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7371	0	76	1	803	EPIDOTA	1151	2009-12-16 10:23:43.733	10	10	10	0	3	7	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7372	0	77	1	804	EPSOMITA	1151	2009-12-16 10:25:47.840	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7373	0	78	1	805	ERITRINA	1151	2009-12-16 10:26:44.983	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7375	0	79	1	807	ESFEROCOBALTITA	1151	2009-12-16 10:47:22.093	10	10	10	0	2	5	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7376	0	80	1	808	ESPINELA	1151	2009-12-16 10:48:26.810	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7377	0	81	1	809	ESPODUMENA	1151	2009-12-16 10:49:25.920	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7378	0	82	1	810	ESTAUROLITA	1151	2009-12-16 10:50:18.640	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7380	0	84	1	812	ESTILBITA	1151	2009-12-16 10:53:25.983	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7381	0	85	1	813	FENAQUITA	1151	2009-12-16 11:22:56.123	10	10	10	0	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7382	0	86	1	814	FERBERITA	1151	2009-12-16 11:23:30.327	10	10	10	0	2	4	26:Contenido Web | 29:Foto minerales
+626	Nombre del mineral	7383	0	87	1	815	FLOGOPITA	1151	2009-12-16 11:24:56.250	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7384	0	88	1	816	FLUORITA	1151	2009-12-16 11:25:38.997	10	10	10	0	6	45	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios | 37:Zonas
+626	Nombre del mineral	7385	0	89	1	817	FRANKLINITA	1151	2009-12-16 13:14:15.983	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7386	0	90	1	818	FREIESLEBENITA	1151	2009-12-16 13:15:28.030	10	10	10	0	4	12	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7387	0	91	1	819	GALENA	1151	2009-12-16 13:17:49.623	10	10	10	0	5	30	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7388	0	92	1	820	GIGANTOLITA	1151	2009-12-16 13:20:34.390	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7389	0	93	1	821	GLAUBERITA	1151	2009-12-16 13:21:36.123	10	10	10	0	4	6	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7390	0	94	1	822	GOETHITA	1151	2009-12-16 13:22:16.357	10	10	10	0	4	15	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7391	0	95	1	823	GRAFITO	1151	2009-12-16 13:25:29.873	10	10	10	0	5	24	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7392	0	96	1	824	GRANATE	1151	2009-12-16 13:27:19.343	10	10	10	0	4	20	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7393	0	97	1	825	GRUNERITA	1151	2009-12-16 13:31:07.950	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7394	0	98	1	826	HALITA	1151	2009-12-16 13:31:45.827	10	10	10	0	4	10	28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7395	0	99	1	827	HEDENBERGITA	1151	2009-12-16 13:33:52.670	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7396	0	100	1	828	HEMATITES	1151	2009-12-16 13:50:51.700	10	10	10	0	5	11	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7397	0	101	1	829	HEMIMORFITA	1151	2009-12-16 13:52:16.043	10	10	10	0	4	9	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7398	0	102	1	830	HEULANDITA	1151	2009-12-16 13:53:11.293	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7399	0	103	1	831	HIERRO	1151	2009-12-16 13:54:36.513	10	10	10	0	4	7	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7400	0	104	1	832	HORNBLENDA	1151	2009-12-16 13:55:09.483	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7401	0	105	1	833	HÜBNERITA	1151	2009-12-16 13:56:31.513	10	10	10	0	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7402	0	106	1	834	VESUBIANA O IDOCRASA	1151	2009-12-16 13:57:03.340	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7403	0	107	1	835	ILMENITA	1151	2009-12-16 13:58:45.123	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7408	0	108	1	837	INESITA	1151	2009-12-22 08:06:59.380	10	10	10	0	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7409	0	109	1	838	IODARGIRITA	1151	2009-12-22 08:08:25.707	10	10	10	0	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7410	0	110	1	839	JADEITA	1151	2009-12-22 08:08:58.660	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7411	0	111	1	840	JAMESONITA	1151	2009-12-22 08:09:32.457	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7413	0	113	1	842	KONSBERGITA	1151	2009-12-22 08:11:44.410	10	10	10	0	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7414	0	114	1	843	LAPISLÁZULI	1151	2009-12-22 08:12:20.223	10	10	10	0	2	4	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7415	0	115	1	844	LAUMONITA	1151	2009-12-22 08:12:51.410	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7416	0	116	1	845	LAZURITA	1151	2009-12-22 08:13:55.740	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7417	0	117	1	846	LEPIDOLITA	1151	2009-12-22 08:14:39.363	10	10	10	0	4	7	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7418	0	118	1	847	LEUCITA	1151	2009-12-22 08:15:14.300	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7419	0	119	1	848	LINARITA	1151	2009-12-22 08:16:37.363	10	10	10	0	3	6	26:Contenido Web | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7420	0	120	1	849	MAGNESITA	1151	2009-12-22 08:17:57.723	10	10	10	0	4	6	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7421	0	121	1	850	MAGNETITA	1151	2009-12-22 08:19:46.160	10	10	10	0	4	19	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7422	0	122	1	851	MANGANITA	1151	2009-12-22 08:25:31.520	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7423	0	123	1	852	MARCASITA	1151	2009-12-22 08:27:03.910	10	10	10	0	4	8	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7424	0	124	1	853	MERCURIO	1151	2009-12-22 08:28:53.723	10	10	10	0	4	9	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7425	0	125	1	854	MICROCLINA	1151	2009-12-22 08:30:36.990	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7426	0	126	1	855	MILERITA	1151	2009-12-22 08:30:51.347	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7427	0	127	1	856	MIMETITA	1151	2009-12-22 08:30:57.630	10	10	10	0	4	8	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7428	0	128	1	858	MOLIBDENITA	1151	2009-12-22 08:37:36.800	10	10	10	0	3	8	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7429	0	129	1	859	MONACITA	1151	2009-12-22 08:39:49.347	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7430	0	130	1	860	MOSCOVITA	1151	2009-12-22 08:40:35.537	10	10	10	0	4	10	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7431	0	131	1	861	NATROLITA	1151	2009-12-22 08:41:37.723	10	10	10	0	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7432	0	132	1	862	NEFELINA	1151	2009-12-22 08:42:16.037	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7433	0	133	1	863	NIQUELINA	1151	2009-12-22 08:44:00.393	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7435	0	135	1	865	OBSIDIANA	1151	2009-12-22 08:46:53.753	10	10	10	0	2	4	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7436	0	136	1	866	OKENITA	1151	2009-12-22 08:47:26.990	10	10	10	0	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7437	0	137	1	867	OLIVINO	1151	2009-12-22 08:48:02.363	10	10	10	0	3	12	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7438	0	138	1	868	ÓPALO	1151	2009-12-22 08:49:28.207	10	10	10	0	4	19	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7439	0	139	1	869	ORO	1151	2009-12-22 08:51:43.410	10	10	10	0	5	20	26:Contenido Web | 28:Minerales | 29:Foto minerales | 30:Crónica | 34:Enlaces
+626	Nombre del mineral	7440	0	140	1	870	OROPIMENTE	1151	2009-12-22 08:55:16.690	10	10	10	0	4	7	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7441	0	141	1	871	ORTOSA	1151	2009-12-22 08:56:50.050	10	10	10	0	4	15	28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7442	0	142	1	872	PENTLANDITA	1151	2009-12-22 08:58:13.380	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7443	0	143	1	873	PIRARGIRITA	1151	2009-12-22 08:59:05.613	10	10	10	0	4	12	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7444	0	144	1	874	PIRITA	1151	2009-12-22 09:02:29.050	10	10	10	0	4	53	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7445	0	145	1	875	PIROFILITA	1151	2009-12-22 09:06:03.957	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7446	0	146	1	876	PIROLUSITA	1151	2009-12-22 09:06:44.677	10	10	10	0	4	8	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7447	0	147	1	877	PIROMORFITA	1151	2009-12-22 09:08:17.847	10	10	10	0	4	17	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7448	0	148	1	878	PIRROTINA	1151	2009-12-22 09:17:07.300	10	10	10	0	3	7	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7449	0	149	1	879	ALBITA	1151	2009-12-22 09:19:13.440	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7450	0	150	1	880	ANORTITA	1151	2009-12-22 09:20:05.207	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7451	0	151	1	881	PLATA	1151	2009-12-22 09:20:51.207	10	10	10	0	4	19	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7452	0	152	1	882	PLATINO	1151	2009-12-22 09:24:49.550	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7453	0	153	1	883	PREHNITA	1151	2009-12-22 09:25:51.113	10	10	10	0	4	8	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7454	0	154	1	884	PROUSTITA	1151	2009-12-22 09:26:26.690	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7455	0	155	1	885	PSILOMELANO	1151	2009-12-22 09:28:01.473	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7457	0	157	1	887	REJALGAR	1151	2009-12-22 09:31:09.567	10	10	10	0	4	7	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7458	0	158	1	888	RODOCROSITA	1151	2009-12-22 09:32:34.037	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7459	0	159	1	889	RODONITA	1151	2009-12-22 09:33:58.003	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7460	0	160	1	890	RUTILO	1151	2009-12-22 09:34:31.567	10	10	10	0	3	7	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7461	0	161	1	891	SCHEELITA	1151	2009-12-22 09:37:09.630	10	10	10	0	4	9	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7462	0	162	1	892	SEPIOLITA	1151	2009-12-22 09:38:58.160	10	10	10	0	5	8	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7463	0	163	1	893	SERPENTINA	1151	2009-12-22 09:40:56.643	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7464	0	164	1	894	SIDERITA	1151	2009-12-22 09:43:43.940	10	10	10	0	4	10	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7465	0	165	1	895	SILLIMANITA	1151	2009-12-22 09:45:25.613	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7466	0	166	1	896	SILVINA	1151	2009-12-22 09:47:07.847	10	10	10	0	3	8	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7467	0	167	1	897	SKUTTERUDITA	1151	2009-12-22 09:49:17.287	10	10	10	0	2	4	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7468	0	168	1	898	SMITHSONITA	1151	2009-12-22 09:50:08.037	10	10	10	0	3	9	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7469	0	169	1	899	SODALITA	1151	2009-12-22 09:52:32.567	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7470	0	170	1	900	TALCO	1151	2009-12-22 09:53:17.347	10	10	10	0	5	9	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7471	0	171	1	901	TANTALITA	1151	2009-12-22 09:54:01.207	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7472	0	172	1	902	TENNANTITA	1151	2009-12-22 09:56:25.800	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7473	0	173	1	903	TETRAEDRITA	1151	2009-12-22 09:57:03.457	10	10	10	0	4	9	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7474	0	174	1	904	THENARDITA	1151	2009-12-22 10:14:14.130	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7475	0	175	1	905	TOPACIO	1151	2009-12-22 10:16:29.113	10	10	10	0	4	9	28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios
+626	Nombre del mineral	7476	0	176	1	906	TORBERNITA	1151	2009-12-22 10:51:45.067	10	10	10	0	4	7	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7477	0	177	1	907	TREMOLITA	1151	2009-12-22 10:53:57.457	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7478	0	178	1	908	TRONA	1151	2009-12-22 10:55:29.550	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7479	0	179	1	909	TURMALINA	1151	2009-12-22 10:56:08.283	10	10	10	0	3	8	26:Contenido Web | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7480	0	180	1	910	CHORLO	1151	2009-12-22 10:57:30.190	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7481	0	181	1	911	ELBAITA	1151	2009-12-22 10:58:13.050	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7482	0	182	1	912	RUBELITA	1151	2009-12-22 10:59:54.410	10	10	10	0	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7483	0	183	1	913	TURQUESA	1151	2009-12-22 11:00:40.427	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7484	0	184	1	914	ULEXITA	1151	2009-12-22 11:01:27.020	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7485	0	185	1	915	URANINITA	1151	2009-12-22 11:10:33.207	10	10	10	0	4	9	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7486	0	186	1	916	VANADINITA	1151	2009-12-22 11:12:23.003	10	10	10	0	3	10	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7487	0	187	1	918	VIVIANITA	1151	2009-12-22 11:15:44.317	10	10	10	0	3	6	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7488	0	188	1	919	WOLFRAMITA	1151	2009-12-22 11:18:01.143	10	10	10	0	5	8	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 37:Zonas
+626	Nombre del mineral	7489	0	189	1	920	VOLTAITA	1151	2009-12-22 11:18:44.270	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7490	0	190	1	921	WAVELLITA	1151	2009-12-22 11:19:39.520	10	10	10	0	3	4	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7491	0	191	1	922	WERNERITA	1151	2009-12-22 11:20:24.723	10	10	10	0	2	4	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7492	0	192	1	923	WOLLASTONITA	1151	2009-12-22 11:23:35.457	10	10	10	0	3	5	28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7493	0	193	1	924	WULFENITA	1151	2009-12-22 11:25:44.240	10	10	10	0	4	7	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7494	0	194	1	925	XILÓPALO	1151	2009-12-22 11:27:37.177	10	10	10	0	2	2	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	7495	0	195	1	926	YESO	1151	2009-12-22 11:28:14.020	10	10	10	0	6	55	26:Contenido Web | 28:Minerales | 29:Foto minerales | 34:Enlaces | 35:Escenarios | 37:Zonas
+626	Nombre del mineral	7496	0	196	1	927	ZOISITA	1151	2009-12-22 11:34:45.427	10	10	10	0	2	3	29:Foto minerales | 34:Enlaces
+626	Nombre del mineral	8376	0	197	1	1600	ADAMITA	916	2010-06-01 11:50:41.310	2	2	2	0	1	1	29:Foto minerales
+626	Nombre del mineral	8377	0	198	1	1601	LIMONITA	916	2010-06-01 11:51:24.793	2	2	2	0	1	1	29:Foto minerales
+626	Nombre del mineral	8378	0	199	1	1602	AESCHYNITA	916	2010-06-01 12:20:06.200	2	2	2	0	1	1	29:Foto minerales
+626	Nombre del mineral	8379	0	200	1	1603	ALUNÓGENO	916	2010-06-01 12:22:52.060	2	2	2	0	1	1	29:Foto minerales
+626	Nombre del mineral	9100	0	201	1	1781	VARISCITA	1151	2011-11-09 18:02:04.610	8	8	8	0	2	2	26:Contenido Web | 29:Foto minerales
+626	Nombre del mineral	9111	0	202	1	1782	BAVENITA	1151	2012-01-03 14:01:32.603	8	8	8	0	1	1	29:Foto minerales
+626	Nombre del mineral	9113	0	204	1	1784	VONSENITA	1151	2012-01-03 14:14:11.523	8	8	8	0	1	1	29:Foto minerales
+626	Nombre del mineral	9114	0	205	1	1785	LÖLLINGITA	1151	2012-01-03 14:18:12.883	8	8	8	0	1	1	29:Foto minerales
+626	Nombre del mineral	9135	0	208	1	1788	GERMANIO	3039	2012-03-09 22:16:34.400	8	8	8	0	1	1	26:Contenido Web
+626	Nombre del mineral	9136	0	209	1	1789	STOLZITA	1151	2012-05-19 13:18:35.690	8	8	8	0	1	1	26:Contenido Web
+626	Nombre del mineral	9155	0	210	1	1801	VILLAMANINITA	1151	2013-04-28 22:40:16.857	8	8	8	0	1	1	29:Foto minerales
+627	Color	6955	0	1	1	627	Azul	1070	2009-07-30 12:54:56.110	8	8	8	0	2	125	28:Minerales | 29:Foto minerales
+627	Color	6956	0	2	1	624	Naranja	1070	2009-07-30 12:53:43.627	8	8	8	0	2	43	28:Minerales | 29:Foto minerales
+627	Color	6957	0	3	1	626	Verde	1070	2009-07-30 12:54:37.253	8	8	8	0	2	187	28:Minerales | 29:Foto minerales
+627	Color	6958	0	4	1	659	Negro	1070	2009-07-30 13:42:27.987	8	8	8	0	2	164	28:Minerales | 29:Foto minerales
+627	Color	6959	0	5	1	660	Gris	1070	2009-07-30 13:42:45.190	8	8	8	0	2	191	28:Minerales | 29:Foto minerales
+627	Color	6960	0	6	1	661	Blanco	1070	2009-07-30 13:43:04.253	8	8	8	0	2	237	28:Minerales | 29:Foto minerales
+627	Color	6961	0	7	1	662	Amarillo	1070	2009-07-30 13:43:23.877	8	8	8	0	2	188	28:Minerales | 29:Foto minerales
+627	Color	6962	0	8	1	663	Pardo	1070	2009-07-30 13:43:47.877	8	8	8	0	2	126	28:Minerales | 29:Foto minerales
+627	Color	6964	0	9	1	665	Rojo	1151	2009-08-05 11:20:34.740	8	8	8	0	2	141	28:Minerales | 29:Foto minerales
+627	Color	6965	0	10	1	666	Rosa	1151	2009-08-07 08:36:13.503	8	8	8	0	2	87	28:Minerales | 29:Foto minerales
+627	Color	6970	0	11	1	671	Incoloro	1151	2009-08-12 08:22:26.010	8	8	8	0	2	85	28:Minerales | 29:Foto minerales
+627	Color	6981	0	12	1	682	Castaño	1151	2009-08-12 08:58:55.857	8	8	8	0	2	51	28:Minerales | 29:Foto minerales
+627	Color	8926	0	13	1	1761	Blanco	2594	2010-11-30 12:52:31.520	8	8	8	0	1	31	29:Foto minerales
+628	Brillo	6906	0	1	1	608	Vitreo	1070	2009-07-30 12:30:17.813	8	8	8	0	2	464	28:Minerales | 29:Foto minerales
+628	Brillo	6905	0	2	1	607	Sub-adamantino	1070	2009-07-30 12:30:00.300	8	8	8	0	1	1	29:Foto minerales
+628	Brillo	6904	0	3	1	606	Adamantino	1070	2009-07-30 12:28:05.783	8	8	8	0	2	142	28:Minerales | 29:Foto minerales
+628	Brillo	6907	0	4	1	609	Sub-vitreo	1070	2009-07-30 12:30:45.110	8	8	8	0	1	24	29:Foto minerales
+628	Brillo	6908	0	5	1	610	resinoso	1070	2009-07-30 12:31:05.643	8	8	8	0	2	67	28:Minerales | 29:Foto minerales
+628	Brillo	6909	0	6	1	611	Ceroso	1070	2009-07-30 12:32:43.270	8	8	8	0	2	24	28:Minerales | 29:Foto minerales
+628	Brillo	6910	0	7	1	612	Graso	1070	2009-07-30 12:33:04.393	8	8	8	0	2	28	28:Minerales | 29:Foto minerales
+628	Brillo	6911	0	8	1	613	Sedoso	1070	2009-07-30 12:33:24.877	8	8	8	0	2	39	28:Minerales | 29:Foto minerales
+628	Brillo	6912	0	9	1	614	Perlado	1070	2009-07-30 12:34:50.503	8	8	8	0	2	84	28:Minerales | 29:Foto minerales
+628	Brillo	6913	0	10	1	615	Metalico	1070	2009-07-30 12:36:09.940	8	8	8	0	2	217	28:Minerales | 29:Foto minerales
+628	Brillo	6914	0	11	1	616	Sub-metalico	1070	2009-07-30 12:36:39.767	8	8	8	0	2	55	28:Minerales | 29:Foto minerales
+628	Brillo	6915	0	12	1	621	Sin brillo	1070	2009-07-30 12:43:22.063	8	8	8	0	2	14	28:Minerales | 29:Foto minerales
+628	Brillo	6916	0	13	1	617	Terroso	1070	2009-07-30 12:37:20.300	8	8	8	0	2	32	28:Minerales | 29:Foto minerales
+628	Brillo	6977	0	14	1	678	Resplandeciente	1151	2009-08-12 08:44:21.247	8	8	8	0	2	10	28:Minerales | 29:Foto minerales
+628	Brillo	6979	0	15	1	680	Grasiento	1151	2009-08-12 08:46:45.527	8	8	8	0	2	3	28:Minerales | 29:Foto minerales
+628	Brillo	6982	0	16	1	683	Reluciente	1151	2009-08-12 09:02:32.950	8	8	8	0	2	10	28:Minerales | 29:Foto minerales
+628	Brillo	6986	0	17	1	687	Arcilloso	1151	2009-08-12 09:25:14.637	8	8	8	0	2	9	28:Minerales | 29:Foto minerales
+628	Brillo	6989	0	18	1	690	Mate	1151	2009-08-12 10:00:01.997	8	8	8	0	2	23	28:Minerales | 29:Foto minerales
+629	Transparencia	6917	0	1	1	618	Transparente	1070	2009-07-30 12:38:28.800	8	8	8	0	2	353	28:Minerales | 29:Foto minerales
+629	Transparencia	6918	0	2	1	619	Translucido	1070	2009-07-30 12:38:49.470	8	8	8	0	2	545	28:Minerales | 29:Foto minerales
+629	Transparencia	6919	0	3	1	620	Opaco	1070	2009-07-30 12:39:05.907	8	8	8	0	2	323	28:Minerales | 29:Foto minerales
+629	Transparencia	6980	0	4	1	681	Subtransparente	1151	2009-08-12 08:51:24.747	8	8	8	0	2	12	28:Minerales | 29:Foto minerales
+629	Transparencia	6984	0	5	1	685	Subtranslucido	1151	2009-08-12 09:19:28.217	8	8	8	0	2	21	28:Minerales | 29:Foto minerales
+630	Raya	6920	0	1	1	622	Raya Blanca	1070	2009-07-30 12:53:00.080	8	8	8	0	2	266	28:Minerales | 29:Foto minerales
+630	Raya	6921	0	2	1	623	Raya Amarilla	1070	2009-07-30 12:53:21.393	8	8	8	0	2	38	28:Minerales | 29:Foto minerales
+630	Raya	6922	0	3	1	625	Raya Parda	1070	2009-07-30 12:54:15.173	8	8	8	0	2	33	28:Minerales | 29:Foto minerales
+630	Raya	6924	0	4	1	628	Raya Roja	1070	2009-07-30 12:55:21.580	8	8	8	0	2	63	28:Minerales | 29:Foto minerales
+630	Raya	6927	0	5	1	630	Raya Negra	1070	2009-07-30 12:56:10.707	8	8	8	0	2	163	28:Minerales | 29:Foto minerales
+630	Raya	6928	0	6	1	631	Raya Gris	1070	2009-07-30 12:56:32.657	8	8	8	0	2	64	28:Minerales | 29:Foto minerales
+630	Raya	6966	0	7	1	667	Raya Incolora	1151	2009-08-12 08:17:20.247	8	8	8	0	2	321	28:Minerales | 29:Foto minerales
+630	Raya	6985	0	8	1	686	Raya Castaña	1151	2009-08-12 09:20:08.323	8	8	8	0	2	31	28:Minerales | 29:Foto minerales
+630	Raya	8125	0	9	1	1552	Raya Azul	916	2010-01-28 07:04:51.943	8	8	8	0	1	5	29:Foto minerales
+630	Raya	8126	0	10	1	1553	Raya verde	916	2010-01-28 07:05:25.430	8	8	8	0	1	7	29:Foto minerales
+630	Raya	8127	0	11	1	1554	Raya naranja	916	2010-01-28 07:06:04.977	8	8	8	0	1	1	29:Foto minerales
+631	Sistema cristalino	6929	0	1	1	633	Cúbico	1070	2009-07-30 13:12:28.533	10	10	10	0	2	209	28:Minerales | 29:Foto minerales
+631	Sistema cristalino	6930	0	2	1	634	Ortorrombico	1070	2009-07-30 13:12:52.127	10	10	10	0	2	154	28:Minerales | 29:Foto minerales
+631	Sistema cristalino	6931	0	3	1	635	Hexagonal	1070	2009-07-30 13:13:11.970	10	10	10	0	2	217	28:Minerales | 29:Foto minerales
+631	Sistema cristalino	6932	0	4	1	636	Trigonal	1070	2009-07-30 13:13:42.737	10	10	10	0	1	41	29:Foto minerales
+631	Sistema cristalino	6933	0	5	1	637	Tetragonal	1070	2009-07-30 13:14:07.050	10	10	10	0	2	55	28:Minerales | 29:Foto minerales
+631	Sistema cristalino	6934	0	6	1	638	Monoclinico	1070	2009-07-30 13:14:31.410	10	10	10	0	2	173	28:Minerales | 29:Foto minerales
+631	Sistema cristalino	6935	0	7	1	639	Triclinico	1070	2009-07-30 13:14:59.783	10	10	10	0	2	33	28:Minerales | 29:Foto minerales
+631	Sistema cristalino	6936	0	8	1	640	Amorfo	1070	2009-07-30 13:15:18.533	10	10	10	0	2	26	28:Minerales | 29:Foto minerales
+631	Sistema cristalino	8375	0	9	1	1599	Rómbico	916	2010-06-01 11:42:27.797	2	2	2	0	1	16	29:Foto minerales
+632	Hábito	6937	0	1	1	641	Fibroso	1070	2009-07-30 13:23:27.127	8	8	8	0	2	69	28:Minerales | 29:Foto minerales
+632	Hábito	6938	0	2	1	642	Acicular	1070	2009-07-30 13:25:52.657	8	8	8	0	2	27	28:Minerales | 29:Foto minerales
+632	Hábito	6939	0	3	1	643	Tabular	1070	2009-07-30 13:26:15.673	8	8	8	0	2	144	28:Minerales | 29:Foto minerales
+632	Hábito	6940	0	4	1	644	Hojoso	1070	2009-07-30 13:26:34.237	8	8	8	0	2	63	28:Minerales | 29:Foto minerales
+632	Hábito	6941	0	5	1	645	Prismatico	1070	2009-07-30 13:26:55.753	8	8	8	0	2	232	28:Minerales | 29:Foto minerales
+632	Hábito	6942	0	6	1	646	Coraloide	1070	2009-07-30 13:27:18.893	8	8	8	0	2	2	28:Minerales | 29:Foto minerales
+632	Hábito	6943	0	7	1	647	Arborescente	1070	2009-07-30 13:27:54.690	8	8	8	0	2	24	28:Minerales | 29:Foto minerales
+632	Hábito	6944	0	8	1	648	Dendritico	1070	2009-07-30 13:28:24.800	8	8	8	0	2	18	28:Minerales | 29:Foto minerales
+632	Hábito	6945	0	9	1	649	Reticulado	1070	2009-07-30 13:28:56.643	8	8	8	0	2	7	28:Minerales | 29:Foto minerales
+632	Hábito	6946	0	10	1	650	Foliado	1070	2009-07-30 13:29:36.813	8	8	8	0	2	9	28:Minerales | 29:Foto minerales
+632	Hábito	6947	0	11	1	651	Geoda	1070	2009-07-30 13:29:53.673	8	8	8	0	2	25	28:Minerales | 29:Foto minerales
+632	Hábito	6948	0	12	1	652	Drusa	1070	2009-07-30 13:30:15.673	8	8	8	0	2	13	28:Minerales | 29:Foto minerales
+632	Hábito	6949	0	13	1	653	Radiado	1070	2009-07-30 13:30:42.063	8	8	8	0	2	44	28:Minerales | 29:Foto minerales
+632	Hábito	6950	0	14	1	654	Masivo	1070	2009-07-30 13:31:09.253	8	8	8	0	2	113	28:Minerales | 29:Foto minerales
+632	Hábito	6951	0	15	1	655	Globular	1070	2009-07-30 13:31:30.063	8	8	8	0	2	45	28:Minerales | 29:Foto minerales
+632	Hábito	6952	0	16	1	656	Botroidal	1070	2009-07-30 13:32:04.753	8	8	8	0	2	40	28:Minerales | 29:Foto minerales
+632	Hábito	6953	0	17	1	657	Bandeado	1070	2009-07-30 13:32:45.003	8	8	8	0	1	3	29:Foto minerales
+632	Hábito	6954	0	18	1	658	Rosa	1070	2009-07-30 13:33:06.563	8	8	8	0	2	9	28:Minerales | 29:Foto minerales
+632	Hábito	6963	0	19	1	664	Terroso	1151	2009-08-05 08:48:41.113	8	8	8	0	2	55	28:Minerales | 29:Foto minerales
+632	Hábito	6967	0	20	1	668	Reniforme	1151	2009-08-12 08:17:58.170	8	8	8	0	2	35	28:Minerales | 29:Foto minerales
+632	Hábito	6968	0	21	1	669	Columnar	1151	2009-08-12 08:18:16.887	8	8	8	0	2	56	28:Minerales | 29:Foto minerales
+632	Hábito	6969	0	22	1	670	Estalactítico	1151	2009-08-12 08:21:38.420	8	8	8	0	2	38	28:Minerales | 29:Foto minerales
+632	Hábito	6971	0	23	1	672	Macizo	1151	2009-08-12 08:24:07.903	8	8	8	0	2	84	28:Minerales | 29:Foto minerales
+632	Hábito	6972	0	24	1	673	Granular	1151	2009-08-12 08:28:04.090	8	8	8	0	2	187	28:Minerales | 29:Foto minerales
+632	Hábito	6973	0	25	1	674	Escamoso	1151	2009-08-12 08:30:13.153	8	8	8	0	2	36	28:Minerales | 29:Foto minerales
+632	Hábito	6974	0	26	1	675	Cristalizado	1151	2009-08-12 08:31:30.887	8	8	8	0	2	475	28:Minerales | 29:Foto minerales
+632	Hábito	6975	0	27	1	676	Maclado	1151	2009-08-12 08:36:20.090	8	8	8	0	2	78	28:Minerales | 29:Foto minerales
+632	Hábito	6976	0	28	1	677	Criptocristalino	1151	2009-08-12 08:36:51.323	8	8	8	0	2	19	28:Minerales | 29:Foto minerales
+632	Hábito	6978	0	29	1	679	Compacto	1151	2009-08-12 08:45:34.840	8	8	8	0	2	67	28:Minerales | 29:Foto minerales
+632	Hábito	6983	0	30	1	684	Pepitas	1151	2009-08-12 09:05:22.403	8	8	8	0	2	7	28:Minerales | 29:Foto minerales
+632	Hábito	6987	0	31	1	688	Laminar	1151	2009-08-12 09:28:40.310	8	8	8	0	2	29	28:Minerales | 29:Foto minerales
+632	Hábito	6988	0	32	1	689	Oseo	1151	2009-08-12 09:32:56.967	8	8	8	0	2	4	28:Minerales | 29:Foto minerales
+632	Hábito	6990	0	33	1	691	Esferolitico	1151	2009-08-12 10:08:18.480	8	8	8	0	2	7	28:Minerales | 29:Foto minerales
+632	Hábito	6991	0	34	1	692	Capilar	1151	2009-08-12 10:17:01.357	8	8	8	0	2	5	28:Minerales | 29:Foto minerales
+632	Hábito	6992	0	35	1	693	Mamilar	1151	2009-08-12 11:29:50.857	8	8	8	0	2	4	28:Minerales | 29:Foto minerales
+632	Hábito	6993	0	36	1	694	Amorfo	1151	2009-08-12 12:10:13.277	8	8	8	0	2	16	28:Minerales | 29:Foto minerales
+633	Colección	7002	0	1	1	697	COLECCIÓN ELDUAYEN	1151	2009-08-18 08:24:07.760	10	10	10	0	1	93	29:Foto minerales
+633	Colección	7008	0	2	1	698	EL Museo Don Felipe de Borbon y Grecia	1151	2009-08-19 11:13:15.543	10	32778	32778	0	1	202	29:Foto minerales
+633	Colección	7038	0	3	1	699	COLECCIÓN MANUEL DE TORRES	1151	2009-09-21 10:31:03.893	10	10	10	0	1	69	29:Foto minerales
+634	Indice	8150	7652	1	1	1551	Documentación	917	2010-01-26 21:27:49.180	0	4096	4096	0	1	7	26:Contenido Web
+634	Indice	8124	7652	2	1	702	Jornadas	917	2009-10-14 01:30:18.603	4096	4096	4096	0	1	6	26:Contenido Web
+634	Indice	7655	7652	3	1	700	Museo	917	2009-10-14 01:03:54.163	4096	4096	4096	0	2	275	26:Contenido Web | 29:Foto minerales
+634	Indice	8122	7652	4	1	719	Monumento	917	2009-10-29 13:33:57.037	0	4096	4096	0	1	2	26:Contenido Web
+634	Indice	8153	7652	5	1	1570	Seguridad	2312	2010-02-02 15:03:35.083	4096	4096	4096	0	1	1	26:Contenido Web
+634	Indice	8157	7652	6	1	1572	Musealización Interior	2312	2010-02-02 15:10:08.943	0	4096	4096	0	0	0	NULL
+634	Indice	8158	7652	7	1	1571	Musealización Exterior	2312	2010-02-02 15:09:53.193	0	4096	4096	0	1	2	26:Contenido Web
+636	Menu Bustarviejo	8171	0	4	1	1569	INVESTIGACIÓN Y RELACIONES UNIVERSITARIAS	2312	2010-02-02 14:16:41.880	32	32	32	0	0	0	NULL
+638	SOSTENIBILIDAD	7231	0	1	1	700	Museo	917	2009-10-14 01:03:54.163	4096	4096	4096	0	2	275	26:Contenido Web | 29:Foto minerales
+638	SOSTENIBILIDAD	7232	0	2	1	701	Oficina de turismo	917	2009-10-14 01:04:23.040	4096	4096	4096	0	1	1	26:Contenido Web
+638	SOSTENIBILIDAD	7233	0	3	1	702	Jornadas	917	2009-10-14 01:30:18.603	4096	4096	4096	0	1	6	26:Contenido Web
+638	SOSTENIBILIDAD	7234	0	4	1	703	Centro de interpretación	917	2009-10-14 01:30:34.273	4096	4096	4096	0	0	0	NULL
+638	SOSTENIBILIDAD	7235	0	5	1	704	Albergue	917	2009-10-14 01:31:12.493	4096	4096	4096	0	0	0	NULL
+638	SOSTENIBILIDAD	7236	0	6	1	705	Accesos	917	2009-10-14 01:31:25.900	4096	4096	4096	0	0	0	NULL
+638	SOSTENIBILIDAD	7237	0	7	1	706	Galerias	917	2009-10-14 01:31:39.900	4096	4096	4096	0	0	0	NULL
+638	SOSTENIBILIDAD	7238	0	8	1	707	Visitas guiadas	917	2009-10-14 01:32:09.320	4096	4096	4096	0	1	1	26:Contenido Web
+638	SOSTENIBILIDAD	7239	0	9	1	708	Divulgación	917	2009-10-14 01:32:47.773	4096	4096	4096	0	1	1	26:Contenido Web
+638	SOSTENIBILIDAD	7240	0	10	1	709	Colecciones	917	2009-10-14 01:33:01.400	4096	4096	4096	0	2	69	26:Contenido Web | 29:Foto minerales
+638	SOSTENIBILIDAD	7285	0	11	1	719	Monumento	917	2009-10-29 13:33:57.037	0	4096	4096	0	1	2	26:Contenido Web
+638	SOSTENIBILIDAD	7405	0	12	1	836	Grupo de Accion Local	2312	2009-12-21 12:40:17.520	0	4096	4096	0	0	0	NULL
+638	SOSTENIBILIDAD	8120	0	13	1	1551	Documentación	917	2010-01-26 21:27:49.180	0	4096	4096	0	1	7	26:Contenido Web
+638	SOSTENIBILIDAD	8151	0	14	1	1551	Documentación	917	2010-01-26 21:27:49.180	0	4096	4096	0	1	7	26:Contenido Web
+638	SOSTENIBILIDAD	8152	0	15	1	1570	Seguridad	2312	2010-02-02 15:03:35.083	4096	4096	4096	0	1	1	26:Contenido Web
+638	SOSTENIBILIDAD	8154	0	16	1	1571	Musealización Exterior	2312	2010-02-02 15:09:53.193	0	4096	4096	0	1	2	26:Contenido Web
+638	SOSTENIBILIDAD	8155	0	17	1	1572	Musealización Interior	2312	2010-02-02 15:10:08.943	0	4096	4096	0	0	0	NULL
+640	Población	7497	0	1	1	928	Andalucía	916	2009-12-22 20:48:00.643	10	10	10	0	3	235	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7500	0	2	1	931	Aragón	916	2009-12-27 20:43:46.017	10	10	10	0	3	57	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7501	0	3	1	932	Asturias	916	2009-12-27 20:44:00.953	10	10	10	0	3	66	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7502	0	4	1	933	Illes Baleares	916	2009-12-27 20:44:37.187	10	10	10	0	2	11	28:Minerales | 29:Foto minerales
+640	Población	7503	0	5	1	934	Canarias	916	2009-12-27 20:44:56.610	10	10	10	0	2	18	28:Minerales | 29:Foto minerales
+640	Población	7504	0	6	1	935	Cantabria	916	2009-12-27 20:45:15.813	10	10	10	0	3	39	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7505	0	7	1	936	Castilla - La Mancha	916	2009-12-27 20:45:35.483	10	10	10	0	3	143	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7506	0	8	1	937	Castilla y León	916	2009-12-27 20:45:54.390	10	10	10	0	3	131	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7507	0	9	1	938	Cataluña	916	2009-12-27 20:46:25.767	10	10	10	0	2	114	28:Minerales | 29:Foto minerales
+640	Población	7508	0	10	1	939	Comunidad Valenciana	916	2009-12-27 20:46:47.670	10	10	10	0	2	32	28:Minerales | 29:Foto minerales
+640	Población	7509	0	11	1	940	Extremadura	916	2009-12-27 20:47:10.703	10	10	10	0	4	98	26:Contenido Web | 28:Minerales | 29:Foto minerales | 30:Crónica
+640	Población	7510	0	12	1	941	Galicia	916	2009-12-27 20:47:32.187	10	10	10	0	2	84	28:Minerales | 29:Foto minerales
+640	Población	7511	0	13	1	942	La Rioja	916	2009-12-27 20:47:51.313	10	10	10	0	3	44	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7512	0	14	1	943	Comunidad de Madrid	916	2009-12-27 20:48:12.250	10	10	10	0	3	129	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7513	0	15	1	944	Región de Murcia	916	2009-12-27 20:48:31.780	10	10	10	0	3	72	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7514	0	16	1	945	Navarra	916	2009-12-27 20:48:52.170	10	10	10	0	2	20	28:Minerales | 29:Foto minerales
+640	Población	7515	0	17	1	946	País Vasco	916	2009-12-27 20:49:11.297	10	10	10	0	2	34	28:Minerales | 29:Foto minerales
+640	Población	7516	0	18	1	947	Melilla	916	2009-12-27 20:49:46.907	10	10	10	0	3	6	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7517	0	19	1	948	Ceuta	916	2009-12-27 20:50:05.843	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7521	7497	1	1	952	Sevilla	916	2009-12-27 20:55:04.110	10	10	10	0	2	78	28:Minerales | 29:Foto minerales
+640	Población	7520	7497	2	1	951	Málaga	916	2009-12-27 20:54:39.593	10	10	10	0	2	94	28:Minerales | 29:Foto minerales
+640	Población	7519	7497	3	1	950	Cádiz	916	2009-12-27 20:54:22.470	10	10	10	0	2	21	28:Minerales | 29:Foto minerales
+640	Población	7518	7497	4	1	949	Almería	916	2009-12-27 20:54:05.813	10	10	10	0	3	119	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7522	7497	5	1	953	Cordoba	916	2009-12-27 20:55:23.373	10	10	10	0	3	92	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7525	7497	6	1	956	Jaén	916	2009-12-27 20:56:19.750	10	10	10	0	3	90	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7523	7497	7	1	954	Granada	916	2009-12-27 20:55:41.703	10	10	10	0	3	90	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7524	7497	8	1	955	Huelva	916	2009-12-27 20:56:01.000	10	10	10	0	3	101	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7528	7500	1	1	959	Zaragoza	916	2009-12-27 20:57:23.327	10	10	10	0	3	51	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7527	7500	2	1	958	Teruel	916	2009-12-27 20:57:04.827	10	10	10	0	2	42	28:Minerales | 29:Foto minerales
+640	Población	7526	7500	3	1	957	Huesca	916	2009-12-27 20:56:46.970	10	10	10	0	2	50	28:Minerales | 29:Foto minerales
+640	Población	7672	7501	1	1	1124	Aller	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7673	7501	2	1	1155	Berbes	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7674	7501	3	1	1161	Boal	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7675	7501	4	1	1173	Cabo de Peñas	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7676	7501	5	1	1175	Cabrales	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7677	7501	6	1	1190	Carreña de Cabrales	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7678	7501	7	1	1195	Castropol	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7679	7501	8	1	1271	Infesto	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7680	7501	9	1	1272	Infiesto	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7681	7501	10	1	1281	La Collada	1070	2010-01-21 13:30:57.583	10	10	10	0	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7682	7501	11	1	1310	Luarca	1070	2010-01-21 13:30:57.583	10	10	10	0	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7683	7501	12	1	1320	Meredo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7684	7501	13	1	1322	Mieres	1070	2010-01-21 13:30:57.583	10	10	10	0	2	5	28:Minerales | 29:Foto minerales
+640	Población	7685	7501	14	1	1371	Peñamellera	1070	2010-01-21 13:30:57.583	10	10	10	0	0	0	NULL
+640	Población	7686	7501	15	1	1378	Pola de Lena	1070	2010-01-21 13:30:57.583	10	10	10	0	2	8	28:Minerales | 29:Foto minerales
+640	Población	7687	7501	16	1	1393	Ribadesella	1070	2010-01-21 13:30:57.583	10	10	10	0	2	5	28:Minerales | 29:Foto minerales
+640	Población	7688	7501	17	1	1406	Salave	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7689	7501	18	1	1446	Tapia	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7690	7501	19	1	1447	Tarna	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7691	7502	1	1	1138	Arta	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7692	7502	2	1	1140	Aubarca (MENORCA)	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7693	7502	3	1	1166	Burguillos del Cerro	1070	2010-01-21 13:30:57.583	10	10	10	0	2	18	28:Minerales | 29:Foto minerales
+640	Población	7694	7502	4	1	1284	La Haba	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7695	7502	5	1	1441	Soller	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7606	7503	1	1	1060	Santa C. de Tenerife	916	2010-01-18 11:02:56.930	10	10	10	0	2	11	28:Minerales | 29:Foto minerales
+640	Población	7605	7503	2	1	1059	Las Palmas	916	2010-01-18 11:02:38.790	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7696	7504	1	1	1123	Aliva	1070	2010-01-21 13:30:57.583	10	10	10	0	3	6	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7697	7504	2	1	1136	Arnuero	1070	2010-01-21 13:30:57.583	10	10	10	0	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7698	7504	3	1	1170	Cabezón de la Sal	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7699	7504	4	1	1214	Comillas	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7700	7504	5	1	1390	Reinosa	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7701	7504	6	1	1392	Reocín	1070	2010-01-21 13:30:57.583	10	10	10	0	2	14	28:Minerales | 29:Foto minerales
+640	Población	7607	7505	1	1	1061	Toledo	916	2010-01-18 11:03:24.943	10	10	10	0	3	23	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7608	7505	2	1	1062	Guadalajara	916	2010-01-18 11:03:45.960	10	10	10	0	3	46	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7609	7505	3	1	1063	Cuenca 	916	2010-01-18 11:04:05.163	10	10	10	0	3	22	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7610	7505	4	1	1064	Ciudad Real	916	2010-01-18 11:04:27.303	10	10	10	0	3	48	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7611	7505	5	1	1065	Albacete	916	2010-01-18 11:04:48.943	10	10	10	0	3	10	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7620	7506	1	1	1074	Zamora	916	2010-01-18 11:07:53.273	10	10	10	0	3	26	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7619	7506	2	1	1073	Valladolid	916	2010-01-18 11:07:37.053	10	10	10	0	0	0	NULL
+640	Población	7618	7506	3	1	1072	Soria 	916	2010-01-18 11:07:18.193	10	10	10	0	1	1	26:Contenido Web
+640	Población	7614	7506	4	1	1068	Segovia	916	2010-01-18 11:05:56.430	10	10	10	0	2	16	28:Minerales | 29:Foto minerales
+640	Población	7613	7506	5	1	1067	Burgos	916	2010-01-18 11:05:36.570	10	10	10	0	2	18	28:Minerales | 29:Foto minerales
+640	Población	7612	7506	6	1	1066	Ávila	916	2010-01-18 11:05:19.367	10	10	10	0	2	9	28:Minerales | 29:Foto minerales
+640	Población	7615	7506	7	1	1069	León 	916	2010-01-18 11:06:19.100	10	10	10	0	2	24	28:Minerales | 29:Foto minerales
+640	Población	7616	7506	8	1	1070	Palencia	916	2010-01-18 11:06:38.290	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7617	7506	9	1	1071	Salamanca	916	2010-01-18 11:06:58.490	10	10	10	0	3	45	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7621	7507	1	1	1075	Tarragona	916	2010-01-18 11:08:17.727	10	10	10	0	2	18	28:Minerales | 29:Foto minerales
+640	Población	7622	7507	2	1	1076	Lleida 	916	2010-01-18 11:08:34.553	10	10	10	0	2	8	28:Minerales | 29:Foto minerales
+640	Población	7623	7507	3	1	1077	Girona	916	2010-01-18 11:08:53.790	10	10	10	0	2	45	28:Minerales | 29:Foto minerales
+640	Población	7624	7507	4	1	1078	Barcelona 	916	2010-01-18 11:09:09.913	10	10	10	0	2	46	28:Minerales | 29:Foto minerales
+640	Población	7625	7508	1	1	1079	Valencia 	916	2010-01-18 11:09:29.710	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7626	7508	2	1	1080	Castellón 	916	2010-01-18 11:09:49.833	10	10	10	0	2	9	28:Minerales | 29:Foto minerales
+640	Población	7627	7508	3	1	1081	Alicante 	916	2010-01-18 11:10:09.273	10	10	10	0	2	13	28:Minerales | 29:Foto minerales
+640	Población	7628	7509	1	1	1082	Cáceres	916	2010-01-18 11:10:33.380	10	10	10	0	4	48	26:Contenido Web | 28:Minerales | 29:Foto minerales | 30:Crónica
+640	Población	7629	7509	2	1	1083	Badajoz	916	2010-01-18 11:10:52.240	10	10	10	0	3	54	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7632	7510	1	1	1086	A Coruña	916	2010-01-18 11:20:38.210	10	10	10	0	2	40	28:Minerales | 29:Foto minerales
+640	Población	7631	7510	2	1	1085	Lugo	916	2010-01-18 11:11:45.117	10	10	10	0	2	19	28:Minerales | 29:Foto minerales
+640	Población	7630	7510	3	1	1084	Pontevedra	916	2010-01-18 11:11:21.117	10	10	10	0	2	17	28:Minerales | 29:Foto minerales
+640	Población	7633	7510	4	1	1087	Ourense	916	2010-01-18 11:21:08.693	10	10	10	0	2	23	28:Minerales | 29:Foto minerales
+640	Población	7702	7511	1	1	1118	Alcanadre	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7703	7511	2	1	1122	Alfaro	1070	2010-01-21 13:30:57.583	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+640	Población	7704	7511	3	1	1130	Ambasaguas	1070	2010-01-21 13:30:57.583	10	10	10	0	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7705	7511	4	1	1237	Ezcaray	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7706	7511	5	1	1269	Igea de Cornago	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7707	7511	6	1	1340	Navajún	1070	2010-01-21 13:30:57.583	10	10	10	0	2	11	28:Minerales | 29:Foto minerales
+640	Población	7708	7511	7	1	1381	Pradejón	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7709	7512	1	1	1117	Alcalá de Henares	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7710	7512	2	1	1134	Aranjuez	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7711	7512	3	1	1167	Bustarviejo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	18	28:Minerales | 29:Foto minerales
+640	Población	7712	7512	4	1	1202	Cerro de San Pedro	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7713	7512	5	1	1211	Ciempozuelos	1070	2010-01-21 13:30:57.583	10	10	10	0	3	5	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7714	7512	6	1	1212	Colmenar del Arroyo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7715	7512	7	1	1213	Colmenar Viejo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	5	28:Minerales | 29:Foto minerales
+640	Población	7716	7512	8	1	1222	El Cardoso	1070	2010-01-21 13:30:57.583	10	10	10	0	2	7	28:Minerales | 29:Foto minerales
+640	Población	7717	7512	9	1	1223	El Escorial	1070	2010-01-21 13:30:57.583	10	10	10	0	2	11	28:Minerales | 29:Foto minerales
+640	Población	7718	7512	10	1	1265	Horcajo de la Sierra	1070	2010-01-21 13:30:57.583	10	10	10	0	2	5	28:Minerales | 29:Foto minerales
+640	Población	7719	7512	11	1	1266	Horcajuelo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7720	7512	12	1	1268	Hoyo de Manzanares	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7721	7512	13	1	1278	La Acebeda	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7722	7512	14	1	1279	La Cabrera	1070	2010-01-21 13:30:57.583	10	10	10	0	3	5	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7723	7512	15	1	1324	Miraflores	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7724	7512	16	1	1331	Montejo de la Sierra	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7725	7512	17	1	1364	Paracuellos de Jarama	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7726	7512	18	1	1365	Paracuellos del Jarama	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7727	7512	19	1	1367	Paredes de Buitrago	1070	2010-01-21 13:30:57.583	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+640	Población	7728	7512	20	1	1382	Prádena	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7729	7512	21	1	1385	Puerto de la Cruz Verde	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7730	7512	22	1	1424	Serrada de la Fuente	1070	2010-01-21 13:30:57.583	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+640	Población	7731	7512	23	1	1433	Sierra de Guadarrama	1070	2010-01-21 13:30:57.583	10	10	10	0	3	7	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7732	7512	24	1	1443	Somosierra	1070	2010-01-21 13:30:57.583	10	10	10	0	2	9	28:Minerales | 29:Foto minerales
+640	Población	7733	7512	25	1	1456	Torrejón de Ardoz	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7734	7512	26	1	1457	Torrelaguna	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7735	7512	27	1	1472	Vallecas	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7736	7512	28	1	1497	Zarzalejo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7737	7513	1	1	1183	Caravaca	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7738	7513	2	1	1191	Cartagena	1070	2010-01-21 13:30:57.583	10	10	10	0	3	14	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7739	7513	3	1	1198	Cehegín	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7740	7513	4	1	1204	Cerro Minado	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7741	7513	5	1	1241	Fortuna	1070	2010-01-21 13:30:57.583	10	10	10	0	2	5	28:Minerales | 29:Foto minerales
+640	Población	7742	7513	6	1	1247	Garbanzal	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7743	7513	7	1	1276	Jumilla	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7744	7513	8	1	1287	La Unión	1070	2010-01-21 13:30:57.583	10	10	10	0	2	14	28:Minerales | 29:Foto minerales
+640	Población	7745	7513	9	1	1301	Lomo de Bas	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7746	7513	10	1	1302	Lorca	1070	2010-01-21 13:30:57.583	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+640	Población	7747	7513	11	1	1319	Mazarrón	1070	2010-01-21 13:30:57.583	10	10	10	0	2	18	28:Minerales | 29:Foto minerales
+640	Población	7748	7514	1	1	1135	Ardaiz	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7749	7514	2	1	1206	Changoa	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7750	7514	3	1	1229	El Perdón	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7751	7514	4	1	1236	Eugui	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7752	7514	5	1	1250	Garralda	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7753	7514	6	1	1336	Montuosa Baja	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7754	7514	7	1	1353	Orbaiceta	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7635	7515	1	1	1089	Guizpuzcoa 	916	2010-01-18 11:22:02.303	10	10	10	0	2	14	28:Minerales | 29:Foto minerales
+640	Población	7637	7515	2	1	1090	Alava	916	2010-01-18 11:22:04.523	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7638	7515	3	1	1088	Vizcaya	916	2010-01-18 11:21:33.990	10	10	10	0	2	17	28:Minerales | 29:Foto minerales
+640	Población	7755	7518	1	1	1113	Adra	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7756	7518	2	1	1148	Bayarque	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7757	7518	3	1	1172	Cabo de Gata	1070	2010-01-21 13:30:57.583	10	10	10	0	3	32	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7758	7518	4	1	1226	El Hoyazo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7759	7518	5	1	1251	Garrucha	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7760	7518	6	1	1262	Herrerías	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7761	7518	7	1	1313	Macael	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7762	7518	8	1	1332	Montenegró	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7763	7518	9	1	1401	Rodalquilar	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7764	7518	10	1	1428	Sierra Almagrera	1070	2010-01-21 13:30:57.583	10	10	10	0	2	7	28:Minerales | 29:Foto minerales
+640	Población	7765	7518	11	1	1429	Sierra Cabrera	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7766	7518	12	1	1435	Sierra de los Filabres	1070	2010-01-21 13:30:57.583	10	10	10	0	0	0	NULL
+640	Población	7767	7518	13	1	1438	Sierra Gador	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7768	7518	14	1	1444	Somotín	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7769	7518	15	1	1475	Vera	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7770	7519	1	1	1215	Conil	1070	2010-01-21 13:30:57.583	10	10	10	0	2	5	28:Minerales | 29:Foto minerales
+640	Población	7771	7520	1	1	1129	Alora	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7772	7520	2	1	1133	Antequera	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7773	7520	3	1	1189	Carratraca	1070	2010-01-21 13:30:57.583	10	10	10	0	2	8	28:Minerales | 29:Foto minerales
+640	Población	7774	7520	4	1	1235	Estepona	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7775	7520	5	1	1316	Marbella	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7776	7520	6	1	1317	Maro	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7777	7520	7	1	1346	Ojen	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7778	7520	8	1	1347	Ojén	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7779	7520	9	1	1425	Serranía de Ronda	1070	2010-01-21 13:30:57.583	10	10	10	0	2	16	28:Minerales | 29:Foto minerales
+640	Población	7780	7520	10	1	1490	Viñuela	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7781	7521	1	1	1141	Aznalcollar	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7782	7521	2	1	1193	Castillo de los Guardas	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7783	7521	3	1	1228	El Pedroso	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7784	7521	4	1	1255	Guadalcanal	1070	2010-01-21 13:30:57.583	10	10	10	0	2	14	28:Minerales | 29:Foto minerales
+640	Población	7785	7521	5	1	1337	Morón	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7786	7521	6	1	1370	Peñaflor	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7787	7522	1	1	1186	Cardeña	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7788	7522	2	1	1216	Conquista	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7789	7522	3	1	1244	Fuenteovejuna	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7790	7522	4	1	1264	Hinojosa del Duque	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7791	7522	5	1	1267	Hornachuelos	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7792	7522	6	1	1282	La Granjuela	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7793	7522	7	1	1304	Los Blázquez	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7794	7522	8	1	1419	Santa Eufemia	1070	2010-01-21 13:30:57.583	10	10	10	0	3	5	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7795	7522	9	1	1427	Sierra Albarrana	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7796	7522	10	1	1431	Sierra de Albarrana	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7797	7522	11	1	1436	Sierra de los Santos	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7798	7522	12	1	1466	Vácar	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7799	7522	13	1	1474	Venta de Azuel	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7800	7522	14	1	1481	Villanueva de Córdoba	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	9017	7523	1	1	1773	Albuñuelas	917	2011-07-27 00:28:24.083	0	0	8	0	1	1	26:Contenido Web
+640	Población	7801	7523	2	1	1146	Barranco de San Juan	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7802	7523	3	1	1149	Baza	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7803	7523	4	1	1257	Guadix	1070	2010-01-21 13:30:57.583	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+640	Población	7804	7523	5	1	1274	Itrabo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7805	7523	6	1	1291	Las Alpujarras	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7806	7523	7	1	1327	Molvizar	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7807	7523	8	1	1338	Motril	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7808	7523	9	1	1359	Padul	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7809	7523	10	1	1386	Quéntar	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7810	7523	11	1	1395	Rio Darro	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7811	7524	1	1	1127	Almonaster	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7812	7524	2	1	1177	Cala	1070	2010-01-21 13:30:57.583	10	10	10	0	3	15	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7813	7524	3	1	1254	Granada de Riotinto	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7814	7524	4	1	1399	Riotinto	1070	2010-01-21 13:30:57.583	10	10	10	0	2	31	28:Minerales | 29:Foto minerales
+640	Población	7815	7524	5	1	1451	Tharsis	1070	2010-01-21 13:30:57.583	10	10	10	0	2	10	28:Minerales | 29:Foto minerales
+640	Población	7816	7524	6	1	1473	Valverde del Camino	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7817	7524	7	1	1494	Zalamea la Real	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7818	7525	1	1	1132	Andújar	1070	2010-01-21 13:30:57.583	10	10	10	0	2	8	28:Minerales | 29:Foto minerales
+640	Población	7819	7525	2	1	1280	La Carolina	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7820	7525	3	1	1296	Linares	1070	2010-01-21 13:30:57.583	10	10	10	0	3	21	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7821	7525	4	1	1437	Sierra de Segura	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7822	7526	1	1	1159	Bisarri	1070	2010-01-21 13:30:57.583	10	10	10	0	0	0	NULL
+640	Población	7823	7526	2	1	1252	Gistain	1070	2010-01-21 13:30:57.583	10	10	10	0	2	12	28:Minerales | 29:Foto minerales
+640	Población	7824	7526	3	1	1285	La Maladeta	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7825	7526	4	1	1407	Sallent	1070	2010-01-21 13:30:57.583	10	10	10	0	2	10	28:Minerales | 29:Foto minerales
+640	Población	7826	7526	5	1	1451	Tharsis	1070	2010-01-21 13:30:57.583	10	10	10	0	2	10	28:Minerales | 29:Foto minerales
+640	Población	7827	7527	1	1	1119	Alcañiz	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7828	7527	2	1	1181	Camañas	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7829	7527	3	1	1295	Libros	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7830	7527	4	1	1348	Ojos Negros	1070	2010-01-21 13:30:57.583	10	10	10	0	2	8	28:Minerales | 29:Foto minerales
+640	Población	7831	7527	5	1	1397	Riodeva	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7832	7527	6	1	1430	Sierra de Albarracín	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7833	7528	1	1	1139	Ateca	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7834	7528	2	1	1158	Biel	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7835	7528	3	1	1178	Calatayud	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7836	7528	4	1	1391	Remolinos	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7837	7528	5	1	1455	Tobed	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7838	7528	6	1	1478	Villafeliche	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7839	7605	1	1	1156	Betancuria (FUERTEVENTURA)	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7840	7606	1	1	1305	Los Chupaderos	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7841	7606	2	1	1448	Teide	1070	2010-01-21 13:30:57.583	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+640	Población	7842	7606	3	1	1450	Tenerife	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7843	7606	4	1	1454	Tinguaro	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7844	7607	1	1	1234	Esquivias	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7845	7607	2	1	1256	Guadamur	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7846	7607	3	1	1293	Layos	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7847	7607	4	1	1329	Montalbán	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7848	7607	5	1	1343	Navas de Ricomalillo	1070	2010-01-21 13:30:57.583	10	10	10	0	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7849	7607	6	1	1412	San Pablo de los Montes	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7850	7607	7	1	1485	Villarrubia de Santiago	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7851	7608	1	1	1120	Alcorlo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7852	7608	2	1	1222	El Cardoso	1070	2010-01-21 13:30:57.583	10	10	10	0	2	7	28:Minerales | 29:Foto minerales
+640	Población	7853	7608	3	1	1246	Gajanejos	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7854	7608	4	1	1263	Hiendelaencina	1070	2010-01-21 13:30:57.583	10	10	10	0	3	26	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7855	7608	5	1	1270	Imón	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7856	7608	6	1	1326	Molina de Aragón	1070	2010-01-21 13:30:57.583	10	10	10	0	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7857	7608	7	1	1342	Navas de Jadraque	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7858	7608	8	1	1366	Pardos	1070	2010-01-21 13:30:57.583	10	10	10	0	3	7	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7859	7608	9	1	1426	Setiles	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7860	7608	10	1	1460	Tortuera	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7861	7609	1	1	1157	Beteta	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7862	7609	2	1	1323	Minglanilla	1070	2010-01-21 13:30:57.583	10	10	10	0	2	8	28:Minerales | 29:Foto minerales
+640	Población	7863	7610	1	1	1121	Alcudia	1070	2010-01-21 13:30:57.583	10	10	10	0	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7864	7610	2	1	1125	Almadén	1070	2010-01-21 13:30:57.583	10	10	10	0	3	14	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7865	7610	3	1	1126	Almodóvar del Campo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7866	7610	4	1	1128	Almuradiel	1070	2010-01-21 13:30:57.583	10	10	10	0	3	7	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7867	7610	5	1	1168	Cabeza del Palo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7868	7610	6	1	1169	Cabezo de Segura	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7869	7610	7	1	1209	Chillón	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7870	7610	8	1	1224	El Horacajo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7871	7610	9	1	1225	El Horcajo	1070	2010-01-21 13:30:57.583	10	10	10	0	3	8	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7872	7610	10	1	1288	La Veredilla	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7873	7610	11	1	1341	Navalmedio	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7874	7610	12	1	1387	Quero	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7875	7610	13	1	1418	Santa Cruz de Mudela	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7876	7610	14	1	1486	Villarta de San Juan	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7877	7611	1	1	1231	Elche de la Sierra	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7878	7611	2	1	1260	Hellín	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7879	7611	3	1	1398	Riopar	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7880	7612	1	1	1218	Diegoálvaro	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7881	7612	2	1	1368	Peguerinos	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7882	7613	1	1	1153	Belorado	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7883	7613	2	1	1182	Campolara	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7884	7613	3	1	1194	Castrillo de la Sierra	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7885	7613	4	1	1200	Cerezo del Rio Tirón	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7886	7613	5	1	1243	Fuentenebro	1070	2010-01-21 13:30:57.583	10	10	10	0	3	3	26:Contenido Web | 28:Minerales | 29:Foto minerales
+640	Población	7887	7613	6	1	1334	Monterrubio	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7888	7613	7	1	1362	Pancorbo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7889	7613	8	1	1404	Rupelo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7890	7614	1	1	1199	Cerezo de Arriba	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7891	7614	2	1	1227	El Muyo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	8	28:Minerales | 29:Foto minerales
+640	Población	7892	7614	3	1	1356	Otero de Herreros	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7893	7614	4	1	1414	San Rafael	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7894	7615	1	1	1188	Cármenes	1070	2010-01-21 13:30:57.583	10	10	10	0	0	0	NULL
+640	Población	7895	7615	2	1	1217	Coto Wagner	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7896	7615	3	1	1292	Las Médulas	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7897	7615	4	1	1379	Ponferrada	1070	2010-01-21 13:30:57.583	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+640	Población	7898	7615	5	1	1384	Puebla de Lillo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7899	7615	6	1	1479	Villamanín	1070	2010-01-21 13:30:57.583	10	10	10	0	2	11	28:Minerales | 29:Foto minerales
+640	Población	7900	7616	1	1	1163	Brañosera	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7901	7616	2	1	1203	Cerro del Cristo del Otero	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7902	7616	3	1	1245	Fuentes de Nava	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7903	7617	1	1	1147	Barruecopardo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	12	28:Minerales | 29:Foto minerales
+640	Población	7904	7617	2	1	1248	Garcirrey	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7905	7617	3	1	1253	Golpejas	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7906	7617	4	1	1312	Lumbrales	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7907	7617	5	1	1328	Monsagro	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8876	7617	6	1	1737	Navasfrías	917	2010-10-31 01:55:15.297	8	8	8	0	2	4	26:Contenido Web | 29:Foto minerales
+640	Población	7908	7617	7	1	1373	Pereña	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7909	7617	8	1	1405	Saelices el Chico	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7910	7617	9	1	1413	San Pedro de Rozados	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7911	7617	10	1	1432	Sierra de Béjar	1070	2010-01-21 13:30:57.583	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+640	Población	7912	7617	11	1	1461	Trampal	1070	2010-01-21 13:30:57.583	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+640	Población	7913	7617	12	1	1468	Valdemierque	1070	2010-01-21 13:30:57.583	10	10	10	0	2	5	28:Minerales | 29:Foto minerales
+640	Población	7914	7617	13	1	1487	Villasbuenas	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7915	7617	14	1	1491	Vitigudino	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7916	7620	1	1	1184	Carbajales	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7917	7620	2	1	1308	Losacio	1070	2010-01-21 13:30:57.583	10	10	10	0	2	8	28:Minerales | 29:Foto minerales
+640	Población	7918	7620	3	1	1315	Manzanal	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7919	7620	4	1	1361	Palazuelos de las Cuevas	1070	2010-01-21 13:30:57.583	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+640	Población	7920	7620	5	1	1411	San Martín del Pedroso	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7921	7620	6	1	1415	San Román	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7922	7620	7	1	1477	Villadeciervos	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7923	7620	8	1	1484	Villarín de Campos	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7924	7621	1	1	1152	Bellmunt	1070	2010-01-21 13:30:57.583	10	10	10	0	2	10	28:Minerales | 29:Foto minerales
+640	Población	7925	7621	2	1	1238	Falset	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7926	7621	3	1	1458	Torrellola	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7927	7621	4	1	1463	Ulldemolins	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7928	7621	5	1	1488	Vimbodí	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7929	7622	1	1	1143	Balaguer	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7930	7622	2	1	1372	Peramea	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7931	7622	3	1	1423	Senet	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7932	7622	4	1	1470	Valle de Arán	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7933	7623	1	1	1145	Bañolas	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7934	7623	2	1	1160	Blanes	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7935	7623	3	1	1171	Cabo de Creus	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7936	7623	4	1	1176	Cadaqués	1070	2010-01-21 13:30:57.583	10	10	10	0	2	7	28:Minerales | 29:Foto minerales
+640	Población	7937	7623	5	1	1180	Camallera	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7938	7623	6	1	1233	Espinavell	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7939	7623	7	1	1297	Llagostera	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7940	7623	8	1	1318	Massanet de Cabrenys	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7941	7623	9	1	1345	Nuria	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7942	7623	10	1	1352	Olot	1070	2010-01-21 13:30:57.583	10	10	10	0	2	10	28:Minerales | 29:Foto minerales
+640	Población	7943	7623	11	1	1360	Palamós	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7944	7623	12	1	1380	Port Lligat	1070	2010-01-21 13:30:57.583	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+640	Población	7945	7623	13	1	1394	Ribes de Freser	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7946	7623	14	1	1400	Ripoll	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7947	7623	15	1	1409	San Feliú de Buixalleu	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7948	7624	1	1	1144	Balsareny	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7949	7624	2	1	1187	Cardona	1070	2010-01-21 13:30:57.583	10	10	10	0	2	9	28:Minerales | 29:Foto minerales
+640	Población	7950	7624	3	1	1258	Gualba	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7951	7624	4	1	1335	Montseny	1070	2010-01-21 13:30:57.583	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+640	Población	7952	7624	5	1	1355	Orsavinya	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7953	7624	6	1	1363	Papiol	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7954	7624	7	1	1376	Pineda	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7955	7624	8	1	1407	Sallent	1070	2010-01-21 13:30:57.583	10	10	10	0	2	10	28:Minerales | 29:Foto minerales
+640	Población	7956	7624	9	1	1408	San Cugat del Vallès	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7957	7624	10	1	1416	Sant Pere Martir	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7958	7624	11	1	1445	Suria	1070	2010-01-21 13:30:57.583	10	10	10	0	2	8	28:Minerales | 29:Foto minerales
+640	Población	7959	7624	12	1	1453	Tibidabo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	18	28:Minerales | 29:Foto minerales
+640	Población	7960	7625	1	1	1164	Buñol	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7961	7625	2	1	1208	Chelva	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7962	7625	3	1	1388	Quesa	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7963	7626	1	1	1210	Chovar	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7964	7626	2	1	1273	Islas Columbretes	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7965	7626	3	1	1311	Lucena	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7966	7627	1	1	1354	Orihuela	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7967	7627	2	1	1375	Petrel	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7968	7627	3	1	1452	Tibi	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7969	7627	4	1	1459	Torrevieja	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7970	7628	1	1	1115	Albalá	1070	2010-01-21 13:30:57.583	10	10	10	0	2	7	28:Minerales | 29:Foto minerales
+640	Población	7971	7628	2	1	1137	Arroyo del Puerco	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7972	7628	3	1	1192	Casas de Don Antonio	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7973	7628	4	1	1201	Cerro de San Blas	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7974	7628	5	1	1221	El Calerizo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7975	7628	6	1	1230	El Trasquilón	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7976	7628	7	1	1277	La Abundancia	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7977	7628	8	1	1286	La Matilla	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7978	7628	9	1	1298	Logrosan	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7979	7628	10	1	1299	Logrosán	1070	2010-01-21 13:30:57.583	10	10	10	0	2	7	28:Minerales | 29:Foto minerales
+640	Población	7980	7628	11	1	1330	Montánchez	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7981	7628	12	1	1350	Oliva de Plasencia	1070	2010-01-21 13:30:57.583	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+640	Población	7982	7628	13	1	1377	Plasenzuela	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7983	7628	14	1	1383	Puebla de Alcocer	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7984	7628	15	1	1439	Sierra Nevada	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7985	7628	16	1	1467	Valdeflorez	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7986	7628	17	1	1469	Valencia de Alcántara	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7987	7628	18	1	1480	Villamiel	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7988	7629	1	1	1114	Alange	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7989	7629	2	1	1116	Alburquerque	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	7990	7629	3	1	1142	Azuaga	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7992	7629	4	1	1166	Burguillos del Cerro	1070	2010-01-21 13:30:57.583	10	10	10	0	2	18	28:Minerales | 29:Foto minerales
+640	Población	7993	7629	5	1	1179	Calera de León	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7994	7629	6	1	1196	Castuera	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7995	7629	7	1	1220	El Berrocal	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	7996	7629	8	1	1242	Fregenal de la Sierra	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7997	7629	9	1	1249	Garlitos	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7998	7629	10	1	1275	Jerez de los Caballeros	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	7999	7629	11	1	1307	Los Santos de Maimona	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8000	7629	12	1	1314	Magacela	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8001	7629	13	1	1321	Mérida	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8002	7629	14	1	1349	Oliva	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8003	7629	15	1	1351	Olivenza	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8004	7629	16	1	1420	Santa Marta	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8005	7629	17	1	1465	Usagre	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8006	7629	18	1	1471	Valle de la Serena	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8007	7629	19	1	1493	Zafra	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8008	7629	20	1	1496	Zarza de Alange	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8009	7630	1	1	1232	Encantada	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8010	7630	2	1	1283	La Guardia	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8011	7630	3	1	1290	Lalín	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	8012	7630	4	1	1294	Lázaro	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8013	7630	5	1	1389	Ramallosa	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8014	7630	6	1	1396	Rio Sil	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8015	7630	7	1	1440	Silleda	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8016	7630	8	1	1462	Tuy	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8017	7631	1	1	1205	Cervantes	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8018	7631	2	1	1207	Chantada	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8019	7631	3	1	1259	Guitiriz	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8020	7631	4	1	1300	Loiriz	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8021	7631	5	1	1306	Los Nogales	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8022	7631	6	1	1402	Rubiales	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8023	7631	7	1	1403	Rubián	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8024	7631	8	1	1483	Villarín	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8025	7631	9	1	1492	Vivero	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8026	7632	1	1	1174	Cabo Ortegal	1070	2010-01-21 13:30:57.583	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+640	Población	8027	7632	2	1	1197	Cedeira	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8028	7632	3	1	1240	Fornás	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8029	7632	4	1	1289	Lage	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8030	7632	5	1	1309	Lousame	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8031	7632	6	1	1325	Moeche	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8032	7632	7	1	1344	Noya	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8033	7632	8	1	1410	San Finx	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8034	7632	9	1	1417	Santa Comba	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	8035	7632	10	1	1421	Santa Marta de Ortigueira	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8036	7632	11	1	1422	Santiago de Compostela	1070	2010-01-21 13:30:57.583	10	10	10	0	2	5	28:Minerales | 29:Foto minerales
+640	Población	8037	7632	12	1	1434	Sierra de la Capelada	1070	2010-01-21 13:30:57.583	10	10	10	0	2	8	28:Minerales | 29:Foto minerales
+640	Población	8038	7632	13	1	1489	Vimianzo	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	8039	7633	1	1	1150	Beariz	1070	2010-01-21 13:30:57.583	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+640	Población	8040	7633	2	1	1162	Bolaños	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8041	7633	3	1	1185	Carballino	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8042	7633	4	1	1239	Fontao	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8043	7633	5	1	1303	Lornis	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8044	7633	6	1	1333	Monterrey	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8045	7633	7	1	1358	Padrenda	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8046	7633	8	1	1369	Penouta	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8047	7633	9	1	1374	Pesqueira	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8048	7633	10	1	1449	Teijeira	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8049	7635	1	1	1131	Amezqueta	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8050	7635	2	1	1151	Beasaín	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8051	7635	3	1	1154	Berastegui	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8052	7635	4	1	1339	Mutiloa	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8053	7635	5	1	1357	Oyarzun	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8054	7635	6	1	1464	Urnieta	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8055	7635	7	1	1476	Vergara	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8056	7637	1	1	1482	Villareal	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8057	7638	1	1	1219	Dima	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8058	7638	2	1	1261	Herrería	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+640	Población	8059	7638	3	1	1442	Somorrostro	1070	2010-01-21 13:30:57.583	10	10	10	0	2	10	28:Minerales | 29:Foto minerales
+640	Población	8060	7638	4	1	1495	Zaldúa	1070	2010-01-21 13:30:57.583	10	10	10	0	2	2	28:Minerales | 29:Foto minerales
+641	Origen de la foto	7498	0	1	1	929	Museo	916	2009-12-22 20:48:49.240	8	8	8	0	1	311	29:Foto minerales
+641	Origen de la foto	7499	0	2	1	930	Particular	916	2009-12-22 20:49:07.990	8	8	8	0	1	288	29:Foto minerales
+645	Clasificación	7558	0	1	1	975	Arseniato	916	2010-01-14 12:53:34.850	10	10	10	0	2	6	28:Minerales | 29:Foto minerales
+645	Clasificación	7559	0	2	1	977	Arseniuro	916	2010-01-14 12:53:34.850	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+645	Clasificación	7560	0	3	1	978	Borato	916	2010-01-14 12:53:34.850	10	10	10	0	2	5	28:Minerales | 29:Foto minerales
+645	Clasificación	7561	0	4	1	979	Carbonato	916	2010-01-14 12:53:34.850	10	10	10	0	2	69	28:Minerales | 29:Foto minerales
+645	Clasificación	7562	0	5	1	983	Ciclosilicato	916	2010-01-14 12:53:34.850	10	10	10	0	2	16	28:Minerales | 29:Foto minerales
+645	Clasificación	7563	0	6	1	985	Cromato	916	2010-01-14 12:53:34.850	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+645	Clasificación	7564	0	7	1	988	Elemento Nativo	916	2010-01-14 12:53:34.850	10	10	10	0	2	42	28:Minerales | 29:Foto minerales
+645	Clasificación	7565	0	8	1	989	Filosilicato	916	2010-01-14 12:53:34.850	10	10	10	0	2	39	28:Minerales | 29:Foto minerales
+645	Clasificación	7566	0	9	1	995	Fosfato	916	2010-01-14 12:53:34.850	10	10	10	0	2	26	28:Minerales | 29:Foto minerales
+645	Clasificación	7567	0	10	1	999	Haluro	916	2010-01-14 12:53:34.850	10	10	10	0	2	23	28:Minerales | 29:Foto minerales
+645	Clasificación	7568	0	11	1	1000	Hidróxido	916	2010-01-14 12:53:34.850	10	10	10	0	2	10	28:Minerales | 29:Foto minerales
+645	Clasificación	7569	0	12	1	1004	Inosilicato	916	2010-01-14 12:53:34.850	10	10	10	0	2	18	28:Minerales | 29:Foto minerales
+645	Clasificación	7570	0	13	1	1005	Molibdato	916	2010-01-14 12:53:34.850	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+645	Clasificación	7571	0	14	1	1006	Nesosilicato	916	2010-01-14 12:53:34.850	10	10	10	0	2	30	28:Minerales | 29:Foto minerales
+645	Clasificación	7572	0	15	1	1011	Nitrato	916	2010-01-14 12:53:34.850	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+645	Clasificación	7573	0	16	1	1012	Oxido	916	2010-01-14 12:53:34.850	10	10	10	0	2	24	28:Minerales | 29:Foto minerales
+645	Clasificación	7574	0	17	1	1016	Silicato	916	2010-01-14 12:53:34.850	10	10	10	0	2	46	28:Minerales | 29:Foto minerales
+645	Clasificación	7575	0	18	1	1017	Sorosilicato	916	2010-01-14 12:53:34.850	10	10	10	0	2	7	28:Minerales | 29:Foto minerales
+645	Clasificación	7576	0	19	1	1019	Sulfato	916	2010-01-14 12:53:34.850	10	10	10	0	2	59	28:Minerales | 29:Foto minerales
+645	Clasificación	7577	0	20	1	1021	Sulfosal	916	2010-01-14 12:53:34.850	10	10	10	0	2	22	28:Minerales | 29:Foto minerales
+645	Clasificación	7578	0	21	1	1022	Sulfuro	916	2010-01-14 12:53:34.850	10	10	10	0	2	86	28:Minerales | 29:Foto minerales
+645	Clasificación	7579	0	22	1	1027	Tectosilicato	916	2010-01-14 12:53:34.850	10	10	10	0	2	57	28:Minerales | 29:Foto minerales
+645	Clasificación	7580	0	23	1	1028	Vanadato	916	2010-01-14 12:53:34.850	10	10	10	0	2	3	28:Minerales | 29:Foto minerales
+645	Clasificación	7581	0	24	1	1029	Wolframato	916	2010-01-14 12:53:34.850	10	10	10	0	2	4	28:Minerales | 29:Foto minerales
+647	SECCIONES NAVASFRÍAS	7586	0	1	1	1031	Sección Principal (N)	1363	2010-01-18 09:09:51.070	32	32	32	0	1	1	26:Contenido Web
+647	SECCIONES NAVASFRÍAS	7587	0	2	1	1032	Sección Secundaria (N)	1363	2010-01-18 09:10:23.680	32	32	32	0	1	4	26:Contenido Web
+647	SECCIONES NAVASFRÍAS	7588	0	3	1	1033	Sección Terciaria (N)	1363	2010-01-18 09:10:50.443	32	32	32	0	1	4	26:Contenido Web
+647	SECCIONES NAVASFRÍAS	7583	0	4	1	1055	Alto Águeda (N)	1363	2010-01-18 09:42:40.273	32	32	32	0	0	0	NULL
+647	SECCIONES NAVASFRÍAS	7584	0	5	1	1054	Destacados (N)	1363	2010-01-18 09:42:21.083	32	32	32	0	1	1	26:Contenido Web
+647	SECCIONES NAVASFRÍAS	7585	0	6	1	1034	Noticias (N)	1363	2010-01-18 09:35:01.583	32	32	32	0	1	9	26:Contenido Web
+647	SECCIONES NAVASFRÍAS	7639	0	7	1	1056	Turismo activo (N)	1363	2010-01-18 09:43:01.053	32	32	32	0	1	5	26:Contenido Web
+648	SECCIONES HIENDELAENCINA	7590	0	1	1	1035	Sección Principal (H)	1363	2010-01-18 09:35:22.697	32	32	32	0	1	1	26:Contenido Web
+648	SECCIONES HIENDELAENCINA	7591	0	2	1	1036	Sección Secundaria (H)	1363	2010-01-18 09:35:37.333	32	32	32	0	1	8	26:Contenido Web
+648	SECCIONES HIENDELAENCINA	7592	0	3	1	1037	Sección Terciaria (H)	1363	2010-01-18 09:36:08.773	32	32	32	0	1	4	26:Contenido Web
+648	SECCIONES HIENDELAENCINA	7593	0	4	1	1057	Turismo activo (H)	1363	2010-01-18 09:43:36.570	32	32	32	0	1	1	26:Contenido Web
+648	SECCIONES HIENDELAENCINA	7589	0	5	1	1038	Noticias (H)	1363	2010-01-18 09:36:19.040	32	32	32	0	1	3	26:Contenido Web
+648	SECCIONES HIENDELAENCINA	7598	0	6	1	1058	Destacados (H)	1363	2010-01-18 10:03:33.053	32	32	32	0	1	5	26:Contenido Web
+648	SECCIONES HIENDELAENCINA	7642	0	7	1	1091	Colecciones mineras (H)	1363	2010-01-18 11:44:24.443	32	32	32	0	1	6	26:Contenido Web
+649	SECCIONES BUSTARVIEJO	7595	0	1	1	1039	Sección Principal (B)	1363	2010-01-18 09:37:56.413	32	32	32	0	1	2	26:Contenido Web
+649	SECCIONES BUSTARVIEJO	7596	0	2	1	1040	Sección Secundaria (B)	1363	2010-01-18 09:38:16.833	32	32	32	0	1	2	26:Contenido Web
+649	SECCIONES BUSTARVIEJO	7597	0	3	1	1041	Sección Terciaria (B)	1363	2010-01-18 09:38:32.960	32	32	32	0	1	5	26:Contenido Web
+649	SECCIONES BUSTARVIEJO	7594	0	4	1	1042	AGENDA 2011 (B)	1363	2010-01-18 09:38:43.350	32	32	32	0	1	1	29:Foto minerales
+649	SECCIONES BUSTARVIEJO	8147	0	5	1	1569	INVESTIGACIÓN Y RELACIONES UNIVERSITARIAS	2312	2010-02-02 14:16:41.880	32	32	32	0	0	0	NULL
+649	SECCIONES BUSTARVIEJO	8180	0	6	1	1576	ACTE (B)	916	2010-02-10 11:40:42.933	32	32	32	0	1	2	26:Contenido Web
+649	SECCIONES BUSTARVIEJO	8181	0	7	1	1577	Minerales de Bustarviejo (B)	916	2010-02-10 11:41:45.260	32	32	32	0	2	3	26:Contenido Web | 29:Foto minerales
+650	SECCIONES PORTADA MUNICIPIOS	7601	0	1	1	1047	Sección Principal (P)	1363	2010-01-18 09:40:13.943	32	32	32	0	1	3	26:Contenido Web
+650	SECCIONES PORTADA MUNICIPIOS	7602	0	2	1	1048	Sección Secundaria (P)	1363	2010-01-18 09:40:26.833	32	32	32	0	1	4	26:Contenido Web
+650	SECCIONES PORTADA MUNICIPIOS	7603	0	3	1	1049	Sección Terciaria (P)	1363	2010-01-18 09:40:43.117	32	32	32	0	1	8	26:Contenido Web
+650	SECCIONES PORTADA MUNICIPIOS	7599	0	4	1	1051	Destacados (P)	1363	2010-01-18 09:41:24.147	32	32	32	0	0	0	NULL
+650	SECCIONES PORTADA MUNICIPIOS	7600	0	5	1	1050	Noticias (P)	1363	2010-01-18 09:40:51.227	32	32	32	0	1	12	26:Contenido Web
+650	SECCIONES PORTADA MUNICIPIOS	7604	0	6	1	1053	Turismo activo (P)	1363	2010-01-18 09:41:53.413	32	32	32	0	1	1	26:Contenido Web
+650	SECCIONES PORTADA MUNICIPIOS	7640	0	7	1	1052	Próximas actividades (P)	1363	2010-01-18 09:41:40.023	32	32	32	0	1	5	26:Contenido Web
+650	SECCIONES PORTADA MUNICIPIOS	8891	0	8	1	1749	Galerias Fotográficas (Navasfrías)	916	2010-11-05 13:29:33.390	32	32	32	0	1	5	26:Contenido Web
+650	SECCIONES PORTADA MUNICIPIOS	8923	0	9	1	1759	Galerías Fotográficas (Osa de la Vega)	2596	2010-11-25 13:12:17.237	32	32	32	0	1	1	26:Contenido Web
+651	SECCIONES MINGLANILLA	7643	0	1	1	1043	Sección Principal (M)	1363	2010-01-18 09:39:05.227	32	32	32	0	0	0	NULL
+651	SECCIONES MINGLANILLA	7644	0	2	1	1044	Sección Secundaria (M)	1363	2010-01-18 09:39:19.117	32	32	32	0	0	0	NULL
+651	SECCIONES MINGLANILLA	7645	0	3	1	1045	Sección Terciaria (M)	1363	2010-01-18 09:39:30.913	32	32	32	0	0	0	NULL
+651	SECCIONES MINGLANILLA	7650	0	4	1	1096	Noticias (M)	1363	2010-01-18 11:56:34.367	32	32	32	0	0	0	NULL
+652	SECCIONES BURGUILLOS DEL CERRO	7646	0	1	1	1092	Sección Principal (BC)	1363	2010-01-18 11:55:19.380	32	32	32	0	1	3	26:Contenido Web
+652	SECCIONES BURGUILLOS DEL CERRO	7647	0	2	1	1093	Sección Secundaria (BC)	1363	2010-01-18 11:55:43.350	32	32	32	0	1	2	26:Contenido Web
+652	SECCIONES BURGUILLOS DEL CERRO	7648	0	3	1	1094	Sección Terciaria (BC)	1363	2010-01-18 11:56:00.430	32	32	32	0	0	0	NULL
+652	SECCIONES BURGUILLOS DEL CERRO	7649	0	4	1	1095	Noticias (BC)	1363	2010-01-18 11:56:16.507	32	32	32	0	1	1	26:Contenido Web
+652	SECCIONES BURGUILLOS DEL CERRO	8762	0	5	1	1707	Turismo Activo	916	2010-09-22 13:12:56.750	32	32	32	0	0	0	NULL
+652	SECCIONES BURGUILLOS DEL CERRO	8763	0	6	1	1708	Minerales de Burguillos	916	2010-09-22 13:13:11.910	32	32	32	0	1	1	26:Contenido Web
+653	Menu Inicio	8211	0	1	1	698	EL Museo Don Felipe de Borbon y Grecia	1151	2009-08-19 11:13:15.543	10	32778	32778	0	1	202	29:Foto minerales
+654	Inicio	7658	0	1	1	1098	Sección Principal(I)	916	2010-01-20 12:10:13.553	0	32768	32768	0	1	2	26:Contenido Web
+654	Inicio	7659	0	2	1	1099	Sección Secundaria(I)	916	2010-01-20 12:10:35.650	32768	32768	32768	0	2	3	26:Contenido Web | 29:Foto minerales
+654	Inicio	7660	0	3	1	1100	Sección Terciaria(I)	916	2010-01-20 12:10:52.380	32768	32768	32768	0	1	1	26:Contenido Web
+654	Inicio	7661	0	4	1	1102	Noticias	916	2010-01-20 12:11:45.600	32768	32768	32768	0	1	1	26:Contenido Web
+654	Inicio	7662	0	5	1	1103	Destacados	916	2010-01-20 12:12:01.943	32768	32768	32768	0	1	1	26:Contenido Web
+655	Menu Museos	8213	0	1	1	697	COLECCIÓN ELDUAYEN	1151	2009-08-18 08:24:07.760	10	10	10	0	1	93	29:Foto minerales
+656	SIC Museo 	7664	0	1	1	1107	Sección Principal Museos	916	2010-01-21 10:57:17.257	8	8	8	0	0	0	NULL
+656	SIC Museo 	7665	0	2	1	1108	Sección Secundaria Museos	916	2010-01-21 10:58:20.430	8	8	8	0	2	2	26:Contenido Web | 29:Foto minerales
+656	SIC Museo 	7666	0	3	1	1109	Sección Terciaria Museos	916	2010-01-21 10:59:02.587	8	8	8	0	0	0	NULL
+656	SIC Museo 	7667	0	4	1	1110	Visible Museos	916	2010-01-21 10:59:43.210	8	8	8	0	2	6	26:Contenido Web | 29:Foto minerales
+656	SIC Museo 	7668	0	5	1	1111	Destacados Museos	916	2010-01-21 11:00:04.083	8	8	8	0	0	0	NULL
+656	SIC Museo 	7669	0	6	1	1112	Noticias Museos	916	2010-01-21 11:00:57.943	8	8	8	0	1	1	26:Contenido Web
+656	SIC Museo 	8236	0	7	1	1580	Mineral de la semana	916	2010-02-26 10:55:43.803	8	8	8	0	1	1	26:Contenido Web
+656	SIC Museo 	8237	0	8	1	1581	Colección del mes	916	2010-02-26 10:56:46.443	8	8	8	0	1	1	26:Contenido Web
+656	SIC Museo 	8238	0	9	1	1582	Sabías que:	916	2010-02-26 10:58:10.943	8	8	8	0	1	1	26:Contenido Web
+657	Museos y colecciones	8117	0	1	1	698	EL Museo Don Felipe de Borbon y Grecia	1151	2009-08-19 11:13:15.543	10	32778	32778	0	1	202	29:Foto minerales
+657	Museos y colecciones	8118	0	2	1	697	COLECCIÓN ELDUAYEN	1151	2009-08-18 08:24:07.760	10	10	10	0	1	93	29:Foto minerales
+657	Museos y colecciones	8061	0	3	1	1498	MUSEO HISTORICO-MINERO D.FELIPE DE BORBON Y GRECIA	1070	2010-01-22 18:19:55.287	10	10	10	0	1	28	29:Foto minerales
+657	Museos y colecciones	8062	0	4	1	1499	MUSEO NACIONAL DE CIENCIAS NATURALES	1070	2010-01-22 18:19:55.287	10	10	10	0	1	1	29:Foto minerales
+657	Museos y colecciones	8063	0	5	1	1500	MUSEO GEOMINERO	1070	2010-01-22 18:19:55.287	10	10	10	0	1	29	29:Foto minerales
+657	Museos y colecciones	8064	0	6	1	1501	MUSEO MUNICIPAL DE GEOLOGIA. (MUSEO MARTORELL)	1070	2010-01-22 18:19:55.287	10	10	10	0	1	1	29:Foto minerales
+657	Museos y colecciones	8065	0	7	1	1502	MUSEO MOLLFULLEDA DE MINERALOGIA	1070	2010-01-22 18:19:55.287	10	10	10	0	1	1	29:Foto minerales
+657	Museos y colecciones	8066	0	8	1	1503	MUSEO DE GEOLOGIA DE SANT CELONI	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8067	0	9	1	1504	MUSEO DE GEOLOGIA DE VILOBI	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8068	0	10	1	1505	MUSEO DE CIENCIAS NATURALES DE LA UNIVERSIDAD DE SEVILLA	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8069	0	11	1	1506	LABORATORIO DE HISTORIA NATURAL DEL COLEGIO "EL SALVADOR"	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8119	0	12	1	699	COLECCIÓN MANUEL DE TORRES	1151	2009-09-21 10:31:03.893	10	10	10	0	1	69	29:Foto minerales
+657	Museos y colecciones	8070	0	13	1	1507	COLECCION MINERALOGICA DE LA FACULTAD DE CIENCIAS DE GRANADA	1070	2010-01-22 18:19:55.287	10	10	10	0	1	1	29:Foto minerales
+657	Museos y colecciones	8071	0	14	1	1508	MUSEO MINERO DE LA UNION	1070	2010-01-22 18:19:55.287	10	10	10	0	1	1	29:Foto minerales
+657	Museos y colecciones	8072	0	15	1	1509	MUSEO DE MINERALOGIA DE LA FACULTAD DE CIENCIAS DE MURCIA	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8073	0	16	1	1510	MUSEO DE CIENCIAS NATURALES DE LA SALLE-SON RAPINYA	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8074	0	17	1	1511	MUSEO DE CIENCIAS NATURALES LA SALLE-HERMANO LEON	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8075	0	18	1	1512	MUSEO DE CIENCIAS NATURALES DE LA SALLE-TERUEL	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8076	0	19	1	1513	MUSEO HISTORICO-MINERO FRANCISCO PABLO HOLGADO	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8077	0	20	1	1514	MUSEO DE LA GRUTA DE LAS MARAVILLAS	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8078	0	21	1	1515	MUSEO DE HISTORIA NATURAL DEL COLEGIO "LICEO CASTILLA"	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8079	0	22	1	1516	MUSEO DE CIENCIAS NATURALES "EL CARMEN"	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8080	0	23	1	1517	MUSEO DE LA NATURALEZA Y EL HOMBRE	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8081	0	24	1	1518	MUSEO VICENTE SOS BAYNAT	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8082	0	25	1	1519	MUSEO DE HISTORIA NATURAL "LUIS IGLESIAS"	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8083	0	26	1	1520	MUSEO DE CIENCIAS NATURALES DE ALAVA	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8084	0	27	1	1521	MUSEO MINERALOGICO DE VALVERDE DEL CAMINO	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8085	0	28	1	1522	MUSEO DE CIENCIAS NATURALES DEL REAL COLEGIO "ALFONSO XII"	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8086	0	29	1	1523	MUSEO DE GEOLOGIA VALENTI MASACHS	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8087	0	30	1	1524	MUSEO DE MINERALOGIA DE LA UNIVERSIDAD AUTONOMA DE MADRID	1070	2010-01-22 18:19:55.287	10	10	10	0	1	1	29:Foto minerales
+657	Museos y colecciones	8088	0	31	1	1525	MUSEO ESCOLAR DE LA HISTORIA GEOLOGICA DE LA PROVINCIA DE BURGOS	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8089	0	32	1	1526	MUSEO ALFONSO GARCIA CERVIGON	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8090	0	33	1	1527	SALA DE MINERALOGIA Y PETROLOGIA "PROFESOR CARLOS DIAZ G. MAURIÑO"	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8091	0	34	1	1528	COLECCION DEL INSTITUTO GEMOLOGICO ESPAÑOL	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8092	0	35	1	1529	COLECCION EMILIANO CALVO	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8093	0	36	1	1530	COLECCION MARTIN OLIETE	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8094	0	37	1	1531	COLECCION CARLOS PRIETO PARAMIO	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8095	0	38	1	1532	COLECCION GONZALO LEAL	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8096	0	39	1	1533	COLECCION JOSE MANUEL SANCHIS	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8097	0	40	1	1534	COLECCION ENRIC LLORENS	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8098	0	41	1	1535	COLECCION ENRIQUE KUCERA	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8099	0	42	1	1536	COLECCION ANGEL HERNANDEZ	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8100	0	43	1	1537	COLECCION SANTIAGO JIMENEZ	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8101	0	44	1	1538	COLECCION ISMAEL SOLAZ	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8102	0	45	1	1539	COLECCION GONZALEZ TANAGO	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8103	0	46	1	1540	COLECCION JOSE JUAN SOLER	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8104	0	47	1	1541	COLECCION BENJAMIN CALVO	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8105	0	48	1	1542	COLECCION JOAN VIÑALS	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8106	0	49	1	1543	COLECCION JULIO MARTIN	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8107	0	50	1	1544	MUSEO MINERALOGICO DE COLMENAR VIEJO (MADRID)	1070	2010-01-22 18:19:55.287	10	10	10	0	1	2	29:Foto minerales
+657	Museos y colecciones	8108	0	51	1	1545	COLECCION MIGUEL CALVO	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8109	0	52	1	1546	COLECCION JOSE MIGUEL CAVIA	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8110	0	53	1	1547	COLECCION JOSE MARIA BRERA	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8111	0	54	1	1548	COLECCION LUIS LOZANO	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8112	0	55	1	1549	MUSEO DE CIENCIAS NATURALES LA SALLE-PONT DÍNCA	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+657	Museos y colecciones	8113	0	56	1	1550	COLECCION DE MINERALOGIA DE LA FACULTAD DE GEOLOGIA DE OVIEDO	1070	2010-01-22 18:19:55.287	10	10	10	0	0	0	NULL
+659	GESTIÓN ESCAPARATE	8134	0	1	1	1557	Actividades	1363	2010-02-02 10:15:47.803	0	256	256	0	1	2	26:Contenido Web
+659	GESTIÓN ESCAPARATE	8135	0	2	1	1558	Proximo evento	1363	2010-02-02 10:16:10.477	0	256	256	0	1	9	26:Contenido Web
+659	GESTIÓN ESCAPARATE	8136	0	3	1	1559	Sección Principal	1363	2010-02-02 10:16:31.740	0	256	256	0	2	2	26:Contenido Web | 33:Foto de la crónica
+659	GESTIÓN ESCAPARATE	8137	0	4	1	1560	Sección Secundaria	1363	2010-02-02 10:16:48.070	0	0	256	0	1	14	26:Contenido Web
+659	GESTIÓN ESCAPARATE	8138	0	5	1	1561	Sección terciaria	1363	2010-02-02 10:17:04.100	0	256	256	0	1	5	26:Contenido Web
+659	GESTIÓN ESCAPARATE	8857	0	6	1	485	Visible	1151	2008-10-31 13:33:55.063	0	6140	6140	0	6	958	3:Recursos didácticos | 26:Contenido Web | 27:Eventos | 29:Foto minerales | 30:Crónica | 33:Foto de la crónica
+659	GESTIÓN ESCAPARATE	8858	0	7	1	481	Noticias	917	2008-10-30 20:21:30.687	0	2044	2044	0	2	89	3:Recursos didácticos | 26:Contenido Web
+660	Menu NoticiasMinas	8394	8405	1	1	1598	Galeria Fotos	916	2010-04-27 10:45:52.473	65536	65536	65536	0	2	48	26:Contenido Web | 29:Foto minerales
+660	Menu NoticiasMinas	8406	8405	2	1	1606	Feria del Libro 2010	1363	2010-06-16 10:07:01.400	0	65536	65536	0	1	32	29:Foto minerales
+660	Menu NoticiasMinas	8408	8405	3	1	1607	Premios Club Deportivo	1363	2010-06-16 13:41:09.463	0	65536	65536	0	1	14	29:Foto minerales
+660	Menu NoticiasMinas	8837	8405	4	1	1715	Mercadillo de Intercambio	1363	2010-10-22 11:12:00.180	0	65536	65536	0	1	9	29:Foto minerales
+660	Menu NoticiasMinas	8839	8405	5	0	1717	Club de Moria	1363	2010-10-22 13:38:40.723	0	65536	65536	0	1	6	29:Foto minerales
+661	SIC Noticias Minas	8139	0	1	1	1562	Sección Primaria	916	2010-02-02 10:56:41.740	65536	65536	65536	0	1	4	26:Contenido Web
+661	SIC Noticias Minas	8140	0	2	1	1563	Sección Secundaria	916	2010-02-02 10:56:54.430	65536	65536	65536	0	1	31	26:Contenido Web
+661	SIC Noticias Minas	8141	0	3	1	1564	Sección Terciaria	916	2010-02-02 10:57:07.757	65536	65536	65536	0	1	8	26:Contenido Web
+661	SIC Noticias Minas	8142	0	4	1	1565	Visible	916	2010-02-02 10:57:18.100	65536	65536	65536	0	2	281	26:Contenido Web | 29:Foto minerales
+661	SIC Noticias Minas	8143	0	5	1	1566	Últimas Noticias	916	2010-02-02 10:57:31.117	65536	65536	65536	0	1	13	26:Contenido Web
+661	SIC Noticias Minas	8144	0	6	1	1567	Noticias	916	2010-02-02 10:57:40.477	65536	65536	65536	0	1	96	26:Contenido Web
+661	SIC Noticias Minas	8145	0	7	1	1568	Destacados	916	2010-02-02 10:57:49.507	65536	65536	65536	0	1	4	26:Contenido Web
+661	SIC Noticias Minas	8349	0	8	1	1598	Galeria Fotos	916	2010-04-27 10:45:52.473	65536	65536	65536	0	2	48	26:Contenido Web | 29:Foto minerales
+663	Vistosidad del Mineral	8178	0	1	1	1574	Excepcional	916	2010-02-10 11:28:15.540	8	8	8	0	1	70	29:Foto minerales
+663	Vistosidad del Mineral	8179	0	2	1	1575	Común	916	2010-02-10 11:29:21.387	8	8	8	0	1	164	29:Foto minerales
+666	COLECCIONES VIRTUALES	8244	0	1	1	1585	CV Hiendelaencina	917	2010-02-28 02:24:37.007	0	8	8	0	1	8	29:Foto minerales
+667	Sección Privada (INTRANET)	8291	0	1	1	1591	Sec Princ	916	2010-04-16 10:02:28.930	2048	2048	2048	0	1	1	26:Contenido Web
+667	Sección Privada (INTRANET)	8292	0	2	1	1592	Sec Secun	916	2010-04-16 10:02:44.820	2048	2048	2048	0	1	1	26:Contenido Web
+667	Sección Privada (INTRANET)	8293	0	3	1	1593	Sec Terc 	916	2010-04-16 10:02:59.150	2048	2048	2048	0	1	1	26:Contenido Web
+667	Sección Privada (INTRANET)	8294	0	4	1	1594	Visible	916	2010-04-16 10:03:42.180	2048	2048	2048	0	1	2	26:Contenido Web
+667	Sección Privada (INTRANET)	8295	0	5	1	1595	Noticias	916	2010-04-16 10:09:19.273	2048	2048	2048	0	1	2	26:Contenido Web
+668	EXCURSIONES ANUALES	8392	0	1	1	1605	excursiones 2010	917	2010-06-11 17:46:01.040	0	16	16	0	1	4	26:Contenido Web
+669	Menu Galerías Fotos	8401	0	1	1	1598	Galeria Fotos	916	2010-04-27 10:45:52.473	65536	65536	65536	0	2	48	26:Contenido Web | 29:Foto minerales
+669	Menu Galerías Fotos	8404	0	2	1	1606	Feria del Libro 2010	1363	2010-06-16 10:07:01.400	0	65536	65536	0	1	32	29:Foto minerales
+670	Galerías Fotográficas	8403	0	1	1	1606	Feria del Libro 2010	1363	2010-06-16 10:07:01.400	0	65536	65536	0	1	32	29:Foto minerales
+670	Galerías Fotográficas	8407	0	2	1	1607	Premios Club Deportivo	1363	2010-06-16 13:41:09.463	0	65536	65536	0	1	14	29:Foto minerales
+670	Galerías Fotográficas	8836	0	3	1	1715	Mercadillo de Intercambio	1363	2010-10-22 11:12:00.180	0	65536	65536	0	1	9	29:Foto minerales
+670	Galerías Fotográficas	8838	0	4	1	1717	Club de Moria	1363	2010-10-22 13:38:40.723	0	65536	65536	0	1	6	29:Foto minerales
+671	PARA BORRAR	8416	0	1	1	1689	Informe	917	2010-06-25 19:40:04.357	0	16	16	0	0	0	NULL
+673	Cristales 3.0	8429	0	1	1	1691	SecPrin	916	2010-07-14 13:30:31.707	131072	131072	131072	0	1	1	26:Contenido Web
+673	Cristales 3.0	8430	0	2	1	1692	Sec Secun	916	2010-07-14 13:30:42.457	131072	131072	131072	0	0	0	NULL
+673	Cristales 3.0	8431	0	3	1	1693	Sec Terc	916	2010-07-14 13:30:53.860	131072	131072	131072	0	0	0	NULL
+673	Cristales 3.0	8432	0	4	1	1694	Noticias	916	2010-07-14 13:31:11.660	131072	131072	131072	0	0	0	NULL
+673	Cristales 3.0	8433	0	5	1	1695	Visible	916	2010-07-14 13:31:34.360	131072	131072	131072	0	1	16	26:Contenido Web
+674	Menu Inicio Nuevo	8982	8870	2	1	1764	Galería Hiendelaencina (Nueva)	2594	2011-02-24 11:55:42.840	32	32	32	0	2	39	26:Contenido Web | 29:Foto minerales
+674	Menu Inicio Nuevo	8978	8935	4	1	1762	Galería Bustarviejo (Nueva)	916	2011-01-19 11:08:44.223	32	32	32	0	1	29	29:Foto minerales
+674	Menu Inicio Nuevo	9013	8937	4	1	1772	Osa de la Vega fotos municipio	2594	2011-03-17 11:19:08.467	32	32	32	0	1	7	29:Foto minerales
+674	Menu Inicio Nuevo	9010	8938	3	1	1770	Mineral 2.0 en Navasfrías	2594	2011-03-15 11:27:39.410	32	32	32	0	1	19	29:Foto minerales
+674	Menu Inicio Nuevo	9015	8938	4	1	1771	Navasfrias Nueva Galería	2594	2011-03-16 10:17:51.547	32	32	32	0	1	19	29:Foto minerales
+674	Menu Inicio Nuevo	8989	8941	4	1	1765	Bustarviejo en la ETSIM	2594	2011-03-01 11:11:34.187	32	32	32	0	1	9	29:Foto minerales
+674	Menu Inicio Nuevo	8997	8946	5	1	1767	Osa de la Vega en la ETSIM	2594	2011-03-03 11:50:58.240	32	32	32	0	1	17	29:Foto minerales
+674	Menu Inicio Nuevo	8999	8947	1	1	1768	Osa de la Vega fotos municipio	2594	2011-03-11 11:27:53.777	32	32	32	0	1	10	29:Foto minerales
+674	Menu Inicio Nuevo	8991	8952	4	1	1766	Navasfrías en la ETSIM	2594	2011-03-02 12:09:24.263	32	32	32	0	1	14	29:Foto minerales
+676	Menú Navasfrías Nuevo	8806	0	5	1	1709	Galería Fotos de Navasfrías	2596	2010-09-23 13:04:30.547	0	32	32	0	1	33	29:Foto minerales
+676	Menú Navasfrías Nuevo	9110	8806	1	0	1709	Galería Fotos de Navasfrías	2596	2010-09-23 13:04:30.547	0	32	32	0	1	33	29:Foto minerales
+676	Menú Navasfrías Nuevo	8884	8806	2	1	1742	Río Rubios	917	2010-11-05 00:10:21.743	0	32	32	0	1	21	29:Foto minerales
+678	Menú Bustarviejo Nuevo	8824	0	7	1	1714	GALERÍA DE IMÁGENES DE BUSTARVIEJO	2596	2010-09-30 13:20:54.420	0	32	32	0	2	28	26:Contenido Web | 29:Foto minerales
+680	Menú Hiendelaencina Nuevo	8825	0	7	1	1712	GALERÍA DE IMÁGENES DE HIENDELAENCINA	2596	2010-09-30 12:49:06.700	0	32	32	0	1	8	29:Foto minerales
+681	Menú Burguillos del Cerro Nuevo	8816	0	6	1	1710	Galería de Fotos Burguillos del Cerro	2596	2010-09-23 14:13:18.560	0	32	32	0	1	2	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8766	0	1	1	1709	Galería Fotos de Navasfrías	2596	2010-09-23 13:04:30.547	0	32	32	0	1	33	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8799	0	2	1	1710	Galería de Fotos Burguillos del Cerro	2596	2010-09-23 14:13:18.560	0	32	32	0	1	2	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8818	0	3	1	1712	GALERÍA DE IMÁGENES DE HIENDELAENCINA	2596	2010-09-30 12:49:06.700	0	32	32	0	1	8	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8821	0	4	1	1714	GALERÍA DE IMÁGENES DE BUSTARVIEJO	2596	2010-09-30 13:20:54.420	0	32	32	0	2	28	26:Contenido Web | 29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8883	0	5	1	1742	Río Rubios	917	2010-11-05 00:10:21.743	0	32	32	0	1	21	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8885	0	6	1	1743	Río Águeda	916	2010-11-05 12:31:31.120	32	32	32	0	1	4	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8886	0	7	1	1744	Minerales	916	2010-11-05 12:57:01.840	32	32	32	0	1	1	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8887	0	8	1	1745	Naturaleza	916	2010-11-05 12:57:16.200	32	32	32	0	0	0	NULL
+686	GALERÍA FOTOGRÁFICA	8888	0	9	1	1746	Antiguas casas mineras	916	2010-11-05 13:10:30.367	32	32	32	0	1	5	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8889	0	10	1	1747	Galerias (Minas)	916	2010-11-05 13:15:33.120	32	32	32	0	1	11	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8890	0	11	1	1748	Senderismo	916	2010-11-05 13:23:29.823	32	32	32	0	1	7	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8916	0	12	1	1752	Minería y Arqueología	2596	2010-11-25 09:45:56.840	0	32	32	0	1	20	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8917	0	13	1	1753	Historia de Osa	2596	2010-11-25 09:46:47.450	0	32	32	0	0	0	NULL
+686	GALERÍA FOTOGRÁFICA	8918	0	14	1	1754	Osa, gente y costumbres	2596	2010-11-25 09:48:02.970	0	32	32	0	0	0	NULL
+686	GALERÍA FOTOGRÁFICA	8927	0	15	1	1762	Galería Bustarviejo (Nueva)	916	2011-01-19 11:08:44.223	32	32	32	0	1	29	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8979	0	16	1	1763	Galeria Navasfrías (Nueva)	916	2011-02-24 11:26:18.257	32	32	32	0	0	0	NULL
+686	GALERÍA FOTOGRÁFICA	8988	0	17	1	1765	Bustarviejo en la ETSIM	2594	2011-03-01 11:11:34.187	32	32	32	0	1	9	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8990	0	18	1	1766	Navasfrías en la ETSIM	2594	2011-03-02 12:09:24.263	32	32	32	0	1	14	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8995	0	19	1	1767	Osa de la Vega en la ETSIM	2594	2011-03-03 11:50:58.240	32	32	32	0	1	17	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	8998	0	20	1	1768	Osa de la Vega fotos municipio	2594	2011-03-11 11:27:53.777	32	32	32	0	1	10	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	9005	0	21	1	1769	Navasfrías fotos ETSIM	2594	2011-03-14 10:05:56.657	32	32	32	0	0	0	NULL
+686	GALERÍA FOTOGRÁFICA	9008	0	22	1	1770	Mineral 2.0 en Navasfrías	2594	2011-03-15 11:27:39.410	32	32	32	0	1	19	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	9011	0	23	1	1771	Navasfrias Nueva Galería	2594	2011-03-16 10:17:51.547	32	32	32	0	1	19	29:Foto minerales
+686	GALERÍA FOTOGRÁFICA	9012	0	24	1	1772	Osa de la Vega fotos municipio	2594	2011-03-17 11:19:08.467	32	32	32	0	1	7	29:Foto minerales
+689	GALERIAS FOTOGRÁFICAS	8853	0	1	1	1731	Talleres Expominerales 2010	2596	2010-10-26 10:03:13.960	256	256	256	0	0	0	NULL
+689	GALERIAS FOTOGRÁFICAS	8854	0	2	1	1732	Visita a la Mina	2596	2010-10-26 10:04:24.697	256	256	256	0	0	0	NULL
+689	GALERIAS FOTOGRÁFICAS	8855	0	3	1	1733	Planetario	2596	2010-10-26 10:05:21.357	256	256	256	0	0	0	NULL
+689	GALERIAS FOTOGRÁFICAS	8856	0	4	1	1734	Presentación	2596	2010-10-26 11:05:29.957	256	256	256	0	0	0	NULL
+689	GALERIAS FOTOGRÁFICAS	8900	0	5	1	1750	EL MISTERIO DE LOS CRISTALES GIGANTES	2596	2010-11-11 13:40:48.307	256	256	256	0	1	7	29:Foto minerales
+689	GALERIAS FOTOGRÁFICAS	8910	0	6	1	1751	Presentación Navasfrías	2596	2010-11-11 14:16:25.070	0	256	256	0	1	11	29:Foto minerales
+690	BUSCADORES	8877	0	1	1	1738	Mindat	917	2010-10-31 09:58:36.327	0	8	8	0	1	1	26:Contenido Web
+690	BUSCADORES	8878	0	2	1	1739	Cristamine	917	2010-10-31 10:02:18.103	0	8	8	0	1	1	26:Contenido Web
+691	SECCIONES OSA DE LA VEGA	8919	0	1	1	1755	Sección Principal (O.V)	2596	2010-11-25 09:55:04.620	0	32	32	0	0	0	NULL
+691	SECCIONES OSA DE LA VEGA	8920	0	2	1	1756	Sección Secundaria (O.V)	2596	2010-11-25 09:55:56.570	0	32	32	0	1	2	26:Contenido Web
+691	SECCIONES OSA DE LA VEGA	8921	0	3	1	1757	Sección Terciaria (O.V)	2596	2010-11-25 09:56:37.470	0	32	32	0	0	0	NULL
+691	SECCIONES OSA DE LA VEGA	8922	0	4	1	1758	Noticias 	2596	2010-11-25 09:57:02.570	0	32	32	0	0	0	NULL
+692	EXPOMINERALES 2009	9087	0	1	1	1779	Exposición de Meteoritos	1151	2011-10-13 18:55:18.187	256	256	256	0	1	1	29:Foto minerales
+693	GALERIAS FOTOGRAFICAS	9098	0	1	1	1780	Galería de Zamora	1151	2011-11-07 17:34:17.700	16	16	16	0	1	1	33:Foto de la crónica
+694	Web CCCM	9137	0	1	1	1790	Visible CCCM	3011	2013-03-06 09:37:16.343	262144	262144	262144	0	1	24	26:Contenido Web
+694	Web CCCM	9138	0	2	1	1791	Der 1 CCCM	3011	2013-03-06 09:37:47.547	262144	262144	262144	0	1	2	26:Contenido Web
+694	Web CCCM	9139	0	3	1	1792	Der 2 CCCM	3011	2013-03-06 09:38:03.123	262144	262144	262144	0	1	2	26:Contenido Web
+694	Web CCCM	9140	0	4	1	1793	Der 3 CCCM	3011	2013-03-06 09:38:26.887	262144	262144	262144	0	1	4	26:Contenido Web
+694	Web CCCM	9144	0	5	1	1797	Der 4 CCCM	3011	2013-03-06 10:27:41.463	262144	262144	262144	0	1	11	26:Contenido Web
+694	Web CCCM	9141	0	6	1	1794	Central 1 CCCM	3011	2013-03-06 09:38:39.670	262144	262144	262144	0	1	1	26:Contenido Web
+694	Web CCCM	9142	0	7	1	1795	Central 2 CCCM	3011	2013-03-06 09:38:55.763	262144	262144	262144	0	1	4	26:Contenido Web
+694	Web CCCM	9143	0	8	1	1796	Central 3 CCCM	3011	2013-03-06 09:39:11.123	262144	262144	262144	0	1	1	26:Contenido Web
+696	\tTIPO DE ORGANIZACIÓN	9148	0	1	1	1798	Eventos	1151	2013-03-20 22:32:39.513	8	8	8	0	0	0	NULL
+697	EXPOMINERALES	9149	0	1	1	1799	Expominerales 2013	1151	2013-03-20 22:43:26.873	262144	262144	262144	0	1	4	26:Contenido Web
+698	MUNICIPIOS RIOJANOS	9150	0	1	1	1800	Historia de La Rioja	1151	2013-03-20 23:15:21.903	262144	262144	262144	0	1	2	26:Contenido Web
+699	LEÓN	9157	0	1	1	1802	Municipio Minero León	1151	2013-07-03 13:29:21.603	262144	262144	262144	0	1	1	26:Contenido Web
+699	LEÓN	9158	0	2	1	1804	Minerales de León	1151	2013-07-03 13:30:03.507	262144	262144	262144	0	0	0	NULL
+699	LEÓN	9159	0	3	1	1805	Historia de León	1151	2013-07-03 13:30:32.277	262144	262144	262144	0	1	1	26:Contenido Web
+700	MADRID	9162	0	1	1	1806	Municipio Minero Madrid	1151	2013-07-03 14:33:10.553	262144	262144	262144	0	1	1	26:Contenido Web
+700	MADRID	9163	0	2	1	1807	Historia de Madrid	1151	2013-07-03 14:33:23.433	262144	262144	262144	0	1	1	26:Contenido Web
+700	MADRID	9164	0	3	1	1808	Minerales de Madrid	1151	2013-07-03 14:33:37.323	262144	262144	262144	0	0	0	NULL

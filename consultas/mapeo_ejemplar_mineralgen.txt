@@ -1,0 +1,59 @@
+VALIDACIÓN DE MAPEO: id_ejemplar_sic → MineralGen → WordPress
+===============================================================
+
+Fecha: 2026-12-30
+
+Origen:
+    wp_dsed_filtro_relaciones
+
+Filtro:
+    id_elemento_sic = 28
+
+Correspondencia validada:
+    wp_dsed_filtro_relaciones.id_ejemplar_sic
+        =
+    MineralGen.IdMineralGen
+        =
+    wp_postmeta.meta_value
+    donde meta_key = _dsed_id_mineralgen
+
+    wp_postmeta.post_id
+        =
+    wp_posts.ID
+    donde post_type = mineral
+
+
+RESULTADO
+---------
+
+ejemplares SIC distintos:       148
+con correspondencia MineralGen: 148
+coincidencias exactas:           148
+discrepancias:                     0
+
+
+CONCLUSIÓN
+----------
+
+El campo id_ejemplar_sic de las relaciones SIC del elemento 28
+corresponde al IdMineralGen original.
+
+La identificación del contenido WordPress debe realizarse mediante:
+
+    wp_postmeta.meta_key   = '_dsed_id_mineralgen'
+    wp_postmeta.meta_value = id_ejemplar_sic
+
+y posteriormente:
+
+    wp_postmeta.post_id = wp_posts.ID
+    donde wp_posts.post_type = 'mineral'
+
+IMPORTANTE
+----------
+
+No debe asumirse que:
+
+    id_ejemplar_sic = wp_posts.ID
+
+La correspondencia con WordPress se realiza mediante el
+postmeta _dsed_id_mineralgen.
