@@ -84,3 +84,87 @@ Objetivos:
 8. importadores;
 9. validadores;
 10. pruebas de migración repetible.
+
+## 10. Validación multimedia definitiva
+
+La auditoría multimedia definitiva sobre los 1.250 registros `ConWeb` queda validada con los siguientes resultados:
+
+| Validación | Resultado |
+|---|---:|
+| ConWeb totales | 1.250 |
+| Con multimedia inline | 399 |
+| Con Fichero | 165 |
+| Con SicFoto | 408 |
+| Con cualquier multimedia | 646 |
+| Fichero + SicFoto recuperados | 573 |
+| Recursos Fichero/SicFoto ausentes | 0 |
+
+La recuperación de los recursos `Fichero` y `SicFoto` se realizó mediante la relación exacta entre `Archivos.IdArchivo`, `Archivos.Url` y el repositorio físico histórico.
+
+Se validaron:
+
+- 165 referencias `Fichero`.
+- 408 referencias `SicFoto`.
+- 573 referencias totales.
+- 573 recursos físicos recuperados.
+- 0 recursos ausentes.
+- 7 casos con recurso versionado.
+
+### Referencias inline
+
+La extracción de `ConWeb.Descripcion` produjo:
+
+- 2.250 referencias directas.
+- 937 pares únicos `(IdConWeb, URL)`.
+- 805 recursos físicos locales únicos.
+- 399 ConWeb afectados.
+- 1 URL histórica externa.
+
+Los 805 recursos locales disponen de attachment en WordPress.
+
+### Inventario físico
+
+El cruce mediante SHA-256 establece:
+
+- 1.258 recursos físicos únicos.
+- 99 hashes reutilizados.
+- 76 recursos compartidos entre tipos multimedia.
+
+### Cruce con WordPress
+
+El inventario global se cruza con WordPress de la siguiente forma:
+
+| Estado | Recursos |
+|---|---:|
+| Recursos globales | 1.258 |
+| Ya existentes en WordPress | 821 |
+| Pendientes de incorporación | 437 |
+
+Los 437 recursos pendientes tienen referencias históricas conocidas.
+
+El manifiesto definitivo contiene 437 SHA únicos y 472 relaciones históricas, correspondientes a 396 ConWeb. Se identificaron 25 SHA utilizados por varias referencias.
+
+No existen rutas fuera del repositorio maestro ni filas duplicadas en el manifiesto.
+
+## 11. Cierre definitivo de Fase 3
+
+Con las validaciones anteriores, la reconstrucción funcional del SIC 2.0 queda cerrada.
+
+A partir de este punto:
+
+- la estructura histórica está documentada;
+- el modelo de datos está reconstruido;
+- la navegación está reconstruida;
+- los filtros están identificados;
+- las relaciones funcionales están documentadas;
+- el multimedia histórico está inventariado y validado;
+- la correspondencia física de los recursos está establecida;
+- la correspondencia con los attachments existentes de WordPress está identificada.
+
+Las operaciones pendientes son de **implementación WordPress**, no de reconstrucción del sistema legado.
+
+La siguiente fase es:
+
+**Fase 4 · Diseño e implementación WordPress**
+
+En Fase 4 se abordarán los CPT, taxonomías, tablas auxiliares, navegación, filtros, multimedia pendiente, importadores y validadores.
