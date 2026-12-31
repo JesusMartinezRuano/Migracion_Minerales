@@ -820,46 +820,103 @@ __pycache__/
 
 **COMPLETADA**
 
-Se ha realizado la clonación relacional de la base de datos original de SQL Server a MariaDB, conservando la estructura y los datos necesarios para la reconstrucción posterior del sistema.
+Clonación relacional validada de SQL Server a MariaDB.
+
+- 80 tablas.
+- 80/80 estructuras.
+- 80/80 recuentos de registros.
+- 80/80 contenidos.
+- 26 foreign keys.
 
 ## Fase 2. Análisis y reconstrucción del modelo
 
 **COMPLETADA**
 
-Se ha analizado el modelo original y se han identificado las entidades, relaciones y estructuras necesarias para la reconstrucción funcional del sistema.
+Análisis del modelo original e identificación de entidades, relaciones y
+estructuras necesarias para la reconstrucción funcional del sistema.
 
 ## Fase 3. Preparación del entorno WordPress
 
 **COMPLETADA**
 
-Se ha preparado un entorno WordPress actualizado sobre Docker y MariaDB para la nueva aplicación.
-
-Estado:
-
-- WordPress actualizado
-- MariaDB operativo
-- Base de datos migrada disponible
-- Entorno Docker operativo
-- Instalación WordPress validada
-- Entorno preparado para la migración funcional
-
-La fase finaliza con el entorno WordPress preparado y la base de datos original disponible en MariaDB.
+Entorno WordPress actualizado y operativo sobre Docker y MariaDB,
+preparado como destino de la migración.
 
 ## Fase 4. Reconstrucción semántica y migración funcional
 
-**EN CURSO**
+**COMPLETADA**
 
-En esta fase se reconstruyen las relaciones funcionales del sistema original y se define su correspondencia con WordPress.
+Reconstrucción y validación de:
 
-Incluye:
+- Catálogo de filtros: 1.217.
+- Relaciones de filtros: 21.797.
+- Árbol de navegación 640: 452 ramas.
+- Relaciones MineralGen-MineralPar: 1.252.
+- Reconciliación exacta SIC → WordPress.
+- API REST de filtros.
 
-- Entidades y relaciones
-- Taxonomías
-- Tipos de contenido
-- Relaciones entre minerales y ejemplares
-- Fotografías y documentos
-- Migración funcional a WordPress
+Resultado: **RECONCILIACIÓN EXACTA OK**.
 
-La transformación funcional se realiza después de disponer de la copia relacional validada y del modelo analizado.
+La integración de la interfaz frontend específica de Minerales queda
+fuera de esta fase.
 
-Este README documenta el procedimiento reproducible y no debe contener credenciales, secretos ni copias de bases de datos.
+## Fase 5. Modelo funcional WordPress
+
+**COMPLETADA**
+
+Documentación y validación del modelo funcional de Minerales 2.0 en
+WordPress:
+
+- Mapeo SIC → WordPress.
+- Filtros.
+- Relaciones.
+- Navegación.
+- API WordPress.
+- Consultas reproducibles de validación.
+- Reconciliación del modelo funcional.
+
+Commit de cierre:
+
+`7a690ba Documenta Fase 5 del modelo funcional de Minerales 2.0`
+
+## Fase 6. Validación multimedia
+
+**COMPLETADA**
+
+Validación de las referencias multimedia asociadas a MineralPar:
+
+- 1.252 relaciones MineralGen-MineralPar.
+- 1.248 fotografías distintas.
+- 977 correspondencias directas mediante IdArchivo.
+- 271 referencias sin correspondencia directa.
+- 266 JPG históricos sin fichero físico disponible.
+- 5 ZIP históricos identificados como contenido duplicado ya recuperado.
+- Validación mediante repositorio físico y SHA-256.
+- No se generan attachments artificiales ni duplicados.
+
+Commit de cierre:
+
+`d6d5744 Documenta Fase 6 de validacion multimedia`
+
+## Fase 7. Integración funcional frontend
+
+**PENDIENTE**
+
+La siguiente fase abordará la integración de la interfaz funcional de
+Minerales sobre WordPress.
+
+El objetivo será reproducir sobre la nueva plataforma la funcionalidad
+del sistema original, utilizando las estructuras ya validadas:
+
+- Tipos de contenido.
+- Navegación.
+- Filtros.
+- Relaciones.
+- Consultas.
+- API.
+- Multimedia.
+- Visualización de minerales y ejemplares.
+
+La implementación se realizará sobre el modelo ya validado, sin
+modificar la fuente histórica ni las relaciones reconciliadas.
+
