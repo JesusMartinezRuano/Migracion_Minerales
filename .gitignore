@@ -7,8 +7,15 @@ __pycache__/
 busqueda_credenciales_sqlserver*.txt
 candidatos_password_sqlserver.txt
 
-wordpress-fase3/wordpress/
-
+wordpress-fase3/wordpress/*
+!wordpress-fase3/wordpress/wp-content/
+wordpress-fase3/wordpress/wp-content/*
+!wordpress-fase3/wordpress/wp-content/plugins/
+wordpress-fase3/wordpress/wp-content/plugins/*
+!wordpress-fase3/wordpress/wp-content/plugins/dsed-minerales/
+!wordpress-fase3/wordpress/wp-content/plugins/dsed-minerales/**
+wordpress-fase3/wordpress/wp-content/plugins/dsed-minerales/*.bak
 # Artefactos binarios temporales de la migración
 staging/
 wordpress-fase3/.env
+

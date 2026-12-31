@@ -1,0 +1,69 @@
+.dsed-mineral {
+    max-width: 1200px;
+    margin-inline: auto;
+}
+
+.dsed-mineral__header {
+    margin-bottom: 2rem;
+}
+
+.dsed-mineral__title {
+    margin-bottom: .25rem;
+}
+
+.dsed-mineral__name {
+    opacity: .7;
+    font-style: italic;
+}
+
+.dsed-mineral__datos {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.dsed-mineral__campo {
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 1rem;
+}
+
+.dsed-mineral__label {
+    font-size: 1.1rem;
+    margin-bottom: .5rem;
+}
+
+.dsed-mineral__valor p:last-child {
+    margin-bottom: 0;
+}
+
+.dsed-mineral__descripcion,
+.dsed-mineral__ejemplares {
+    margin-top: 3rem;
+}
+
+.dsed-mineral__galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+}
+
+.dsed-ejemplar {
+    overflow: hidden;
+}
+
+.dsed-ejemplar__imagen {
+    margin: 0 0 1rem;
+}
+
+.dsed-ejemplar__imagen img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.dsed-ejemplar h3 {
+    margin-bottom: .75rem;
+}
+
+.dsed-ejemplar p {
+    margin-top: .5rem;
+}
