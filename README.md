@@ -900,23 +900,31 @@ Commit de cierre:
 
 ## Fase 7. Integración funcional frontend
 
-**PENDIENTE**
+**COMPLETADA**
 
-La siguiente fase abordará la integración de la interfaz funcional de
-Minerales sobre WordPress.
+Integración funcional del frontend de Minerales sobre WordPress mediante
+el plugin `dsed-minerales`, manteniendo la funcionalidad independiente del
+tema activo.
 
-El objetivo será reproducir sobre la nueva plataforma la funcionalidad
-del sistema original, utilizando las estructuras ya validadas:
+Se ha implementado y validado:
 
-- Tipos de contenido.
-- Navegación.
-- Filtros.
-- Relaciones.
-- Consultas.
-- API.
-- Multimedia.
-- Visualización de minerales y ejemplares.
+- Renderizado de fichas de minerales.
+- Recuperación de datos históricos de `MineralGen`.
+- Recuperación de ejemplares mediante las relaciones `MineralGen-MineralPar`.
+- Resolución de fotografías mediante `IdArchivo` y `_dsed_id_archivo`.
+- Presentación de las fotografías migradas.
+- Estilos propios del plugin.
+- API de filtros existente.
+- Independencia respecto del tema de WordPress.
 
-La implementación se realizará sobre el modelo ya validado, sin
-modificar la fuente histórica ni las relaciones reconciliadas.
+La independencia del tema se ha validado cambiando temporalmente
+`Twenty Twenty-Five` por `Twenty Twenty-Four` y comprobando que la ficha
+de ORO continúa funcionando, incluyendo sus 10 fotografías. Posteriormente
+se restauró `Twenty Twenty-Five` y se repitió la comprobación.
+
+Commits de Fase 7:
+
+- `40a6ac4` - Integración frontend independiente del tema.
+- `6f93d09` - Validación del frontend independiente del tema.
+
 
