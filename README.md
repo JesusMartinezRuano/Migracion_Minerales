@@ -927,4 +927,31 @@ Commits de Fase 7:
 - `40a6ac4` - Integración frontend independiente del tema.
 - `6f93d09` - Validación del frontend independiente del tema.
 
+## Fase 8. Navegación frontend
+
+**COMPLETADA**
+
+Implementación de la navegación histórica DSED sobre WordPress mediante
+el árbol de población `IdArbol = 640`.
+
+Se ha implementado y validado:
+
+- 452 ramas de navegación.
+- 19 ramas raíz.
+- 444 ramas con minerales.
+- 8 ramas históricas sin minerales conservadas.
+- 1.922 asociaciones de minerales.
+- 148 `MineralGen` distintos.
+- Resolución `MineralGen → WordPress`.
+- API REST `/wp-json/dsed/v1/navegacion/640`.
+- Conservación de la identidad histórica mediante `id_rama_sic`.
+- Optimización de la resolución de minerales mediante una única consulta SQL.
+- Comparación con baseline con resultado `Contenido funcional idéntico: True`.
+
+La navegación mantiene la estructura histórica y no deduplica ramas por nombre
+ni por filtro.
+
+Commit de cierre:
+
+`6315932 Fase 8: implementar API de navegación histórica`
 
