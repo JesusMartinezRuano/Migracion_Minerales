@@ -11,7 +11,9 @@ if (!defined("ABSPATH")) {
 }
 
 require_once __DIR__ . "/includes/filtros-db.php";
+require_once __DIR__ . "/includes/navegacion-db.php";
 require_once __DIR__ . "/api/filtros-api.php";
+require_once __DIR__ . "/api/navegacion-api.php";
 
 /**
  * CPT Mineral
