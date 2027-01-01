@@ -103,3 +103,28 @@ add_action(
     'wp_enqueue_scripts',
     'dsed_minerales_enqueue_frontend'
 );
+
+/**
+ * Plantilla independiente del tema para el índice de minerales.
+ */
+function dsed_minerales_archive_template($template) {
+
+    if (!is_post_type_archive('mineral')) {
+        return $template;
+    }
+
+    $plugin_template = plugin_dir_path(__FILE__) . 'frontend/archive-mineral.php';
+
+    if (file_exists($plugin_template)) {
+        return $plugin_template;
+    }
+
+    return $template;
+}
+
+add_filter(
+    'template_include',
+    'dsed_minerales_archive_template',
+    99
+);
+
